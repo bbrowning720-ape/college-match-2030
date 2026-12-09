@@ -347,7 +347,17 @@
       "verification": "Image search returned a rendered photograph and matching source page; application rendering not tested."
     },
     "logo": {
-      "search": "Texas A&M University official athletics logo"
+      "search": "Texas A&M University official athletics logo",
+      "url": "https://12thman.tamu.edu/assets/img/TAM-LogoBox.png",
+      "page": "https://12thman.tamu.edu/",
+      "alt": "Texas A&M boxed TAM mark",
+      "source": "Texas A&M University",
+      "credit": "Texas A&M University · trademark rights reserved",
+      "licenseName": "Not established for this specific image",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference; no reuse permission established; school identification only.",
+      "verification": "Image search displayed official university-hosted boxed TAM logo."
     }
   },
   "school-010": {
