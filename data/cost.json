@@ -6,5 +6,45 @@
     "academicYear": "2026–27",
     "summary": "Oklahoma resident cost, before scholarships.",
     "asOf": "2026-12-08"
+  },
+  "school-002": {
+    "score": 1,
+    "confidence": "moderate",
+    "annualCost": 56256,
+    "academicYear": "2026–27",
+    "summary": "Published annual cost $56,256 (nonresident tuition, before aid).",
+    "asOf": "2026-12-08"
+  },
+  "school-004": {
+    "score": 2,
+    "confidence": "moderate",
+    "annualCost": 40145,
+    "academicYear": "2026–27",
+    "summary": "Published annual cost $40,145 (resident tuition, before aid).",
+    "asOf": "2026-12-08"
+  },
+  "school-013": {
+    "score": 2,
+    "confidence": "moderate",
+    "annualCost": 39736,
+    "academicYear": "2026–27",
+    "summary": "Published annual cost $39,736 (nonresident tuition, before aid).",
+    "asOf": "2026-12-08"
+  },
+  "school-018": {
+    "score": 2,
+    "confidence": "moderate",
+    "annualCost": 40956,
+    "academicYear": "2026–27",
+    "summary": "Published annual cost $40,956 (nonresident tuition, before aid).",
+    "asOf": "2026-12-08"
+  },
+  "school-031": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 33466,
+    "academicYear": "2026–27",
+    "summary": "Published annual cost $33,466 (resident tuition, before aid).",
+    "asOf": "2026-12-08"
   }
 }
