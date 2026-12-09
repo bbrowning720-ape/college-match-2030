@@ -47,5 +47,41 @@
     "academicYear": "2026–27",
     "summary": "Published annual cost $33,466 (resident tuition, before aid).",
     "asOf": "2026-12-08"
+  },
+  "school-005": {
+    "score": 2,
+    "confidence": "moderate",
+    "annualCost": 53660,
+    "estimatedNetCost": 41660,
+    "academicYear": "2026–27",
+    "summary": "KU offers $12–16k annual GPA-based merit aid for 3.70–4.0; estimated $37.7–41.7k after award.",
+    "asOf": "2026-12-08"
+  },
+  "school-006": {
+    "score": 1,
+    "confidence": "moderate",
+    "annualCost": 49008,
+    "estimatedNetCost": 49008,
+    "academicYear": "2026–27",
+    "summary": "About $49k before aid; nonresident merit scholarships may substantially reduce tuition.",
+    "asOf": "2026-12-08"
+  },
+  "school-008": {
+    "score": 2,
+    "confidence": "moderate",
+    "annualCost": 42382,
+    "estimatedNetCost": 42382,
+    "academicYear": "2026–27",
+    "summary": "About $42k before aid; qualifying $1,000 scholarship can reduce annual cost to about $29k.",
+    "asOf": "2026-12-08"
+  },
+  "school-012": {
+    "score": 1,
+    "confidence": "moderate",
+    "annualCost": 68560,
+    "estimatedNetCost": 68560,
+    "academicYear": "2026–27",
+    "summary": "About $64–73k annually before aid; varies by major.",
+    "asOf": "2026-12-08"
   }
 }
