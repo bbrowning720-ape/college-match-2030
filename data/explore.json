@@ -234,7 +234,7 @@
     "housing": [
       "Maple Hall is part of Iowa State’s residential campus. Check where you would eat and what academic help is available near the halls.",
       "Explore housing options",
-      "https://www.housing.iastate.edu/academic-success/"
+      "https://www.housing.iastate.edu/halls/maple/"
     ],
     "study": [
       "Pre-vet advising, animal science, paid teaching-farm experience and internships.",
@@ -752,7 +752,7 @@
     "housing": [
       "Look at the Cape Girardeau halls and compare traditional rooms with other options on campus.",
       "Explore housing options",
-      "https://semo.edu/life-at-semo/living-on-campus/residence-halls/"
+      "https://semo.edu/life-at-semo/living-on-campus/"
     ],
     "study": [
       "Animal science or chemistry coursework can prepare you for veterinary school.",
@@ -1112,7 +1112,7 @@
   "school-031": {
     "site": "https://www.uco.edu/",
     "map": "https://www.uco.edu/about/locations/maps",
-    "tour": "https://www.uco.edu/admissions/visit/",
+    "tour": "https://connect.uco.edu/portal/ug_general_tours",
     "places": [
       "University Suites",
       "Ayers Kitchen",
@@ -1142,7 +1142,7 @@
     "cost": [
       "UCO’s cost page shows its student budget by living arrangement. Compare living on campus with living at home or off campus.",
       "Compare published student budgets",
-      "https://sites.uco.edu/admissions/aid/cost"
+      "https://www.uco.edu/admissions/aid/cost"
     ],
     "question": "If I commuted, where would I go to study or hang out between class and practice?"
   },
@@ -1238,7 +1238,7 @@
     "study": [
       "Biology provides a science foundation, but you will need to plan vet-school requirements individually.",
       "Explore the academic path",
-      "https://www.rsu.edu/wp-content/uploads/2024/10/2024-2025-SLOs.pdf#page=2"
+      "https://www.rsu.edu/degree-programs/biology/"
     ],
     "softball": [
       "Sophomore catcher Saylor Brown and sophomore utility player Rylee Bush earned regular roles in 2026.",
@@ -1592,7 +1592,7 @@
   },
   "school-044": {
     "site": "https://www.washburn.edu/",
-    "map": "https://www.washburn.edu/about/visit/index.html",
+    "map": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wusports.com/documents/2025/12/10/2025_Visitors_Guide.pdf#page=5",
     "tour": "https://www.washburn.edu/admissions/visit/index.html",
     "places": [
       "Lincoln Hall",
@@ -1623,7 +1623,7 @@
     "cost": [
       "Washburn lists the same undergraduate tuition across states. Look at how housing and meals change your total in Topeka.",
       "Check costs and eligibility",
-      "https://pubweb2-prod.washburn.edu/admissions/paying-for-college/financial-aid/cost-of-attendance.html"
+      "https://www.washburn.edu/admissions/paying-for-college/financial-aid/cost-of-attendance.html"
     ],
     "question": "What kind of research would I do as a Biology student preparing for vet school?"
   },
@@ -1790,7 +1790,7 @@
     "housing": [
       "Paris Junior College offers housing at its main campus. Check which halls are open to you and how to apply.",
       "Explore housing options",
-      "https://parisjc.edu/student-life/housing.php"
+      "https://www.parisjc.edu/student-life/housing.php"
     ],
     "study": [
       "Choose a 60-credit biology or agriculture transfer degree and plan your pre-vet classes.",
@@ -1805,12 +1805,12 @@
     "life": [
       "Paris Junior College has residence halls on the main campus, intramurals, and a recreation center. Students can get tutoring in person or online.",
       "Explore student life",
-      "https://parisjc.edu/student-life/index.php"
+      "https://www.parisjc.edu/student-life/index.php"
     ],
     "cost": [
       "Check the out-of-state total for living on campus in Paris, including housing and food.",
       "Check costs and eligibility",
-      "https://parisjc.edu/fin-aid/coa.php"
+      "https://www.parisjc.edu/fin-aid/coa.php"
     ],
     "question": "Could an adviser map out two years of classes for the four-year school I’m considering?"
   },
