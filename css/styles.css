@@ -79,7 +79,6 @@ main{padding:8px 10px 20px}
 .quick-votes [data-v=Pass][aria-pressed=true]{background:#f4d6d1;border-color:#a44f40;color:#873c30}
 .quick-votes [data-v=Maybe][aria-pressed=true]{background:#fff0bb;border-color:#98742e;color:#705317}
 .quick-votes [data-v=Interested][aria-pressed=true]{background:#6b46a6;color:white;border-color:#6b46a6}
-.quick-votes #star[aria-pressed=true]{background:#f7e9c4;color:#805d18;border-color:#b79540}
 h1{font-size:23px;margin:3px 0}.eyebrow{font-size:10px;letter-spacing:1px}
 .family-toolbar{margin:4px 0;gap:6px}.family-toolbar button{min-height:44px;padding:6px 10px}
 .progress{margin:5px 0 8px;height:5px}
@@ -147,7 +146,6 @@ body{background:#f8f7fa;color:var(--ink)}
 .school-logo{background:var(--lavender-soft);color:#513581}
 .quick-votes button{color:var(--ink)}
 .quick-votes [data-v=Interested][aria-pressed=true]{background:var(--lavender);color:#20152f;border-color:#9474c8}
-.quick-votes #star[aria-pressed=true]{background:var(--lavender-soft);color:#513581;border-color:#9474c8}
 .media-tabs button[aria-pressed=true]{color:#513581;box-shadow:inset 0 -3px #8969c4}
 .fit-bar i.filled{background:#9474c8}
 .fit-bar i:not(.filled){background:#e9e5ee}
@@ -232,6 +230,9 @@ button, .vote-dock, .quick-votes, .main-menu summary, .media-tabs button{touch-a
 .school-logo{background:transparent}
 .quick-votes{background:#e7def4;border-top-color:#d6c6ea}
 .quick-votes [data-v][aria-pressed=false]{background:#fff;border:1px solid #d2c1e8}
+.quick-votes #star{background:#fff;border:1px solid #000;color:#000}
+.quick-votes #star svg{fill:#fff;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.quick-votes #star[aria-pressed=true] svg{fill:#7c51b6}
 .explore-entry{display:block;margin:13px 0 19px;font-weight:750}
 .explore-page{max-width:620px}
 .explore-back{display:inline-flex;align-items:center;min-height:44px;font-weight:700}

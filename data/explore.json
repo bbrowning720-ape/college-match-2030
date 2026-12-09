@@ -73,6 +73,487 @@
     ],
     "question": "What would an Animal Science lab and an afternoon practice look like on the same day?"
   },
+  "school-003": {
+    "site": "https://missouri.edu/",
+    "map": "https://admissions.missouri.edu/visit/directions/",
+    "tour": "https://admissions.missouri.edu/visit/",
+    "places": [
+      "Mark Twain Hall",
+      "The MARKet at Mark Twain Hall",
+      "Ellis Library",
+      "Mizzou Softball Stadium"
+    ],
+    "housing": [
+      "Mark Twain Hall is one place to start. Compare room layouts, dining and how students get to lab buildings.",
+      "Explore housing options",
+      "https://housing.missouri.edu/"
+    ],
+    "study": [
+      "Pre-vet advising, animal internships and research opportunities.",
+      "Explore the academic path",
+      "https://medopp.missouri.edu/pre-veterinary-medicine/"
+    ],
+    "softball": [
+      "Two-way freshman Abby Carr started 56 games in 2026, including 19 in right field, and led Missouri in home runs and RBIs.",
+      "Read more about softball",
+      "https://mutigers.com/sports/softball/roster/season/2026/player/abby-carr"
+    ],
+    "life": [
+      "Look at Mizzou’s student groups, then check out the campus recreation trail that connects to Columbia’s paths.",
+      "Explore student life",
+      "https://admissions.missouri.edu/student-life/campus-activities/"
+    ],
+    "cost": [
+      "Check Mizzou’s nonresident budget and compare housing and meal costs before subtracting any grants or scholarships.",
+      "Check costs and eligibility",
+      "https://financialaid.missouri.edu/cost-of-attendance/undergraduate/"
+    ],
+    "question": "How early could I get animal-care experience through Mizzou’s pre-vet advising?"
+  },
+  "school-004": {
+    "site": "https://www.ou.edu/",
+    "map": "https://www.ou.edu/dam/homepage/visit/campus-map.pdf",
+    "tour": "https://www.ou.edu/admissions/visit",
+    "places": [
+      "Cross Village",
+      "Couch Restaurants",
+      "Bizzell Memorial Library",
+      "Love’s Field"
+    ],
+    "housing": [
+      "OU’s Norman campus has traditional halls, Cross Village and residential colleges. Look at how the room layouts and common spaces differ.",
+      "Explore housing options",
+      "https://ou.edu/housingandfood/housing/halls-and-apartments/residence-halls"
+    ],
+    "study": [
+      "Pre-vet course planning and advising; some animal science coursework may be taken elsewhere.",
+      "Explore the academic path",
+      "https://ou.edu/admissions/academics/veterinary-medicine"
+    ],
+    "softball": [
+      "Freshman infielder Gabbie Garcia started 59 games and earned NFCA All-America honors in 2025.",
+      "Read more about softball",
+      "https://soonersports.com/documents/download/2026/2/26/G16-21_OU_HomeOpener.pdf#page=46"
+    ],
+    "life": [
+      "OU’s Norman campus offers several styles of first-year housing, including residential colleges. You can join student groups, play intramurals, or get tutoring through Residence Life.",
+      "Explore student life",
+      "https://ou.edu/campuslife/"
+    ],
+    "cost": [
+      "Start with OU’s Oklahoma-resident estimate for Norman. Check how the total changes with your housing choice.",
+      "Check costs and eligibility",
+      "https://www.ou.edu/admissions/affordability/cost"
+    ],
+    "question": "Where do pre-vet students in Norman take animal nutrition if their target vet school requires it?"
+  },
+  "school-005": {
+    "site": "https://www.ku.edu/",
+    "map": "https://parking.ku.edu/sites/parking/files/documents/parkingmap.pdf",
+    "tour": "https://go2.ku.edu/portal/campusvisit",
+    "places": [
+      "KU’s scholarship halls",
+      "Kansas Union dining",
+      "Watson Library",
+      "Arrocha Ballpark"
+    ],
+    "housing": [
+      "KU’s scholarship halls are small communities where students help run the house. Compare that setup with a regular residence hall.",
+      "Explore housing options",
+      "https://housing.ku.edu/neighborhoods"
+    ],
+    "study": [
+      "Pre-vet advising and a student club, with guidance on finding animal experience.",
+      "Explore the academic path",
+      "https://prehealth.ku.edu/veterinary"
+    ],
+    "softball": [
+      "True freshman Ella Boyer started 55 games at catcher and utility in 2026, hit 19 home runs and was the Big 12’s unanimous Freshman of the Year.",
+      "Read more about softball",
+      "https://kuathletics.com/news/2026/5/19/ella-boyer-named-freshman-all-america-by-softball-america"
+    ],
+    "life": [
+      "KU has four housing neighborhoods, including scholarship halls. The Ambler center offers club sports and fitness, and Watkins provides campus health services.",
+      "Explore student life",
+      "https://admissions.ku.edu/explore/student-life"
+    ],
+    "cost": [
+      "KU offers GPA-based merit scholarships for nonresidents. Compare the award you might qualify for with the full cost of living in Lawrence.",
+      "Check costs and eligibility",
+      "https://admissions.ku.edu/afford/scholarships"
+    ],
+    "question": "How does living in a scholarship hall work if I have away games on chore days?"
+  },
+  "school-006": {
+    "site": "https://www.unl.edu/",
+    "map": "https://maps.unl.edu/",
+    "tour": "https://admissions.unl.edu/visit/explore-campus/",
+    "places": [
+      "Abel Hall on City Campus",
+      "Abel Dining Center",
+      "Animal Science Complex on East Campus",
+      "Bowlin Stadium"
+    ],
+    "housing": [
+      "Start with City Campus halls such as Abel, then check which pre-vet classes would be on East Campus.",
+      "Explore housing options",
+      "https://housing.unl.edu/residence-life/"
+    ],
+    "study": [
+      "Specialized pre-vet classes, one-on-one advising and hands-on work with animals.",
+      "Explore the academic path",
+      "https://vbms.unl.edu/major/pre-veterinary-medicine/"
+    ],
+    "softball": [
+      "Samantha Bland started 50 games as a freshman, mostly in the outfield, and made the Big Ten All-Freshman Team.",
+      "Read more about softball",
+      "https://storage.googleapis.com/huskers-com-prod/2026/01/27/CKxCMdQXo2USLXNGoFqRq4rv5ptsWY34D5F6Z7RJ.pdf#page=27"
+    ],
+    "life": [
+      "Nebraska pairs nearly 500 student organizations with pools and gyms. Its City Campus connects directly to downtown Lincoln’s food, shops, and arts venues.",
+      "Explore student life",
+      "https://www.unl.edu/life-nebraska/involvement-support/"
+    ],
+    "cost": [
+      "Compare Nebraska’s nonresident budget with its merit scholarships before deciding what a year in Lincoln might cost.",
+      "Check costs and eligibility",
+      "https://financialaid.unl.edu/cost/estimated-cost-attendance/2026-2027/"
+    ],
+    "question": "How do pre-vet students get between East Campus labs and City Campus housing on a busy day?"
+  },
+  "school-007": {
+    "site": "https://www.iastate.edu/",
+    "map": "https://www.fpm.iastate.edu/maps/",
+    "tour": "https://www.iastate.edu/admission-and-aid/visit",
+    "places": [
+      "Maple Hall",
+      "Seasons Marketplace",
+      "Parks Library",
+      "Cyclone Sports Complex"
+    ],
+    "housing": [
+      "Maple Hall is part of Iowa State’s residential campus. Check where you would eat and what academic help is available near the halls.",
+      "Explore housing options",
+      "https://www.housing.iastate.edu/academic-success/"
+    ],
+    "study": [
+      "Pre-vet advising, animal science, paid teaching-farm experience and internships.",
+      "Explore the academic path",
+      "https://vetmed.iastate.edu/future-dvm-students/prospective-student-information/preparing-for-vet-school/college-student-information/pre-vet-checklist/"
+    ],
+    "softball": [
+      "Jessie Clemons led Iowa State in batting as a freshman while starting at several infield and outfield positions.",
+      "Read more about softball",
+      "https://cyclones.com/sports/softball/roster/jessie-clemons/15081"
+    ],
+    "life": [
+      "Iowa State’s Memorial Union brings student groups and services together. Ames offers arts and entertainment, and the campus has a large intramural program and an Academic Success Center.",
+      "Explore student life",
+      "https://www.iastate.edu/life-at-iowa-state"
+    ],
+    "cost": [
+      "Check Iowa State’s nonresident budget and pay attention to housing and meals as well as tuition.",
+      "Check costs and eligibility",
+      "https://financialaid.iastate.edu/getting-started/cost/cost-of-attendance/undergraduate-students/"
+    ],
+    "question": "Can a first-year student work at an Iowa State teaching farm during softball season?"
+  },
+  "school-008": {
+    "site": "https://www.ttu.edu/",
+    "map": "https://www.ttu.edu/map/",
+    "tour": "https://www.ttu.edu/admissions/visit-events/",
+    "places": [
+      "Chitwood Hall",
+      "Sam’s Place West",
+      "Texas Tech University Library",
+      "Rocky Johnson Field"
+    ],
+    "housing": [
+      "Compare the residence halls and see what in-hall academic support would be available when science classes get busy.",
+      "Explore housing options",
+      "https://www.depts.ttu.edu/housing/"
+    ],
+    "study": [
+      "Animal science and hands-on animal experience. Texas Tech's vet school currently has residency restrictions.",
+      "Explore the academic path",
+      "https://www.ttu.edu/programs/bachelors/pre-vet/"
+    ],
+    "softball": [
+      "Bailey Lindemuth and Hailey Toney started on the left side of Texas Tech’s infield as freshmen in 2025.",
+      "Read more about softball",
+      "https://texastech.com/sports/softball/roster/bailey-lindemuth/13331"
+    ],
+    "life": [
+      "Texas Tech has a leisure pool, intramurals, student clubs, and residence-hall tutoring. It’s a large residential campus in Lubbock.",
+      "Explore student life",
+      "https://www.depts.ttu.edu/studentengagement/SYE/getinvolved.php"
+    ],
+    "cost": [
+      "A qualifying scholarship may help a nonresident pay a lower tuition rate. Ask which Texas Tech awards meet the rules.",
+      "Check costs and eligibility",
+      "https://www.depts.ttu.edu/admissions/OutofState/"
+    ],
+    "question": "How would my Oklahoma residency affect the vet schools I should plan for?"
+  },
+  "school-009": {
+    "site": "https://www.tamu.edu/",
+    "map": "https://www.tamu.edu/maps/index.html",
+    "tour": "https://www.tamu.edu/visit/campus-visits-and-tours.html",
+    "places": [
+      "Hullabaloo Hall",
+      "Sbisa Dining Hall",
+      "Kleberg Animal and Food Sciences Center",
+      "Davis Diamond"
+    ],
+    "housing": [
+      "Texas A&M has residence halls and apartments. Look for a hall near the spots you would use most often.",
+      "Explore housing options",
+      "https://reslife.tamu.edu/living-on-campus/"
+    ],
+    "study": [
+      "Animal science, pre-vet advising and required hands-on or research experience.",
+      "Explore the academic path",
+      "https://catalog.tamu.edu/undergraduate/agriculture-life-sciences/animal-science/bs-science-option/"
+    ],
+    "softball": [
+      "Kelsey Mathis finished her freshman season starting in right field. Her bio shows how she worked into the lineup.",
+      "Read more about softball",
+      "https://12thman.com/sports/softball/roster/season/2026/player/kelsey-mathis"
+    ],
+    "life": [
+      "Texas A&M has Aggie traditions, lots of student organizations, and a large recreation center. Residence Life also offers tutoring and study spaces.",
+      "Explore student life",
+      "https://www.tamu.edu/campus-community/student-life/index.html"
+    ],
+    "cost": [
+      "Compare Texas A&M’s nonresident costs for your major. If you see a scholarship or tuition waiver, check how it applies before using it in your budget.",
+      "Check costs and eligibility",
+      "https://catalog.tamu.edu/undergraduate/tuition-fees-financial-information/"
+    ],
+    "question": "Which hands-on Animal Science options can first-year students try before choosing a focus?"
+  },
+  "school-010": {
+    "site": "https://www.baylor.edu/",
+    "map": "https://map.baylor.edu/",
+    "tour": "https://apply.baylor.edu/portal/visit_experience",
+    "places": [
+      "Brooks Residential College",
+      "Penland Dining Hall",
+      "Moody Memorial Library",
+      "Getterman Stadium"
+    ],
+    "housing": [
+      "Baylor’s residential colleges mix student housing with campus programs. Compare them with the science-focused Living-Learning Center.",
+      "Explore housing options",
+      "https://cll.web.baylor.edu/about-cll/campus-living-learning"
+    ],
+    "study": [
+      "Pre-vet advising, science classes and research opportunities, with a science-focused housing option.",
+      "Explore the academic path",
+      "https://prehealth.web.baylor.edu/advising/programs/pre-veterinary-medicine"
+    ],
+    "softball": [
+      "Baylor’s player profiles show young players earning starts.",
+      "Read more about softball",
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/baylorbears.com/documents/2026/1/26/2026_BU_Softball_Almanac.pdf?timestamp=20260126115129#page=13"
+    ],
+    "life": [
+      "Baylor brings together Christian campus life, residence halls, intramurals at the McLane Student Life Center, and tutoring at the Foster Success Center.",
+      "Explore student life",
+      "https://admissions.web.baylor.edu/about-baylor/campus-life/student-activities"
+    ],
+    "cost": [
+      "Put Baylor’s tuition, housing and meals next to any grants or scholarships you could qualify for.",
+      "Check costs and eligibility",
+      "https://admissions.web.baylor.edu/costs-financial-aid"
+    ],
+    "question": "What would living in a science-focused community add to my first year at Baylor?"
+  },
+  "school-011": {
+    "site": "https://www.uh.edu/",
+    "map": "https://www.uh.edu/infotech/services/campusmap/",
+    "tour": "https://www.uh.edu/undergraduate-admissions/visit/",
+    "places": [
+      "Cougar Village I",
+      "Moody Towers Dining Commons",
+      "M.D. Anderson Library",
+      "Cougar Softball Stadium"
+    ],
+    "housing": [
+      "Compare Cougar Village with other campus housing and see which dining options you would use between classes and practice.",
+      "Explore housing options",
+      "https://www.uh.edu/housing/housing-options/"
+    ],
+    "study": [
+      "Pre-vet science classes and advising; animal nutrition and public speaking may need to be taken elsewhere.",
+      "Explore the academic path",
+      "https://www.uh.edu/health-professions-advising/areas/other-health-careers/veterinary/index.php"
+    ],
+    "softball": [
+      "Freshmen RyLee Gardner and Leilani Garcia started 42 and 29 games in 2026.",
+      "Read more about softball",
+      "https://uhcougars.com/sports/softball/roster/gardner-rylee/10384"
+    ],
+    "life": [
+      "Houston has a large recreation center and hundreds of student groups. Take a look at what is available on campus and where to get tutoring.",
+      "Explore student life",
+      "https://www.uh.edu/ussc/undergradss/resources/"
+    ],
+    "cost": [
+      "Houston’s tuition can vary by college and major. Use the rate for your program and check the cost of housing separately.",
+      "Check costs and eligibility",
+      "https://www.uh.edu/one-stop/financial/undergraduate/tuition-fees/tuition/"
+    ],
+    "question": "Where can Houston students take animal nutrition while staying on track for their degree?"
+  },
+  "school-012": {
+    "site": "https://www.utexas.edu/",
+    "map": "https://landmarks.utexas.edu/sites/default/files/2025-09/CampusMap_2025_Web.pdf",
+    "tour": "https://admissions.utexas.edu/explore/visit-campus/",
+    "places": [
+      "Jester Center",
+      "Jester Second Floor Dining",
+      "Perry–Castañeda Library",
+      "Red and Charline McCombs Field"
+    ],
+    "housing": [
+      "Jester puts housing and dining in the same complex. Compare it with a smaller residence hall to see which feels right.",
+      "Explore housing options",
+      "https://catalog.utexas.edu/general-information/student-services/university-housing-and-dining/"
+    ],
+    "study": [
+      "Pre-vet advising and a science course plan. Animal nutrition is not offered on campus.",
+      "Explore the academic path",
+      "https://healthprofessions.utexas.edu/health-professions/pre-veterinary-pathway"
+    ],
+    "softball": [
+      "Leighann Goode earned freshman All-America honors and set career highs with 10 homers and 43 RBIs as a junior.",
+      "Read more about softball",
+      "https://texaslonghorns.com/sports/softball/roster/goode-leighann/15150"
+    ],
+    "life": [
+      "UT Austin has more than 1,000 student organizations and 15 residence halls. You can use campus rec programs or head into Austin for music, arts, and food.",
+      "Explore student life",
+      "https://www.utexas.edu/campus-life/student-involvement"
+    ],
+    "cost": [
+      "UT Austin’s estimate varies by major and residency. Check the nonresident estimate for the major you are considering.",
+      "Check costs and eligibility",
+      "https://onestop.utexas.edu/managing-costs/cost-tuition-rates/cost-of-attendance/"
+    ],
+    "question": "How do UT Austin pre-vet students fit animal nutrition into their plan if it is offered elsewhere?"
+  },
+  "school-013": {
+    "site": "https://www.missouristate.edu/",
+    "map": "https://map.missouristate.edu/",
+    "tour": "https://www.missouristate.edu/admissions/visitcampus/",
+    "places": [
+      "Hammons House",
+      "Garst Dining Center",
+      "Bear CLAW in Meyer Library",
+      "Killian Stadium"
+    ],
+    "housing": [
+      "Start with Hammons House and look at how the housing and dining options fit around the Springfield campus.",
+      "Explore housing options",
+      "https://reslife.missouristate.edu/"
+    ],
+    "study": [
+      "Dedicated pre-vet advisers and a streamlined academic pathway toward Mizzou’s veterinary school.",
+      "Explore the academic path",
+      "https://ag.missouristate.edu/ASC/PreVet/AdmissionReq.htm"
+    ],
+    "softball": [
+      "Outfielder Brynn Romine went from 34 freshman starts to 47 as a sophomore and raised her average from .232 to .278.",
+      "Read more about softball",
+      "https://missouristatebears.com/documents/download/2026/3/7/Full_PDF.pdf#page=22"
+    ],
+    "life": [
+      "Missouri State has 300-plus student groups, a recreation program with aquatics and outdoor activities, and peer tutoring through Bear CLAW in Meyer Library.",
+      "Explore student life",
+      "https://www.missouristate.edu/admissions/campus-life-and-traditions.htm"
+    ],
+    "cost": [
+      "Compare Missouri State’s nonresident estimate with any award you could receive for living and studying in Springfield.",
+      "Check costs and eligibility",
+      "https://www.missouristate.edu/FinancialAid/cost-of-attendance.htm"
+    ],
+    "question": "What are the first steps for a Missouri State student interested in the pathway to Mizzou’s vet school?"
+  },
+  "school-014": {
+    "site": "https://www.wichita.edu/",
+    "map": "https://www.wichita.edu/about/maps_directions.php",
+    "tour": "https://www.wichita.edu/admissions/visit_campus.php",
+    "places": [
+      "Shocker Hall",
+      "Shocker Dining",
+      "Shocker Success Center",
+      "Wilkins Stadium"
+    ],
+    "housing": [
+      "Shocker Hall has suite-style options for first-year students. Look at the layouts and where you would eat.",
+      "Explore housing options",
+      "https://www.wichita.edu/student_life/housing/"
+    ],
+    "study": [
+      "Science classes and a pre-vet course guide aligned with Kansas State’s veterinary requirements.",
+      "Explore the academic path",
+      "https://www.wichita.edu/academics/fairmount_las/advising/premed/VeterinaryMedicine.php"
+    ],
+    "softball": [
+      "Kinzey Woody earned freshman All-America honors in 2026 after turning around a slow start.",
+      "Read more about softball",
+      "https://goshockers.com/news/2026/5/19/softball-america-names-woody-freshman-all-american.aspx"
+    ],
+    "life": [
+      "Wichita State has suite-style first-year housing and a Shocker Success Center that brings dozens of student services into one place.",
+      "Explore student life",
+      "https://www.wichita.edu/student_life/"
+    ],
+    "cost": [
+      "Wichita State’s Shocker City Partnership lists Tulsa County. Check whether you qualify for its tuition rate and how to keep it.",
+      "Check costs and eligibility",
+      "https://www.wichita.edu/admissions/undergraduate/tuition_programs/shocker_city.php"
+    ],
+    "question": "Could the Shocker City tuition rate apply to me as a Tulsa County student, and how do I keep it?"
+  },
+  "school-015": {
+    "site": "https://utulsa.edu/",
+    "map": "https://utulsa.edu/wp-content/uploads/2024/09/ACTUALLY-FINAL-Campus-Map-2024-parking.pdf",
+    "tour": "https://utulsa.edu/admissions/visit/",
+    "places": [
+      "Hardesty Hall",
+      "Pat Case Dining Center",
+      "McFarlin Library",
+      "Collins Family Softball Complex"
+    ],
+    "housing": [
+      "Tulsa has residence halls and apartment villages. See which options are open to first-year students.",
+      "Explore housing options",
+      "https://utulsa.edu/student-life/campus-living/housing/"
+    ],
+    "study": [
+      "Pre-health advising and science research; plan veterinary prerequisites with an adviser.",
+      "Explore the academic path",
+      "https://utulsa.edu/programs/pre-med/"
+    ],
+    "softball": [
+      "Outfielder Annika Dill started all 54 games as a freshman and hit .270.",
+      "Read more about softball",
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/tulsahurricane.com/documents/2026/3/30/TU_2026_Media_Guide.pdf?timestamp=20260330083316#page=14"
+    ],
+    "life": [
+      "Tulsa has five residence halls, six apartment villages, and more than 65 student organizations. The Collins Fitness Center offers fitness classes and intramurals.",
+      "Explore student life",
+      "https://utulsa.edu/student-life/"
+    ],
+    "cost": [
+      "Use Tulsa’s on-campus and living-at-home estimates to see how commuting from the Tulsa area might change the cost.",
+      "Check costs and eligibility",
+      "https://utulsa.edu/tuition-aid/tuition-costs/federal-cost-of-attendance-2026-27/"
+    ],
+    "question": "Who would help me build a pre-vet course plan and find animal-care experience in Tulsa?"
+  },
   "school-016": {
     "site": "https://uca.edu/",
     "map": "https://uca.edu/actm/files/2023/02/Campus-Map-Color.pdf",
@@ -109,6 +590,524 @@
       "https://uca.edu/studentaccounts/fee-waivers/"
     ],
     "question": "What helped young infielders at UCA earn more starts in their second season?"
+  },
+  "school-017": {
+    "site": "https://www.unt.edu/",
+    "map": "https://facilities.unt.edu/maps.html",
+    "tour": "https://tours.unt.edu/",
+    "places": [
+      "Bruce Hall",
+      "University Union dining",
+      "Willis Library",
+      "Lovelace Stadium"
+    ],
+    "housing": [
+      "Start with Bruce Hall, then compare the room setup and meal options with one of UNT’s other halls.",
+      "Explore housing options",
+      "https://housing.unt.edu/"
+    ],
+    "study": [
+      "Pre-vet advising and a club that connects students with animal experience.",
+      "Explore the academic path",
+      "https://healthcareers.unt.edu/pathways/preveterinary.html"
+    ],
+    "softball": [
+      "Freshman infielder Ausha Moore made the American Conference All-Freshman and tournament teams in 2025.",
+      "Read more about softball",
+      "https://meangreensports.com/sports/softball/roster/moore-ausha/7012"
+    ],
+    "life": [
+      "UNT has 15 residence halls and a campus scene with intramurals, live music and arts. Denton adds more to do, and the Learning Center has one-on-one tutoring.",
+      "Explore student life",
+      "https://www.unt.edu/student-life.html"
+    ],
+    "cost": [
+      "Start with UNT’s nonresident estimate and ask which awards, if any, would qualify you for a tuition waiver.",
+      "Check costs and eligibility",
+      "https://financialaid.unt.edu/undergraduate"
+    ],
+    "question": "How do students in UNT’s pre-vet club find animal-care experience in Denton?"
+  },
+  "school-018": {
+    "site": "https://www.tarleton.edu/",
+    "map": "https://map.tarleton.edu/",
+    "tour": "https://www.tarleton.edu/visit/campustours/",
+    "places": [
+      "Stephenville residence halls",
+      "Stephenville Dining Hall",
+      "Dick Smith Library",
+      "Tarleton State Softball Complex"
+    ],
+    "housing": [
+      "Focus on Stephenville housing for this softball program. Compare the halls and see where students go for tutoring.",
+      "Explore housing options",
+      "https://www.tarleton.edu/housing/"
+    ],
+    "study": [
+      "Animal science, livestock and wildlife experience, plus a special pathway to Texas A&M’s vet school.",
+      "Explore the academic path",
+      "https://www.tarleton.edu/coanr/pre-vet-options/"
+    ],
+    "softball": [
+      "Jaelynn Duke raised her average from .295 to .321 and earned first-team All-WAC as a sophomore.",
+      "Read more about softball",
+      "https://tarletonsports.com/sports/softball/roster/jaelynn-duke/12263"
+    ],
+    "life": [
+      "In Stephenville, you can join a student group, try intramurals or check out the recreation center’s challenge course.",
+      "Explore student life",
+      "https://www.tarleton.edu/ses/campus-involvement/"
+    ],
+    "cost": [
+      "Use Tarleton’s undergraduate cost page to compare the nonresident budget with your housing choice in Stephenville.",
+      "Check costs and eligibility",
+      "https://www.tarleton.edu/finaid/cost/undergraduate/"
+    ],
+    "question": "What livestock experience could I get in my first year at Tarleton?"
+  },
+  "school-019": {
+    "site": "https://www.shsu.edu/",
+    "map": "https://www.shsu.edu/about/documents/campus_map.pdf.pdf",
+    "tour": "https://www.shsu.edu/visit/",
+    "places": [
+      "Huntsville residence halls",
+      "Old Main Market",
+      "Newton Gresham Library",
+      "Bearkat Softball Complex"
+    ],
+    "housing": [
+      "Look at the Huntsville halls and ask how students get from their rooms to Gibbs Ranch for labs.",
+      "Explore housing options",
+      "https://www.shsu.edu/offices-departments/residence-life/"
+    ],
+    "study": [
+      "Animal science degree with pre-vet classes, faculty advising and direct work with animals at Gibbs Ranch.",
+      "Explore the academic path",
+      "https://www.shsu.edu/academics/majors-programs/animal-science-pre-veterinary-medicine"
+    ],
+    "softball": [
+      "Freshman center fielder Sophia Lundstrom earned first-team All-Conference USA in 2026.",
+      "Read more about softball",
+      "https://gobearkats.com/news/2026/5/5/softball-kats-well-represented-on-all-cusa-softball-teams"
+    ],
+    "life": [
+      "Sam Houston State has an on-campus bowling alley, residence life, and tutoring in several subjects. Huntsville adds history and outdoor recreation close to campus.",
+      "Explore student life",
+      "https://www.shsu.edu/campus-life/"
+    ],
+    "cost": [
+      "Check the Sam Houston nonresident budget and how much housing and meals are expected to add in Huntsville.",
+      "Check costs and eligibility",
+      "https://www.shsu.edu/cost-aid/cost-attendance"
+    ],
+    "question": "Do first-year Animal Science students take labs at Gibbs Ranch, and how do they get there?"
+  },
+  "school-020": {
+    "site": "https://www.sfasu.edu/",
+    "map": "https://www.sfasu.edu/docs/maps/campus-map.pdf",
+    "tour": "https://www.sfasu.edu/visit/guided-campus-tours",
+    "places": [
+      "Nacogdoches residence halls",
+      "Baker Pattillo Student Center dining",
+      "Ralph W. Steen Library",
+      "SFA Softball Field at the Pete Smith Athletic Complex"
+    ],
+    "housing": [
+      "Compare the room types and rates for SFA’s Nacogdoches residence halls.",
+      "Explore housing options",
+      "https://www.sfasu.edu/reslife"
+    ],
+    "study": [
+      "Animal science with pre-vet courses, animal handling, internships and opportunities to assist with veterinary procedures.",
+      "Explore the academic path",
+      "https://www.sfasu.edu/academics/majors-programs/agriculture-bs-animal-science-pre-veterinary"
+    ],
+    "softball": [
+      "Sophomore shortstop Jamie Varga started all 56 games in 2026 and drew 32 walks.",
+      "Read more about softball",
+      "https://sfajacks.com/sports/softball/roster/2026"
+    ],
+    "life": [
+      "SFA offers different housing options, student events and traditions, and recreation on its Nacogdoches campus. Student services include academic support.",
+      "Explore student life",
+      "https://www.sfasu.edu/campus-life"
+    ],
+    "cost": [
+      "SFA publishes a border-state rate. Ask what an Oklahoma student must document to qualify.",
+      "Check costs and eligibility",
+      "https://www.sfasu.edu/cost-aid"
+    ],
+    "question": "Which animal-handling courses could I take in my first year at SFA?"
+  },
+  "school-021": {
+    "site": "https://semo.edu/",
+    "map": "https://semo.edu/map/",
+    "tour": "https://semo.edu/admissions/visit/",
+    "places": [
+      "Cape Girardeau residence halls",
+      "University Center dining",
+      "Kent Library",
+      "Southeast Softball Complex"
+    ],
+    "housing": [
+      "Look at the Cape Girardeau halls and compare traditional rooms with other options on campus.",
+      "Explore housing options",
+      "https://semo.edu/life-at-semo/living-on-campus/residence-halls/"
+    ],
+    "study": [
+      "Animal science or chemistry coursework can prepare you for veterinary school.",
+      "Explore the academic path",
+      "https://semo.edu/colleges-departments/stem/stgeorge-pathway-prevet"
+    ],
+    "softball": [
+      "As a freshman, Lilly Blagoue played in 38 games and started 13. Her roster bio shows where she contributed.",
+      "Read more about softball",
+      "https://semoredhawks.com/sports/softball/roster/lilly-blagoue/13281"
+    ],
+    "life": [
+      "SEMO has traditional halls and a campus aquatics center. The Student Activities Council runs events, and tutoring is available in person or online.",
+      "Explore student life",
+      "https://semo.edu/life-at-semo/"
+    ],
+    "cost": [
+      "SEMO lists a domestic tuition rate. Compare the total for living on campus with the amount you would pay after aid.",
+      "Check costs and eligibility",
+      "https://semo.edu/student-support/financial-services/cost/"
+    ],
+    "question": "How would my first year differ if I chose Animal Science instead of Chemistry for pre-vet?"
+  },
+  "school-022": {
+    "site": "https://siu.edu/",
+    "map": "https://studentcenter.siu.edu/_common/documents/forms-policies-rates/map-siu.pdf",
+    "tour": "https://myfuture.siu.edu/portal/on_campus_visit",
+    "places": [
+      "East Campus residence halls",
+      "Trueblood Dining Hall",
+      "Morris Library",
+      "Charlotte West Stadium"
+    ],
+    "housing": [
+      "Start with the East Campus halls near Trueblood Dining. Residence-hall councils are one way to get involved where you live.",
+      "Explore housing options",
+      "https://housing.siu.edu/"
+    ],
+    "study": [
+      "Choose animal science or zoology and work with a health professions advisor on vet school preparation.",
+      "Explore the academic path",
+      "https://catalog.siu.edu/colleges/calps.php"
+    ],
+    "softball": [
+      "Brooklynn Danielson earned MVC Freshman of the Year, and Hayden Kurtz earned her first All-MVC honor after hitting .343 with six home runs in 2026.",
+      "Read more about softball",
+      "https://siusalukis.com/sports/softball/roster/brooklynn-danielson/9625"
+    ],
+    "life": [
+      "SIU Carbondale has 300-plus student groups, residence-hall councils, and club sports. Its Touch of Nature center offers outdoor programs near the Shawnee National Forest.",
+      "Explore student life",
+      "https://studentlife.siu.edu/"
+    ],
+    "cost": [
+      "SIU lists resident tuition for domestic undergraduates. Compare what you would pay for housing and other expenses in Carbondale.",
+      "Check costs and eligibility",
+      "https://siu.edu/costs/"
+    ],
+    "question": "What animal or field experience would I get in Animal Science versus Zoology?"
+  },
+  "school-023": {
+    "site": "https://www.murraystate.edu/",
+    "map": "https://www.murraystate.edu/about/CampusMap.aspx",
+    "tour": "https://www.murraystate.edu/campus/visit/index.aspx",
+    "places": [
+      "Murray State’s residential colleges",
+      "Winslow Dining Hall",
+      "Waterfield Library",
+      "Racer Field"
+    ],
+    "housing": [
+      "Murray State organizes its halls into residential colleges. Students can attend activities with other students and staff from their college.",
+      "Explore housing options",
+      "https://www.murraystate.edu/campus/Housing/"
+    ],
+    "study": [
+      "Pre-vet track with a 300-hour animal care internship and clinical training facilities.",
+      "Explore the academic path",
+      "https://www.murraystate.edu/programs/soa/prevet.aspx"
+    ],
+    "softball": [
+      "Katy Huels started every game as a freshman in 2026, and Kenley Minor started 46 as a freshman in 2025.",
+      "Read more about softball",
+      "https://goracers.com/sports/softball/roster/huels-katy/11878"
+    ],
+    "life": [
+      "Murray State in Kentucky organizes campus housing into residential colleges, where faculty and student staff run events. It also has the Bauernfeind Wellness Center and peer tutoring.",
+      "Explore student life",
+      "https://www.murraystate.edu/campus/index.aspx"
+    ],
+    "cost": [
+      "Start with the nonresident estimate for Murray State in Kentucky and check the housing and meal charges separately.",
+      "Check costs and eligibility",
+      "https://murraystate.edu/admissions/BursarsOffice/tuition/UndergraduateTuition.aspx"
+    ],
+    "question": "When do students usually complete the animal-care internship, and where do they do it?"
+  },
+  "school-024": {
+    "site": "https://www.uta.edu/",
+    "map": "https://www.uta.edu/~/media/project/website/maps/pdf/UTA%20Campus%20Map.pdf",
+    "tour": "https://www.uta.edu/admissions/visit",
+    "places": [
+      "West Hall",
+      "The Commons dining",
+      "Central Library",
+      "Allan Saxe Field"
+    ],
+    "housing": [
+      "West Hall is one residence hall to look at. UTA also offers apartments, so check who can apply for each option.",
+      "Explore housing options",
+      "https://www.uta.edu/campus-ops/housing/reshalls/west-hall"
+    ],
+    "study": [
+      "Pre-vet course planning, health professions advising and a pre-vet society.",
+      "Explore the academic path",
+      "https://www.uta.edu/academics/schools-colleges/science/degree-programs/health-professions/additional-pre-health-studies"
+    ],
+    "softball": [
+      "In 2026, freshman infielder Valeria Feeney started 43 games and hit .347.",
+      "Read more about softball",
+      "https://utamavs.com/sports/softball/roster/valeria-feeney/15020"
+    ],
+    "life": [
+      "UT Arlington has 300-plus student organizations, intramurals, and clubs. Students can choose halls or campus apartments and get tutoring and peer coaching.",
+      "Explore student life",
+      "https://www.uta.edu/student-affairs/get-involved"
+    ],
+    "cost": [
+      "UTA has merit awards that may help with nonresident tuition. Compare the full Arlington budget with any award you would qualify for.",
+      "Check costs and eligibility",
+      "https://www.uta.edu/administration/fao/average-cost"
+    ],
+    "question": "Which clubs or local organizations help UTA students get hands-on animal experience?"
+  },
+  "school-025": {
+    "site": "https://www.latech.edu/",
+    "map": "https://www.latech.edu/about/campus-map.php",
+    "tour": "https://www.latech.edu/admissions/visit.php",
+    "places": [
+      "Ruston residence halls",
+      "Tech Table",
+      "Prescott Memorial Library",
+      "Dr. Billy Bundrick Field"
+    ],
+    "housing": [
+      "Compare residence halls in Ruston and check which buildings are easiest to reach from your classes.",
+      "Explore housing options",
+      "https://www.latech.edu/student-life/housing-and-dining/housing/index.php"
+    ],
+    "study": [
+      "Animal science pre-vet concentration with hands-on labs using university-owned animals.",
+      "Explore the academic path",
+      "https://www.latech.edu/academics/degrees-programs/applied-natural-sciences/animal-science-bs.php"
+    ],
+    "softball": [
+      "Outfielder Allie Furr moved from the CUSA All-Freshman Team to second-team All-CUSA.",
+      "Read more about softball",
+      "https://latechsports.com/sports/softball/roster/allie-furr/14709"
+    ],
+    "life": [
+      "Louisiana Tech has more than 160 organizations and 14 intramural sports. The Lambright recreation center is free for enrolled students, and student services include career guidance.",
+      "Explore student life",
+      "https://www.latech.edu/student-life/student-support-and-resources/intramural-sports-recreation/lambright-sports-wellness-center/index.php"
+    ],
+    "cost": [
+      "Louisiana Tech’s Bulldog Out-of-State Fee Waiver has academic requirements. Check the details for Oklahoma students.",
+      "Check costs and eligibility",
+      "https://www.latech.edu/admissions/scholarships/freshman-scholarships.php"
+    ],
+    "question": "What animal labs could I take early in the pre-vet concentration?"
+  },
+  "school-026": {
+    "site": "https://acu.edu/",
+    "map": "https://acu.edu/about/campus-map/",
+    "tour": "https://acu.edu/about/visit-us/visit/",
+    "places": [
+      "Abilene residence halls",
+      "The Bean dining hall",
+      "Brown Library",
+      "Poly Wells Field"
+    ],
+    "housing": [
+      "Look up first-year halls and see which ones sit near the dining hall or science buildings.",
+      "Explore housing options",
+      "https://acu.edu/student-life/life-on-campus/"
+    ],
+    "study": [
+      "Animal science pre-vet track and hands-on learning at a 400-acre working farm.",
+      "Explore the academic path",
+      "https://acu.edu/academics/undergraduate/bachelor-of-science-in-animal-science/"
+    ],
+    "softball": [
+      "Julianna Martinez started 41 games mostly in the outfield as a freshman and 14 as a sophomore.",
+      "Read more about softball",
+      "https://acusports.com/sports/softball/roster/martinez-julianna/10963"
+    ],
+    "life": [
+      "Abilene Christian offers campus housing, productions, and recreational leagues for different skill levels. Its Alpha Scholars program offers tutoring and accommodation support.",
+      "Explore student life",
+      "https://acu.edu/student-life/"
+    ],
+    "cost": [
+      "Compare ACU’s tuition, housing and meals with any grants or merit awards that could reduce the price.",
+      "Check costs and eligibility",
+      "https://acu.edu/admissions-aid/undergraduate/tuition-and-fees"
+    ],
+    "question": "Could I see ACU’s working farm and hear how first-year students use it?"
+  },
+  "school-027": {
+    "site": "https://www.txst.edu/",
+    "map": "https://www.facilities.txst.edu/pdc/maps.html",
+    "tour": "https://www.admissions.txst.edu/visit/campus-tours.html",
+    "places": [
+      "San Marcos residence halls",
+      "Harris Dining Hall",
+      "Alkek Library",
+      "Bobcat Softball Stadium"
+    ],
+    "housing": [
+      "Compare the San Marcos halls and see where each one sits relative to the library and softball stadium.",
+      "Explore housing options",
+      "https://www.reslife.txst.edu/"
+    ],
+    "study": [
+      "Animal science pre-vet major or minor, hands-on animal experience and a pre-vet society.",
+      "Explore the academic path",
+      "https://advising.txst.edu/university-advising-center/pre-professional/pre-veterinary.html"
+    ],
+    "softball": [
+      "Second baseman Kat Zarate started all 58 games in 2026 and hit 12 home runs.",
+      "Read more about softball",
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/appstate.sidearmsports.com/documents/2026/4/28/SB_at_App_State_Notes.pdf#page=41"
+    ],
+    "life": [
+      "At Texas State, you can swim or relax by the San Marcos River at Sewell Park. The campus also has residence halls, student clubs, and free academic help through SLAC.",
+      "Explore student life",
+      "https://www.txst.edu/student-life.html"
+    ],
+    "cost": [
+      "Use the Texas State nonresident estimate as a starting point, then compare the housing choices in San Marcos.",
+      "Check costs and eligibility",
+      "https://onestop.txst.edu/cost-payments/cost-attendance/undergraduate-coa.html"
+    ],
+    "question": "What hands-on work comes with the Animal Science pre-vet degree, and where do the labs meet?"
+  },
+  "school-028": {
+    "site": "https://www.unomaha.edu/",
+    "map": "https://www.unomaha.edu/about-uno/buildings-and-maps/index.php",
+    "tour": "https://www.unomaha.edu/undergraduate-admissions/visit/index.php",
+    "places": [
+      "Maverick Village on Dodge Campus",
+      "Milo Bail Student Center dining",
+      "Criss Library on Dodge Campus",
+      "Connie Claussen Field on Scott Campus"
+    ],
+    "housing": [
+      "Maverick Village is on Dodge Campus. Check where you would live, study and practice across UNO’s campuses.",
+      "Explore housing options",
+      "https://www.unomaha.edu/student-life/housing-and-residential-life/index.php"
+    ],
+    "study": [
+      "Pre-vet science course planning and academic advising; veterinary school is elsewhere.",
+      "Explore the academic path",
+      "https://www.unomaha.edu/college-of-arts-and-sciences/academic-advising-center/advising-resources/pre-health-programs/pre-veterinary-medicine-program.php"
+    ],
+    "softball": [
+      "Ava Rongisch went from 41 outfield starts as a freshman to 50 as a junior and raised her home runs from five as a sophomore to seven the next year.",
+      "Read more about softball",
+      "https://omahamavs.com/news/2026/2/2/softball-brings-experience-championship-pedigree-into-2026-campaign"
+    ],
+    "life": [
+      "UNO blends city access with campus housing. Resident assistants organize trips around Omaha, and the Math-Science Learning Center runs peer tutoring and study groups.",
+      "Explore student life",
+      "https://www.unomaha.edu/student-life/housing-and-residential-life/prospective-students/residence-life.php"
+    ],
+    "cost": [
+      "Compare UNO’s on-campus and off-campus budgets to see how your choice of housing changes the total in Omaha.",
+      "Check costs and eligibility",
+      "https://www.unomaha.edu/undergraduate-admissions/tuition-and-aid/estimated-cost-of-attendance.php"
+    ],
+    "question": "What does an ordinary day look like if I have classes on Dodge Campus and practice on Scott Campus?"
+  },
+  "school-029": {
+    "site": "https://www.utm.edu/",
+    "map": "https://www.utm.edu/campus-map/",
+    "tour": "https://www.utm.edu/visit-ut-martin/",
+    "places": [
+      "University Village",
+      "Boling University Center dining",
+      "Paul Meek Library",
+      "Bettye Giles Softball Field"
+    ],
+    "housing": [
+      "Look at University Village and compare it with other UT Martin halls before deciding what works for a first-year student.",
+      "Explore housing options",
+      "https://www.utm.edu/offices-and-services/residence-life-and-housing/"
+    ],
+    "study": [
+      "Established pre-vet program and animal science opportunities; check your course plan with an adviser.",
+      "Explore the academic path",
+      "https://landlifeandscience.tennessee.edu/periodical/spring-2026/great-grads-jason-roberts/"
+    ],
+    "softball": [
+      "Sophomore pitcher Natalie Kreuziger and junior outfielder Carly Ward made first-team All-OVC in 2026.",
+      "Read more about softball",
+      "https://utmsports.com/news/2026/5/5/softball-six-skyhawks-earn-ovc-postseason-accolades"
+    ],
+    "life": [
+      "Look through UT Martin’s sport clubs and intramurals to see what you could try outside varsity softball.",
+      "Explore student life",
+      "https://www.utm.edu/offices-and-services/campus-recreation/"
+    ],
+    "cost": [
+      "Check UT Martin’s current nonresident cost and ask whether it offers a tuition discount that would apply to you.",
+      "Check costs and eligibility",
+      "https://www.utm.edu/offices-and-services/financial-aid-and-scholarships/"
+    ],
+    "question": "What is the difference between the pre-vet and veterinary technology tracks here?"
+  },
+  "school-030": {
+    "site": "https://uapb.edu/",
+    "map": "https://uapb.edu/campus-map/",
+    "tour": "https://uapb.tfaforms.net/21",
+    "places": [
+      "Harrold Complex",
+      "L.A. Davis Student Union",
+      "John Brown Watson Memorial Library",
+      "Torii Hunter Softball Complex"
+    ],
+    "housing": [
+      "UAPB’s housing includes living-learning options. Start with the Harrold Complex and check who each hall is for.",
+      "Explore housing options",
+      "https://uapb.edu/academics/living-learning-center/"
+    ],
+    "study": [
+      "Animal science classes and additional courses for veterinary school preparation.",
+      "Explore the academic path",
+      "https://uapb.edu/academics/SAFHS/department-of-agriculture/"
+    ],
+    "softball": [
+      "Sophomore first baseman Kiya Jones made 29 starts, and sophomore catcher Alyssa Jones made 16.",
+      "Read more about softball",
+      "https://uapblionsroar.com/sports/softball/roster/2026"
+    ],
+    "life": [
+      "Pine Bluff has more than 100 student organizations, intramurals through its student union, and residence halls with a living-learning program. Students can access tutoring and counseling.",
+      "Explore student life",
+      "https://uapb.edu/campus-life/"
+    ],
+    "cost": [
+      "Check UAPB’s nonresident estimate and see which housing and meal costs are included.",
+      "Check costs and eligibility",
+      "https://uapb.edu/admissions/undergraduate-admissions/tuition-and-fees/cost-of-attendance/"
+    ],
+    "question": "How could I use UAPB’s agriculture facilities to build up animal-care experience?"
   },
   "school-031": {
     "site": "https://www.uco.edu/",
@@ -147,6 +1146,600 @@
     ],
     "question": "If I commuted, where would I go to study or hang out between class and practice?"
   },
+  "school-032": {
+    "site": "https://www.mssu.edu/",
+    "map": "https://www.mssu.edu/map.php",
+    "tour": "https://www.mssu.edu/admissions/admissions-campus-tours-and-events.php",
+    "places": [
+      "Joplin residence halls",
+      "Mayes Student Life Center dining",
+      "Spiva Library",
+      "Pat Lipira Softball Complex"
+    ],
+    "housing": [
+      "Check the Joplin residence options and see what the Residence Hall Association does for students who live on campus.",
+      "Explore housing options",
+      "https://www.mssu.edu/residence-life/"
+    ],
+    "study": [
+      "Biomedical sciences pre-vet pathway, faculty advising and animal-related research opportunities.",
+      "Explore the academic path",
+      "https://www.mssu.edu/academics/education/biology/biology-faculty.php"
+    ],
+    "softball": [
+      "Emily Davis earned MIAA Freshman of the Year in 2026. Missouri Southern had ten players recognized by the conference that spring.",
+      "Read more about softball",
+      "https://mssulions.com/news/2026/5/5/ten-lions-earn-2026-miaa-softball-honors.aspx"
+    ],
+    "life": [
+      "Missouri Southern has residence-hall activities, a student recreation center, and academic support on its Joplin campus.",
+      "Explore student life",
+      "https://www.mssu.edu/student-affairs/"
+    ],
+    "cost": [
+      "Missouri Southern’s Lion Pride Tuition program is worth checking for an Oklahoma student. Ask what it covers and how to qualify.",
+      "Check costs and eligibility",
+      "https://www.mssu.edu/student-affairs/bursar/lion-pride-tuition.php"
+    ],
+    "question": "Could I talk with a pre-vet adviser and see a lab where undergraduates do research?"
+  },
+  "school-033": {
+    "site": "https://www.pittstate.edu/",
+    "map": "https://www.pittstate.edu/about/_files/documents/psu-campus-map.pdf",
+    "tour": "https://www.pittstate.edu/admission/visit-campus.html",
+    "places": [
+      "Pittsburg State residence halls",
+      "Gibson Dining Hall",
+      "Leonard H. Axe Library",
+      "Pittsburg State Softball Field at the Gene Bicknell Sports Complex"
+    ],
+    "housing": [
+      "Compare Pittsburg State’s residence halls and look at where each one is in relation to Gibson Dining Hall.",
+      "Explore housing options",
+      "https://www.pittstate.edu/housing/"
+    ],
+    "study": [
+      "Biology pre-vet pathway and a veterinary internship course.",
+      "Explore the academic path",
+      "https://www.pittstate.edu/admission/degree-maps.html"
+    ],
+    "softball": [
+      "Ava Laurent was the 2024 MIAA Freshman of the Year in the circle.",
+      "Read more about softball",
+      "https://pittstategorillas.com/sports/softball/roster/ava-laurent/9657"
+    ],
+    "life": [
+      "Pitt State has traditional residence halls, club sports, and a rec center. The Overman Student Center is a hub for campus events, and the Success Center offers tutoring and advising.",
+      "Explore student life",
+      "https://www.pittstate.edu/studentlife/"
+    ],
+    "cost": [
+      "Check the tuition rate Pittsburg State lists for an Oklahoma resident, then add the cost of housing and meals.",
+      "Check costs and eligibility",
+      "https://www.pittstate.edu/admission/tuition-and-costs.html"
+    ],
+    "question": "Where have students done the pre-vet internship, and when could I take it?"
+  },
+  "school-034": {
+    "site": "https://www.rsu.edu/",
+    "map": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/rsu.sidearmsports.com/documents/2021/8/31/2022-23_Visitors_Guide_Updated.pdf#page=5",
+    "tour": "https://www.rsu.edu/admissions/visit/",
+    "places": [
+      "Claremore campus apartments",
+      "Centennial Center dining",
+      "Stratton Taylor Library",
+      "Hillcat Softball Field"
+    ],
+    "housing": [
+      "Rogers State offers apartment-style housing in Claremore. Check which floor plans and meal options are open to first-year students.",
+      "Explore housing options",
+      "https://www.rsu.edu/campus-life/housing/"
+    ],
+    "study": [
+      "Biology provides a science foundation, but you will need to plan vet-school requirements individually.",
+      "Explore the academic path",
+      "https://www.rsu.edu/wp-content/uploads/2024/10/2024-2025-SLOs.pdf#page=2"
+    ],
+    "softball": [
+      "Sophomore catcher Saylor Brown and sophomore utility player Rylee Bush earned regular roles in 2026.",
+      "Read more about softball",
+      "https://rsuhillcats.com/sports/softball/stats"
+    ],
+    "life": [
+      "Rogers State has on-campus apartments in Claremore and an office for student activities. Students who want Tulsa-area access get a smaller residential campus as their home base.",
+      "Explore student life",
+      "https://www.rsu.edu/campus-life/"
+    ],
+    "cost": [
+      "Start with the Claremore tuition and fees and ask about the price of an apartment and meals on campus.",
+      "Check costs and eligibility",
+      "https://www.rsu.edu/admissions/cost/tuition-fees/"
+    ],
+    "question": "Can I sit down with a biology adviser to match RSU classes to Oklahoma State’s vet-school requirements?"
+  },
+  "school-035": {
+    "site": "https://www.saumag.edu/",
+    "map": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/saumag.sidearmsports.com/documents/2022/8/29/2022-23_Visitor_s_Guide.pdf#page=5",
+    "tour": "https://www.saumag.edu/admissions/campus-tours/",
+    "places": [
+      "Magnolia Hall",
+      "Bruce Center dining",
+      "Magale Library",
+      "Dawson Field"
+    ],
+    "housing": [
+      "Start with Magnolia Hall and find out what student staff and hall activities are available.",
+      "Explore housing options",
+      "https://www.saumag.edu/housing/hall/magnolia-hall/"
+    ],
+    "study": [
+      "A 127-credit pre-vet agriculture degree with animal health, nutrition, livestock labs and internship options.",
+      "Explore the academic path",
+      "https://www.saumag.edu/academics/program/agricultural-science-pre-veterinary-option/"
+    ],
+    "softball": [
+      "Browse the roster by class year and position. If you visit, ask what helped younger position players earn a larger role.",
+      "Read more about softball",
+      "https://muleriderathletics.com/sports/softball/roster"
+    ],
+    "life": [
+      "Southern Arkansas has several residence halls, an outdoor fitness area, and group study sessions in the halls and library. It’s a residential campus in Magnolia.",
+      "Explore student life",
+      "https://www.saumag.edu/students/studentlife/"
+    ],
+    "cost": [
+      "Southern Arkansas lists an out-of-state tuition waiver for eligible students living on campus. Check whether your housing choice qualifies.",
+      "Check costs and eligibility",
+      "https://www.saumag.edu/admissions/why-sau/cost-and-scholarships/"
+    ],
+    "question": "When would I first get to work with livestock in SAU’s pre-vet program?"
+  },
+  "school-036": {
+    "site": "https://www.atu.edu/",
+    "map": "https://www.atu.edu/map/index.php",
+    "tour": "https://www.atu.edu/admissions/personaltours.php",
+    "places": [
+      "Russellville residence halls",
+      "Chambers Cafeteria",
+      "Ross Pendergraft Library and Technology Center",
+      "Chartwells Women’s Sports Complex"
+    ],
+    "housing": [
+      "Arkansas Tech has traditional and suite-style halls in Russellville. Compare the room setup and where you would eat.",
+      "Explore housing options",
+      "https://www.atu.edu/reslife/livingoncampus/res-halls/res-hall-tours.php"
+    ],
+    "study": [
+      "Pre-vet agriculture business concentration, practical animal care and business skills.",
+      "Explore the academic path",
+      "https://www.atu.edu/business/agriculture/degrees/pre-vet.php"
+    ],
+    "softball": [
+      "Freshman outfielder Aubree Jones was the 2026 GAC Freshman of the Year.",
+      "Read more about softball",
+      "https://arkansastechsports.com/news/2026/5/6/softball-keeping-up-with-the-joneses-highlights-golden-suns-all-gac-haul.aspx"
+    ],
+    "life": [
+      "Arkansas Tech offers traditional and suite-style housing, campus recreation, and peer tutoring through the Tech Learning Center on its Russellville campus.",
+      "Explore student life",
+      "https://www.atu.edu/campuslife/"
+    ],
+    "cost": [
+      "Arkansas Tech offers an out-of-state tuition option for qualifying Oklahoma students. Check the GPA and residency rules.",
+      "Check costs and eligibility",
+      "https://www.atu.edu/admissions/outofstate.php"
+    ],
+    "question": "How much of the pre-vet concentration is hands-on animal work, and how much is agriculture business?"
+  },
+  "school-037": {
+    "site": "https://www.oc.edu/",
+    "map": "https://ddtjogezxr16i.cloudfront.net/images/documents/OklahomaChristianCampusMap.pdf",
+    "tour": "https://www.oc.edu/visit/",
+    "places": [
+      "Oklahoma Christian residence halls",
+      "Gaylord University Center dining",
+      "Beam Library",
+      "Tom Heath Field"
+    ],
+    "housing": [
+      "Look at the residence halls and find out how first-year students get matched with roommates.",
+      "Explore housing options",
+      "https://www.oc.edu/student-life/housing"
+    ],
+    "study": [
+      "Biology and animal science coursework with a pre-vet career pathway.",
+      "Explore the academic path",
+      "https://www.oc.edu/academics/pathways"
+    ],
+    "softball": [
+      "Catcher Marti Yaerger started all 59 games as a true freshman, hit .370 and made first-team All-Lone Star.",
+      "Read more about softball",
+      "https://oceagles.com/sports/softball/roster/marti-yaerger/10348"
+    ],
+    "life": [
+      "Oklahoma Christian has traditional residence halls, lots of ways to join intramurals, and a Student Success Center. Its campus is in the Oklahoma City area.",
+      "Explore student life",
+      "https://www.oc.edu/student-life"
+    ],
+    "cost": [
+      "Check Oklahoma Christian’s recent tuition and merit award details together to see what the school could cost after aid.",
+      "Check costs and eligibility",
+      "https://www.oc.edu/admissions/financial-services/cost-details"
+    ],
+    "question": "How would a pre-vet student fit science labs, animal experience and athletic travel into the same semester?"
+  },
+  "school-038": {
+    "site": "https://www.okbu.edu/",
+    "map": "https://www.okbu.edu/marketing/documents/campus-map.pdf",
+    "tour": "https://www.okbu.edu/admissions/visit-campus/",
+    "places": [
+      "Shawnee residence halls",
+      "Geiger Center dining",
+      "Mabee Learning Center",
+      "Bison Softball Park"
+    ],
+    "housing": [
+      "OBU has halls, suites and apartments. Check which options new students can choose and what is included.",
+      "Explore housing options",
+      "https://www.okbu.edu/student-life/student-housing/housing-options/"
+    ],
+    "study": [
+      "Biology with faculty mentoring, lab research and field trips; plan vet prerequisites individually.",
+      "Explore the academic path",
+      "https://www.okbu.edu/programs/biology"
+    ],
+    "softball": [
+      "Kaylee Davis played in 44 games as a freshman and made 33 starts at second base as a sophomore.",
+      "Read more about softball",
+      "https://obubison.com/sports/softball/roster/kaylee-davis/9575"
+    ],
+    "life": [
+      "Oklahoma Baptist offers halls, suites and apartments in Shawnee. The 59,500-square-foot Recreation and Wellness Center is a standout feature on campus.",
+      "Explore student life",
+      "https://www.okbu.edu/student-life/organizations/"
+    ],
+    "cost": [
+      "Compare OBU’s full Shawnee budget with its GPA-based scholarships and see what each award would cover.",
+      "Check costs and eligibility",
+      "https://www.okbu.edu/financial-aid/cost-of-attendance"
+    ],
+    "question": "Can first-year biology students help with a research project, and how do they find a mentor?"
+  },
+  "school-039": {
+    "site": "https://www.nsuok.edu/",
+    "map": "https://nsuok.edu/CampusMaps/Tahlequah.aspx",
+    "tour": "https://www.nsuok.edu/AboutUs/CampusTours.aspx",
+    "places": [
+      "Tahlequah residence halls",
+      "University Center dining",
+      "John Vaughan Library",
+      "RiverHawks Park"
+    ],
+    "housing": [
+      "Start with the Tahlequah residence halls. Check which halls are near your classes and the University Center.",
+      "Explore housing options",
+      "https://offices.nsuok.edu/housing/"
+    ],
+    "study": [
+      "Pre-vet course guide aligned with Oklahoma State and pre-health advising appointments.",
+      "Explore the academic path",
+      "https://academics.nsuok.edu/prehealth/Prerequisites.aspx"
+    ],
+    "softball": [
+      "Charlea Cochran and Lauryn Heinle started 34 and 38 games as true freshmen.",
+      "Read more about softball",
+      "https://goriverhawksgo.com/sports/softball/roster/charlea-cochran/7432"
+    ],
+    "life": [
+      "At NSU’s Tahlequah campus, students have residence halls, Greek life, and a fitness center. Free math tutoring is available on campus.",
+      "Explore student life",
+      "https://offices.nsuok.edu/advising/NewStudentResources/CampusLife.aspx"
+    ],
+    "cost": [
+      "Use NSU’s Oklahoma resident estimate and compare living on campus in Tahlequah with commuting.",
+      "Check costs and eligibility",
+      "https://offices.nsuok.edu/financialaid/CostofAttendance.aspx"
+    ],
+    "question": "Can an NSU adviser walk me through the first two years of classes for Oklahoma State’s vet school?"
+  },
+  "school-040": {
+    "site": "https://www.nwmissouri.edu/",
+    "map": "https://www.nwmissouri.edu/maps/",
+    "tour": "https://www.nwmissouri.edu/admissions/campusvisits/index.htm",
+    "places": [
+      "Maryville residence halls",
+      "J.W. Jones Student Union dining",
+      "Owens Library",
+      "Bearcat Softball Field"
+    ],
+    "housing": [
+      "Compare Maryville residence halls and see how they fit around the student union and Owens Library.",
+      "Explore housing options",
+      "https://www.nwmissouri.edu/housing/index.htm"
+    ],
+    "study": [
+      "Animal science pre-vet degree with practical livestock experience at the university farm.",
+      "Explore the academic path",
+      "https://www.nwmissouri.edu/ACADEMICS/undergraduate/majors/animal-science.htm"
+    ],
+    "softball": [
+      "Second baseman Mackenzie Mlnarik started 47 games as a sophomore and earned All-MIAA recognition.",
+      "Read more about softball",
+      "https://bearcatsports.com/sports/softball/roster/mackenzie-mlnarik/11193"
+    ],
+    "life": [
+      "Northwest Missouri State has more than 150 student organizations, free access to fitness spaces, and tutoring in Owens Library. It’s a residential campus in Maryville.",
+      "Explore student life",
+      "https://www.nwmissouri.edu/admissions/viewbook/active-campus.htm"
+    ],
+    "cost": [
+      "The Bearcat Advantage can reduce nonresident tuition. Check the GPA requirement, then budget for housing and meals separately.",
+      "Check costs and eligibility",
+      "https://nwmissouri.edu/finaid/cost/freshmen.htm"
+    ],
+    "question": "Which classes would take me out to the university farm in my first year?"
+  },
+  "school-041": {
+    "site": "https://www.wtamu.edu/",
+    "map": "https://www.wtamu.edu/_files/docs/about/maps/Printable-Campus-Map.pdf",
+    "tour": "https://www.wtamu.edu/admissions/visit/",
+    "places": [
+      "Canyon residence halls",
+      "Jack B. Kelley Student Center dining",
+      "Cornette Library",
+      "Schaeffer Park"
+    ],
+    "housing": [
+      "Look at the Canyon residence halls and see which rooms share bathrooms or common areas.",
+      "Explore housing options",
+      "https://www.wtamu.edu/student-life/residential-living/index.html"
+    ],
+    "study": [
+      "Animal science or biology with dedicated pre-vet advisers and Texas A&M prerequisite planning.",
+      "Explore the academic path",
+      "https://www.wtamu.edu/academics/advising/pre-professional-specializations/pre-veterinary-medicine.html"
+    ],
+    "softball": [
+      "Freshman outfielder Bella Holland started all 64 games in 2026. Her first season gives you a position player to look up.",
+      "Read more about softball",
+      "https://gobuffsgo.com/sports/softball/roster"
+    ],
+    "life": [
+      "The Jack B. Kelley Student Center is a hub for events. Campus recreation offers another place to meet people in Canyon.",
+      "Explore student life",
+      "https://www.wtamu.edu/student-life/jbk-student-center/index.html"
+    ],
+    "cost": [
+      "Check West Texas A&M’s border-state rate for Oklahoma students and include housing and meals in your Canyon budget.",
+      "Check costs and eligibility",
+      "https://www.wtamu.edu/student-support/financial-aid/financial-cost-of-attending.html"
+    ],
+    "question": "What does a first semester look like in Animal Science versus Biology for a pre-vet student?"
+  },
+  "school-042": {
+    "site": "https://www.fhsu.edu/",
+    "map": "https://www.fhsu.edu/about/campus-map/index.pdf",
+    "tour": "https://www.fhsu.edu/admissions/campus-visit",
+    "places": [
+      "Hays residence halls",
+      "McMindes Café",
+      "Fischli-Wills Center for Student Success",
+      "Fleharty Family Field"
+    ],
+    "housing": [
+      "Compare the halls in Hays. Locate McMindes Café and find out which meal plans work there.",
+      "Explore housing options",
+      "https://www.fhsu.edu/reslife/housing/"
+    ],
+    "study": [
+      "Animal science degree option and a pre-vet course sequence aligned with Kansas State.",
+      "Explore the academic path",
+      "https://www.fhsu.edu/agriculture/academic-programs/pre-veterinary-medicine/"
+    ],
+    "softball": [
+      "Freshman outfielder Hannah Green hit .448 and stole 30 bases in 2026, earning second-team All-MIAA.",
+      "Read more about softball",
+      "https://fhsuathletics.com/news/2026/5/5/softball-five-tigers-receive-all-miaa-selections-for-2026-season.aspx"
+    ],
+    "life": [
+      "Fort Hays State has organized intramurals, aquatics, and outdoor recreation. The Fischli-Wills Center brings tutoring, career support, and campus involvement together.",
+      "Explore student life",
+      "https://www.fhsu.edu/student-life/"
+    ],
+    "cost": [
+      "Fort Hays State offers regional tuition options. Ask which rate applies to your Oklahoma address.",
+      "Check costs and eligibility",
+      "https://www.fhsu.edu/admissions/tuition/costofattendance"
+    ],
+    "question": "Can a first-year student meet with the agriculture department and see where hands-on labs happen?"
+  },
+  "school-043": {
+    "site": "https://www.emporia.edu/",
+    "map": "https://www.emporia.edu/documents/4417/Emporia_State_ASR_2026.pdf#page=60",
+    "tour": "https://www.emporia.edu/admissions-costs/admissions-and-costs/visit-emporia/",
+    "places": [
+      "Abigail Morse Hall",
+      "Memorial Union dining",
+      "William Allen White Library",
+      "Trusler Sports Complex"
+    ],
+    "housing": [
+      "Abigail Morse Hall is a renovated option. Compare its rooms and common areas with other Emporia State halls.",
+      "Explore housing options",
+      "https://www.emporia.edu/student-life/res-life-dining/residential-life-emporia-state/"
+    ],
+    "study": [
+      "Biology or biochemistry with 70 hours of Kansas State vet-school prerequisite equivalents and undergraduate research.",
+      "Explore the academic path",
+      "https://www.emporia.edu/academics-majors/pre-professional-programs/pre-veterinary/"
+    ],
+    "softball": [
+      "Sydney Wagner made 100 starts in her first two seasons.",
+      "Read more about softball",
+      "https://esuhornets.com/sports/softball/roster/sydney-wagner/7425"
+    ],
+    "life": [
+      "Emporia State has more than 80 student groups and a recreation center. The renovated Abigail Morse Hall is one housing option, and peer tutoring is available in the Memorial Union.",
+      "Explore student life",
+      "https://www.emporia.edu/student-life/"
+    ],
+    "cost": [
+      "Check Emporia State’s tuition policy for out-of-state students and compare the total for living in the residence halls.",
+      "Check costs and eligibility",
+      "https://www.emporia.edu/financial-aid/financial-information-consumers/cost-attendance/"
+    ],
+    "question": "How do students split time between pre-vet classes, research and practice at Trusler?"
+  },
+  "school-044": {
+    "site": "https://www.washburn.edu/",
+    "map": "https://www.washburn.edu/about/visit/index.html",
+    "tour": "https://www.washburn.edu/admissions/visit/index.html",
+    "places": [
+      "Lincoln Hall",
+      "Lincoln Dining Center",
+      "Mabee Library",
+      "Gahnstrom Field"
+    ],
+    "housing": [
+      "Start with Lincoln Hall and look at how living there would fit with classes and meals in Lincoln Dining.",
+      "Explore housing options",
+      "https://www.washburn.edu/student-life/residential-living/residence-hall-options.html"
+    ],
+    "study": [
+      "Science degree with faculty mentoring, required research and individual pre-vet course planning.",
+      "Explore the academic path",
+      "https://www.washburn.edu/academics/college-schools/arts-sciences/biology/pre-professional.html"
+    ],
+    "softball": [
+      "Outfielder Makenzie Sais moved from second-team All-MIAA as a freshman to first team as a sophomore.",
+      "Read more about softball",
+      "https://wusports.com/news/2026/5/5/softball-ichabod-softball-team-earns-11-all-miaa-honors.aspx"
+    ],
+    "life": [
+      "Washburn has a nearly 350-bed residence hall, intramurals, and clubs through BodsConnect. Its Topeka campus also has recreation and academic support centers.",
+      "Explore student life",
+      "https://www.washburn.edu/student-life/index.html"
+    ],
+    "cost": [
+      "Washburn lists the same undergraduate tuition across states. Look at how housing and meals change your total in Topeka.",
+      "Check costs and eligibility",
+      "https://pubweb2-prod.washburn.edu/admissions/paying-for-college/financial-aid/cost-of-attendance.html"
+    ],
+    "question": "What kind of research would I do as a Biology student preparing for vet school?"
+  },
+  "school-045": {
+    "site": "https://www.cameron.edu/",
+    "map": "https://www.cameron.edu/storage/departments/public-affairs/map/Campus_Map_Feb_26.pdf",
+    "tour": "https://www.cameron.edu/admissions/success/virtual-campus-tour",
+    "places": [
+      "Lawton campus housing",
+      "McMahon Centennial Complex dining",
+      "Cameron University Library",
+      "McMahon Field"
+    ],
+    "housing": [
+      "Look at Cameron’s Lawton housing and ask what first-year students need to know about rooms and meal plans.",
+      "Explore housing options",
+      "https://www.cameron.edu/housing"
+    ],
+    "study": [
+      "Animal science and pre-vet course advising; a renewed pre-vet track was announced in November 2026.",
+      "Explore the academic path",
+      "https://www.cameron.edu/ag-bio-health/degree-programs/bachelor-of-science-in-agriculture"
+    ],
+    "softball": [
+      "Haley Gardella started 103 games in two seasons at Cameron.",
+      "Read more about softball",
+      "https://meangreensports.com/news/2026/7/10/softball-adds-seven-transfers-to-2027-roster"
+    ],
+    "life": [
+      "Cameron has student housing, clubs, events, and the Aggie Rec Center on its Lawton campus. Tutoring is available in person and online.",
+      "Explore student life",
+      "https://www.cameron.edu/events-and-activities/campus-life"
+    ],
+    "cost": [
+      "Use Cameron’s Oklahoma resident budget and compare campus housing with your other options in Lawton.",
+      "Check costs and eligibility",
+      "https://www.cameron.edu/financial_aid/understanding-your-financial-aid/cost-of-attendance/undergrad-resident-on-campus"
+    ],
+    "question": "Which courses would I take first in Cameron’s pre-vet track, and where could I get animal experience?",
+    "tourLabel": "Take the virtual tour"
+  },
+  "school-046": {
+    "site": "https://www.angelo.edu/",
+    "map": "https://www.angelo.edu/map/",
+    "tour": "https://www.angelo.edu/admissions-and-aid/visit/",
+    "places": [
+      "Massie Residence Halls",
+      "Houston Harte University Center dining",
+      "Porter Henderson Library",
+      "Mayer Softball Field"
+    ],
+    "housing": [
+      "The Massies are one campus housing option. Compare them with other Angelo State halls and check the meal plan choices.",
+      "Explore housing options",
+      "https://www.angelo.edu/life-on-campus/live/residence-halls/"
+    ],
+    "study": [
+      "Dedicated pre-vet advisers, science prerequisites and hands-on animal learning at a 6,000-acre ranch.",
+      "Explore the academic path",
+      "https://www.angelo.edu/departments/agriculture/pre-vet.php"
+    ],
+    "softball": [
+      "Zoey Sifuentes hit .408 in her rookie season, won Lone Star Freshman of the Year and made the NFCA All-Region team.",
+      "Read more about softball",
+      "https://angelosports.com/news/2026/5/15/softball-four-rambelles-selected-to-nfca-all-south-central-region-teams.aspx"
+    ],
+    "life": [
+      "Angelo State has several residence halls, 29 intramural and club sports teams, and a Tutor Center in the library. Campus recreation offers both indoor and outdoor activities.",
+      "Explore student life",
+      "https://www.angelo.edu/life-on-campus/"
+    ],
+    "cost": [
+      "Angelo State lists scholarships that may affect your nonresident rate. Check the award and waiver rules together.",
+      "Check costs and eligibility",
+      "https://www.angelo.edu/admissions-and-aid/paying-for-college/tuition-and-fees/costs-of-attendance.php"
+    ],
+    "question": "Could I see the university ranch on a visit and find out when students start taking labs there?"
+  },
+  "school-047": {
+    "site": "https://www.sscok.edu/",
+    "map": "https://sscok.edu/admissions/Campus%20Map%20and%20Tours/index.html",
+    "tour": "https://sscok.edu/admissions/Campus%20Map%20and%20Tours/index.html",
+    "places": [
+      "Seminole campus residence halls",
+      "Union Grill",
+      "David Boren Library",
+      "Seminole State softball field"
+    ],
+    "housing": [
+      "Seminole State has two residential communities on its Oklahoma campus. Compare the room setup and find out how meals work.",
+      "Explore housing options",
+      "https://www.sscok.edu/new/life-at-ssc/housing/index.html"
+    ],
+    "study": [
+      "A 62-credit pre-vet agriculture associate degree with a transfer adviser.",
+      "See transfer and course options",
+      "https://www.sscok.edu/academics/degree-programs/stem/agriculture-as-pre-vet-emphasis/index.html"
+    ],
+    "softball": [
+      "Center fielder Jentrie Gibson played 99 games in two seasons, earned first-team All-Region as a sophomore, and signed with Division I North Texas.",
+      "Read more about softball",
+      "https://www.sscok.edu/media/ssc-softball-and-baseball-conclude-postseason-play-coaches-and-athletes-receive-regional-honors/"
+    ],
+    "life": [
+      "Oklahoma’s Seminole State has two residential communities, college events, student organizations, and a Student Affairs office that connects students with support.",
+      "Explore student life",
+      "https://www.sscok.edu/new/life-at-ssc/index.html"
+    ],
+    "cost": [
+      "Check Seminole State’s on-campus budget and ask what the room and meal plan would add to Oklahoma resident tuition.",
+      "Check costs and eligibility",
+      "https://www.sscok.edu/FinAid%20ShoppingSheet/index.html"
+    ],
+    "question": "Which four-year schools do pre-vet students usually transfer to, and which credits carry over?",
+    "mapLabel": "See campus map and tours"
+  },
   "school-048": {
     "site": "https://www.grayson.edu/",
     "map": "https://www.grayson.edu/campuses/main-campus.html",
@@ -183,5 +1776,525 @@
       "https://www.grayson.edu/FinancialAid/tuition-and-costs.html"
     ],
     "question": "If I want to study animal science at a four-year school, what should I take in my first two semesters?"
+  },
+  "school-049": {
+    "site": "https://www.parisjc.edu/",
+    "map": "https://www.parisjc.edu/locations/pjc-campus-map.php",
+    "tour": "https://www.parisjc.edu/admissions/visit.php",
+    "places": [
+      "Paris campus residence halls",
+      "Student Center dining",
+      "Mike Rheudasil Learning Center",
+      "Paris Junior College softball field"
+    ],
+    "housing": [
+      "Paris Junior College offers housing at its main campus. Check which halls are open to you and how to apply.",
+      "Explore housing options",
+      "https://parisjc.edu/student-life/housing.php"
+    ],
+    "study": [
+      "Choose a 60-credit biology or agriculture transfer degree and plan your pre-vet classes.",
+      "See transfer and course options",
+      "https://www.parisjc.edu/pathways/stem/biology.php"
+    ],
+    "softball": [
+      "Hadison Fults earned NFCA All-America as a freshman, when she contributed both in the circle and at the plate.",
+      "Read more about softball",
+      "https://www.kltv.com/2025/07/25/bullards-fults-named-nfca-all-american/?outputType=amp"
+    ],
+    "life": [
+      "Paris Junior College has residence halls on the main campus, intramurals, and a recreation center. Students can get tutoring in person or online.",
+      "Explore student life",
+      "https://parisjc.edu/student-life/index.php"
+    ],
+    "cost": [
+      "Check the out-of-state total for living on campus in Paris, including housing and food.",
+      "Check costs and eligibility",
+      "https://parisjc.edu/fin-aid/coa.php"
+    ],
+    "question": "Could an adviser map out two years of classes for the four-year school I’m considering?"
+  },
+  "school-050": {
+    "site": "https://www.butlercc.edu/",
+    "map": "https://www.butlercc.edu/sites/default/files/2025-06/Eldorado_Campus_Map_02.14.23.pdf",
+    "tour": "https://butlercc.edu/getting-started/visit",
+    "places": [
+      "El Dorado residence halls",
+      "El Dorado campus dining",
+      "El Dorado tutoring lab",
+      "East Park Softball Diamonds"
+    ],
+    "housing": [
+      "Butler’s residence halls are on the El Dorado campus. Ask how students get to the softball fields at East Park.",
+      "Explore housing options",
+      "https://www.butlercc.edu/student-experience/housing-dining"
+    ],
+    "study": [
+      "Dedicated 62–64-credit pre-vet degree with livestock studies and paid lab assistant opportunities.",
+      "See transfer and course options",
+      "https://www.butlercc.edu/academics/degrees-certificates/pre-veterinary"
+    ],
+    "softball": [
+      "Catcher Cady Dickey moved from Butler to Missouri Southern after playing 97 games and hitting .437 at Butler.",
+      "Read more about softball",
+      "https://mssulions.com/news/2024/6/17/three-recruits-added-to-softball.aspx"
+    ],
+    "life": [
+      "Butler has dorms on the El Dorado campus and events to help new students get settled. Students can get free tutoring, including at the El Dorado lab.",
+      "Explore student life",
+      "https://www.butlercc.edu/student-experience"
+    ],
+    "cost": [
+      "Compare Butler’s out-of-state budget with the room and dining charges for El Dorado.",
+      "Check costs and eligibility",
+      "https://acquia.butlercc.edu/getting-started/cost-financial-aid/cost-of-attendance"
+    ],
+    "question": "What do pre-vet lab assistants do, and how can a player work those hours around practice?"
+  },
+  "school-051": {
+    "site": "https://connorsstate.edu/",
+    "map": "https://connorsstate.edu/maps/",
+    "tour": "https://connorsstate.edu/recruit/tour/",
+    "places": [
+      "Warner campus apartments",
+      "Warner campus dining",
+      "Warner campus tutoring",
+      "Connors State softball field"
+    ],
+    "housing": [
+      "Connors State offers apartment-style housing in Warner. Look at what comes with the room and how campus meals work.",
+      "Explore housing options",
+      "https://connorsstate.edu/campuslife/housing/"
+    ],
+    "study": [
+      "Dedicated pre-vet transfer option with animal science, zoology, microbiology and chemistry.",
+      "See transfer and course options",
+      "https://connorsstate.edu/its_department-policies-and-procedures-manual/pvm/"
+    ],
+    "softball": [
+      "Brooke Wyatt went from 20 starts in the circle as a freshman to 30 as a sophomore. She continued playing at the four-year level after Connors State.",
+      "Read more about softball",
+      "https://macuathletics.com/sports/softball/roster/brooke-wyatt/3421"
+    ],
+    "life": [
+      "Connors State offers apartment-style living in Warner, clubs, and intramurals. Math assistance and tutoring are available through the main campus.",
+      "Explore student life",
+      "https://connorsstate.edu/student-life"
+    ],
+    "cost": [
+      "Check Connors State’s published tuition and fees, then add the costs of living and eating at the Warner campus.",
+      "Check costs and eligibility",
+      "https://connorsstate.edu/wp-content/uploads/2026/03/2026-2027-College-Catalog-03122026.pdf#page=25"
+    ],
+    "question": "Which four-year programs have recent Connors position players joined, and how did the coaches help?"
+  },
+  "school-052": {
+    "site": "https://neo.edu/",
+    "map": "https://neo.edu/campus-map/",
+    "tour": "https://neo.edu/become-a-student/visit/",
+    "places": [
+      "Miami campus residence halls",
+      "Bruce G. Carter Student Union dining",
+      "NEO Library",
+      "Eric Iverson Field"
+    ],
+    "housing": [
+      "NEO has several housing options in Miami, including apartment-style living. Compare what is open to first-year students.",
+      "Explore housing options",
+      "https://neo.edu/current-students/housing/"
+    ],
+    "study": [
+      "NEO offers pre-vet science; confirm the transfer course plan with its agriculture department.",
+      "See transfer and course options",
+      "https://visit.neo.edu/event/neo.events.837659"
+    ],
+    "softball": [
+      "Former NEO infielder Rylee Bayless went on to play at Oklahoma State. She is one example of where a position player went after NEO.",
+      "Read more about softball",
+      "https://okstate.com/sports/softball/roster/bayless-rylee/7720"
+    ],
+    "life": [
+      "NEO A&M has three housing options in Miami, Oklahoma. The campus offers intramurals and clubs, and student life organizes trips to events off campus.",
+      "Explore student life",
+      "https://neo.edu/student-life/"
+    ],
+    "cost": [
+      "Ask NEO for the current Oklahoma resident rate and the full cost of a hall and meal plan in Miami.",
+      "Check costs and eligibility",
+      "https://neo.edu/office-of-bursar/tuition-fees/"
+    ],
+    "question": "Could I see the exact classes I would take before transferring as a pre-vet student?"
+  },
+  "school-053": {
+    "site": "https://www.mscok.edu/",
+    "map": "https://mscok.edu/_resources/pdf/Campus%20Watch%202023.pdf#page=45",
+    "tour": "https://calendly.com/mscoutreach/msc-campus-tour",
+    "places": [
+      "Tishomingo campus housing",
+      "Tishomingo campus dining",
+      "Academic Resource Center",
+      "Murray State College softball field"
+    ],
+    "housing": [
+      "Murray State College has housing in Tishomingo. Compare the options and ask how meal plans differ.",
+      "Explore housing options",
+      "https://www.mscok.edu/student_life/housing/index"
+    ],
+    "study": [
+      "Pre-vet animal science and biochemistry options with hands-on work on more than 500 acres of farm and ranch land.",
+      "See transfer and course options",
+      "https://mscok.edu/academics/school_ag_business_ot/agriculture/index"
+    ],
+    "softball": [
+      "Bradi Harman went from second-team to first-team junior college All-America before moving to Division I North Texas.",
+      "Read more about softball",
+      "https://meangreensports.com/documents/download/2026/2/3/2026_UNT_SB_Media_Almanac.pdf#page=23"
+    ],
+    "life": [
+      "Murray State College in Tishomingo has campus housing, student clubs, and an Academic Resource Center that offers tutoring.",
+      "Explore student life",
+      "https://mscok.edu/student_life/organizations"
+    ],
+    "cost": [
+      "Check the Oklahoma resident rate and ask for a Tishomingo housing and meal estimate.",
+      "Check costs and eligibility",
+      "https://okhighered.org/wp-content/uploads/2026/08/Agenda-Item-28-c-3-Student-Cost-Report.pdf"
+    ],
+    "question": "What kind of livestock work could I start before transferring, and what would a normal week look like?"
+  },
+  "school-054": {
+    "site": "https://www.cowley.edu/",
+    "map": "https://cowley.edu/locations/arkansas-city-campus.html",
+    "tour": "https://cowley.edu/getting-started/visit-us/",
+    "places": [
+      "Arkansas City campus residence halls",
+      "Tiger Deli",
+      "Renn Memorial Library",
+      "Lady Tiger Softball Field"
+    ],
+    "housing": [
+      "Cowley offers student housing at its Arkansas City campus. Check the halls, move-in details and meal plans.",
+      "Explore housing options",
+      "https://www.cowley.edu/life-at-cowley/housing-and-dining/housing/index.html"
+    ],
+    "study": [
+      "Dedicated veterinary transfer pathway focused on biology, chemistry and zoology.",
+      "See transfer and course options",
+      "https://www.cowley.edu/programs-and-degrees/science-computer-technology-engineering-and-math/veterinary-pre-transfer.html"
+    ],
+    "softball": [
+      "Catcher and infielder Maci Cole went from Cowley to Division I Tulsa. You can read what she accomplished at Cowley in Tulsa’s signing announcement.",
+      "Read more about softball",
+      "https://tulsahurricane.com/news/2023/3/8/tulsa-softball-adds-signee-for-2023-24"
+    ],
+    "life": [
+      "Cowley has student housing on its downtown Arkansas City campus, plus intramurals, campus events, tutoring and advising.",
+      "Explore student life",
+      "https://cowley.edu/locations/arkansas-city-campus.html"
+    ],
+    "cost": [
+      "Cowley lists tuition by residency. Check the Oklahoma rate and what it would cost to live in Arkansas City.",
+      "Check costs and eligibility",
+      "https://www.cowley.edu/paying-for-college/tuition-and-fees/index.html"
+    ],
+    "question": "Where do Cowley’s pre-vet students go next, and can I plan transfer credits before I enroll?"
+  },
+  "school-055": {
+    "site": "https://www.eosc.edu/",
+    "map": "https://www.eosc.edu/about/campus-map",
+    "tour": "https://eosc.campus.eab.com/forms/inquiries/tour",
+    "places": [
+      "Wilburton residence halls",
+      "Student Center dining",
+      "TRIO Student Success Center",
+      "Mountaineer Softball Field"
+    ],
+    "housing": [
+      "Eastern offers both traditional halls and apartments in Wilburton. See which are open to new students.",
+      "Explore housing options",
+      "https://www.eosc.edu/student-life/student-housing"
+    ],
+    "study": [
+      "Dedicated pre-vet associate degree designed for transfer to a university.",
+      "See transfer and course options",
+      "https://www.eosc.edu/academics/explore-programs-majors/agriculture"
+    ],
+    "softball": [
+      "Catcher Keeley Johnson started 103 games at Eastern Oklahoma State and went from honorable mention to first-team All-Region before joining Oklahoma State.",
+      "Read more about softball",
+      "https://okstate.com/documents/download/2024/9/26/2024_Oklahoma_State_Softball_Fall_Guide.pdf#page=24"
+    ],
+    "life": [
+      "Eastern Oklahoma State has traditional halls and apartments in Wilburton, plus clubs, a student center, and tutoring in several subjects through the TRIO Student Success Center.",
+      "Explore student life",
+      "https://www.eosc.edu/student-life/student-activities"
+    ],
+    "cost": [
+      "Check Eastern’s Oklahoma resident tuition and compare the price of a Wilburton hall with an apartment.",
+      "Check costs and eligibility",
+      "https://www.eosc.edu/admissions-aid/tuition-fees"
+    ],
+    "question": "Which pre-vet classes transfer cleanly to Oklahoma State, and which would I take after transferring?"
+  },
+  "school-056": {
+    "site": "https://www.noc.edu/",
+    "map": "https://www.noc.edu/wp-content/uploads/2024/10/Tonkawa-Map-2024-revised.pdf",
+    "tour": "https://www.noc.edu/students/future-students/campus-tours/",
+    "places": [
+      "Tonkawa residence halls",
+      "Tonkawa campus dining",
+      "Tonkawa tutoring center",
+      "Tonkawa Mavericks softball field"
+    ],
+    "housing": [
+      "Look at Tonkawa’s residence halls. Check that the hall and classes you choose are both on the Tonkawa campus.",
+      "Explore housing options",
+      "https://www.noc.edu/students/future-students/reslife/"
+    ],
+    "study": [
+      "Pre-vet agricultural sciences associate degree at Tonkawa, with agriculture transfer support.",
+      "See transfer and course options",
+      "https://www.noc.edu/academics/programs/degreeprograms/"
+    ],
+    "softball": [
+      "Shortstop Faith Williams hit .374 across two seasons at Tonkawa and signed with Division II Missouri Southern.",
+      "Read more about softball",
+      "https://www.noc.edu/wp-content/uploads/2026/01/Whats-Happening-1-30.pdf#page=9"
+    ],
+    "life": [
+      "Northern Oklahoma’s Tonkawa campus has residence halls, intramurals, a Wellness Center, and peer tutoring in math, science, business, and writing.",
+      "Explore student life",
+      "https://www.noc.edu/students/future-students/reslife/"
+    ],
+    "cost": [
+      "Use the Oklahoma resident rate and ask about Tonkawa housing and dining charges.",
+      "Check costs and eligibility",
+      "https://okhighered.org/wp-content/uploads/2026/08/Agenda-Item-28-c-3-Student-Cost-Report.pdf"
+    ],
+    "question": "Can I see the pre-vet transfer plan and find out which classes are taught in Tonkawa?"
+  },
+  "school-057": {
+    "site": "https://www.mclennan.edu/",
+    "map": "https://www.mclennan.edu/campus/",
+    "tour": "https://www.mclennan.edu/campus-tour/",
+    "places": [
+      "Off-campus housing in Waco",
+      "Tartan Café",
+      "Learning Commons",
+      "Softball field at Bosque River Ballpark"
+    ],
+    "housing": [
+      "McLennan is a commuter college without dorms. Use a campus visit to ask how students find housing and get to the ballpark.",
+      "See housing and campus details",
+      "https://www.mclennan.edu/admissions-and-recruitment/faq.html"
+    ],
+    "study": [
+      "Agriculture transfer options and hands-on learning at a 200-acre ranch with an animal hospital.",
+      "See transfer and course options",
+      "https://www.mclennan.edu/agriculture/transfer.html"
+    ],
+    "softball": [
+      "McLennan sent Trinity Allen and outfielder Mickayla Tosch to Wichita State and pitcher Landrie Harris to Creighton.",
+      "Read more about softball",
+      "https://goshockers.com/news/2024/11/13/seven-sign-with-shocker-softball-on-signing-day.aspx?path=athletics"
+    ],
+    "life": [
+      "Take a look at the clubs and campus events at this commuter college. McLennan also offers tutoring and transfer support.",
+      "Explore student life",
+      "https://www.mclennan.edu/student-engagement/student-life/index.html"
+    ],
+    "cost": [
+      "Use McLennan’s nonresident tuition and plan a separate budget for rent and travel around Waco.",
+      "Check costs and eligibility",
+      "https://mclennan.edu/tuition/"
+    ],
+    "question": "How do players in their first year find housing and get to practice and ranch labs?"
+  },
+  "school-058": {
+    "site": "https://www.templecollege.edu/",
+    "map": "https://www.templecollege.edu/about/campus-map.html",
+    "tour": "https://www.templecollege.edu/admissions/recruitment/campus-tours.html",
+    "places": [
+      "Campus Living apartments",
+      "Main campus lunch options",
+      "Temple College tutoring center",
+      "Danny Scott Sports Complex"
+    ],
+    "housing": [
+      "Campus Living apartments are run by a housing partner. Check the lease, what comes with the room and how students get to classes.",
+      "See housing and campus details",
+      "https://www.templecollege.edu/resources/campus-living.html"
+    ],
+    "study": [
+      "Biology associate degree and university transfer advising; plan your animal experience separately.",
+      "See transfer and course options",
+      "https://www.templecollege.edu/programs/natural-sciences/biology.html"
+    ],
+    "softball": [
+      "Alyssa Budisalovich started all 66 games as a sophomore, made the NJCAA World Series all-tournament team and transferred to Division I Tarleton State.",
+      "Read more about softball",
+      "https://tarletonsports.com/news/2024/7/15/njcaa-world-series-all-tournament-team-member-budisalovich-joins-texan-softball-for-2025.aspx"
+    ],
+    "life": [
+      "Temple College has student clubs and free walk-in tutoring. Its campus living option is run by a housing partner, so it works differently from a college-run dorm.",
+      "Explore student life",
+      "https://www.templecollege.edu/resources/student-life/index.html"
+    ],
+    "cost": [
+      "Check Temple’s nonresident estimate and the housing partner’s current rent and lease charges.",
+      "Check costs and eligibility",
+      "https://www.templecollege.edu/admissions/right-to-know/cost-of-attending.html"
+    ],
+    "question": "How do team members find housing, and which campus services are nearby?"
+  },
+  "school-059": {
+    "site": "https://www.tvcc.edu/",
+    "map": "https://www.tvcc.edu/meet-tvcc/campus-maps/index.html",
+    "tour": "https://visit.tvcc.edu/",
+    "places": [
+      "Athens residence halls",
+      "Athens campus dining hall",
+      "Cardinal Success Center",
+      "Trinity Valley softball field"
+    ],
+    "housing": [
+      "TVCC offers on-campus housing and meal plans in Athens. Check which halls you can apply for and what the plan covers.",
+      "Explore housing options",
+      "https://tvcc.edu/enrollment-aid/housing-dining/index.html"
+    ],
+    "study": [
+      "Agriculture transfer degree with working ranch labs; add science prerequisites with an adviser.",
+      "See transfer and course options",
+      "https://catalog.tvcc.edu/programs/AGRI.AA"
+    ],
+    "softball": [
+      "Addison Wittram played all 64 games in her second season, hit .460 and moved on to Division I Tarleton State.",
+      "Read more about softball",
+      "https://tarletonsports.com/sports/softball/roster/addison-wittram/12275"
+    ],
+    "life": [
+      "Trinity Valley offers residence halls and intramurals at its Athens campus. The Cardinal Success Center provides tutoring and academic coaching.",
+      "Explore student life",
+      "https://tvcc.edu/campus-life/clubs-and-organizations/index.html"
+    ],
+    "cost": [
+      "Check TVCC’s out-of-state rates and add the housing and meal charges for the Athens campus.",
+      "Check costs and eligibility",
+      "https://catalog.tvcc.edu/studentresources/payingforcollege/tuitionandcosts"
+    ],
+    "question": "Who helps me line up my Athens classes with my next university’s pre-vet requirements?",
+    "tourLabel": "See campus visit events"
+  },
+  "school-060": {
+    "site": "https://wc.edu/",
+    "map": "https://wc.edu/about/files/WCCampusMap_UpdatedNov2025.pdf",
+    "tour": "https://wc.edu/admissions/campus-tour.php",
+    "places": [
+      "Coyote Village and Durant Hall",
+      "Weatherford campus dining",
+      "Academic Support Center",
+      "Stuart Field"
+    ],
+    "housing": [
+      "Start with Coyote Village and Durant Hall. Compare the room layouts and dining options.",
+      "Explore housing options",
+      "https://wc.edu/campus-life/housing/index.php"
+    ],
+    "study": [
+      "Agriculture transfer pathway with equine opportunities; coordinate pre-vet courses with a university adviser.",
+      "See transfer and course options",
+      "https://wc.edu/programs/all-programs/agriculture/index.php"
+    ],
+    "softball": [
+      "Outfielder Alexah Reyes stole a Weatherford-record 51 bases in 2024 and left with 95 career steals.",
+      "Read more about softball",
+      "https://obubison.com/sports/softball/roster/alexah-reyes/9582"
+    ],
+    "life": [
+      "Weatherford has Coyote Village and Durant Hall, clubs, and campus events. Its Academic Support Center offers drop-in or appointment tutoring and online help.",
+      "Explore student life",
+      "https://wc.edu/campus-life/student-clubs-organizations.php"
+    ],
+    "cost": [
+      "Compare Weatherford’s out-of-state tuition with a separate estimate for rooms and meals.",
+      "Check costs and eligibility",
+      "https://wc.edu/current-students/financial/cost-of-attendance.php"
+    ],
+    "question": "How could I combine the agriculture transfer degree with hands-on equine experience?"
+  },
+  "school-061": {
+    "site": "https://www.jccc.edu/",
+    "map": "https://www.jccc.edu/about/campus/maps/campus-map-0825-av.pdf",
+    "tour": "https://www.jccc.edu/admissions/visit/",
+    "places": [
+      "Off-campus housing near Overland Park",
+      "JCCC Food Court",
+      "Academic Resource Center",
+      "JCCC softball field"
+    ],
+    "housing": [
+      "Johnson County has no residence halls. Look at where you might live and how you would get to classes and practice in Overland Park.",
+      "See housing and campus details",
+      "https://www.jccc.edu/about/campus/"
+    ],
+    "study": [
+      "Detailed Kansas State vet-school transfer guide covering biology, chemistry and biochemistry.",
+      "See transfer and course options",
+      "https://catalog.jccc.edu/transfer-guides/k-state/k-state-pre-vet/"
+    ],
+    "softball": [
+      "Infielder Kate Ediger played at Johnson County before moving to Division II Washburn. Washburn’s signing announcement describes her two seasons.",
+      "Read more about softball",
+      "https://wusports.com/news/2024/5/20/softball-ichabod-softball-adds-junior-college-infielder.aspx"
+    ],
+    "life": [
+      "In Overland Park, look for campus concerts, exhibits and clubs. The Lifetime Fitness Center is another place to explore.",
+      "Explore student life",
+      "https://www.jccc.edu/campus-life/"
+    ],
+    "cost": [
+      "Include rent and transportation in your Johnson County budget. Check the tuition category for your home address.",
+      "Check costs and eligibility",
+      "https://www.jccc.edu/admissions/financial-aid/coa.html"
+    ],
+    "question": "Where do players usually live, and how do they use the Kansas State pre-vet transfer guide?"
+  },
+  "school-062": {
+    "site": "https://www.iwcc.edu/",
+    "map": "https://www.iwcc.edu/about/locations/",
+    "tour": "https://www.iwcc.edu/admissions/visit/",
+    "places": [
+      "Council Bluffs campus residence halls",
+      "Reiver dining",
+      "Student Resources tutoring",
+      "Dr. John and Jean Marshall Softball and Baseball Complex"
+    ],
+    "housing": [
+      "Compare the Council Bluffs housing options and see which rooms and meal plans work for first-year students.",
+      "Explore housing options",
+      "https://www.iwcc.edu/students/residence-life/"
+    ],
+    "study": [
+      "A 62-credit biology transfer degree with general biology, chemistry and microbiology; finish vet prerequisites after transfer.",
+      "See transfer and course options",
+      "https://www.iwcc.edu/academic_programs/stem/biology-transfer-major-a-s/"
+    ],
+    "softball": [
+      "Infielder Kennedy Borud earned NJCAA All-America honors at Iowa Western, then moved on to Division I Florida Gulf Coast.",
+      "Read more about softball",
+      "https://fgcuathletics.com/news/2026/8/12/softball-earns-no-40-transfer-portal-class-ranking-from-d1softball.aspx?path=softball"
+    ],
+    "life": [
+      "Iowa Western offers several housing options in Council Bluffs, plus clubs, intramurals, and the Marshall Wellness Center. Tutoring and advising are available through Student Resources.",
+      "Explore student life",
+      "https://www.iwcc.edu/students/campus-life/"
+    ],
+    "cost": [
+      "Look at Iowa Western’s nonresident total and compare the room and meal choices in Council Bluffs.",
+      "Check costs and eligibility",
+      "https://www.iwcc.edu/financial-aid/cost-of-attendance/"
+    ],
+    "question": "Which biology and chemistry classes would transfer to the four-year program I’m considering?",
+    "mapLabel": "See the Council Bluffs campus"
   }
 }

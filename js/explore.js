@@ -69,7 +69,7 @@ function render(school, record, media) {
   const map = element('section', '', 'explore-panel explore-map');
   map.append(
     element('h2', 'Picture a day on campus'),
-    element('p', 'Open the campus map and find these four places.')
+    element('p', 'Get your bearings, then look up these four stops. A softball field or housing may be off campus.')
   );
   const stops = element('ul', '', 'explore-stops');
   for (const [i, label] of ['Live', 'Eat', 'Study', 'Play'].entries()) {
@@ -78,7 +78,8 @@ function render(school, record, media) {
     stops.append(stop);
   }
   const mapLinks = element('div', '', 'explore-map-links');
-  mapLinks.append(link('Open campus map', record.map, 'explore-primary'), link('See tour options', record.tour));
+  mapLinks.append(link(record.mapLabel || 'Open campus map', record.map, 'explore-primary'));
+  if (record.tour !== record.map) mapLinks.append(link(record.tourLabel || 'See tour options', record.tour));
   map.append(stops, mapLinks);
   outlet.append(map);
 
