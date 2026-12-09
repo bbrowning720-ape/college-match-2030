@@ -22,5 +22,95 @@
         "accessed": "2026-12-08"
       }
     ]
+  },
+  "school-002": {
+    "score": 1,
+    "confidence": "moderate",
+    "annualCost": 56256,
+    "academicYear": "2026–27",
+    "summary": "Published annual cost $56,256 (nonresident tuition, before aid).",
+    "asOf": "2026-12-08",
+    "residency": "nonresident",
+    "housing": "On campus or published combined dorm/off-campus budget",
+    "aidAssumption": 0,
+    "sources": [
+      {
+        "url": "https://finaid.uark.edu/cost-of-attendance.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Merit and regional waiver eligibility not yet evaluated."
+  },
+  "school-004": {
+    "score": 2,
+    "confidence": "moderate",
+    "annualCost": 40145,
+    "academicYear": "2026–27",
+    "summary": "Published annual cost $40,145 (resident tuition, before aid).",
+    "asOf": "2026-12-08",
+    "residency": "resident",
+    "housing": "On campus or published combined dorm/off-campus budget",
+    "aidAssumption": 0,
+    "sources": [
+      {
+        "url": "https://www.ou.edu/admissions/affordability/cost",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Merit and regional waiver eligibility not yet evaluated."
+  },
+  "school-013": {
+    "score": 2,
+    "confidence": "moderate",
+    "annualCost": 39736,
+    "academicYear": "2026–27",
+    "summary": "Published annual cost $39,736 (nonresident tuition, before aid).",
+    "asOf": "2026-12-08",
+    "residency": "nonresident",
+    "housing": "On campus or published combined dorm/off-campus budget",
+    "aidAssumption": 0,
+    "sources": [
+      {
+        "url": "https://www.missouristate.edu/FinancialAid/cost-of-attendance.htm",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Merit and regional waiver eligibility not yet evaluated."
+  },
+  "school-018": {
+    "score": 2,
+    "confidence": "moderate",
+    "annualCost": 40956,
+    "academicYear": "2026–27",
+    "summary": "Published annual cost $40,956 (nonresident tuition, before aid).",
+    "asOf": "2026-12-08",
+    "residency": "nonresident",
+    "housing": "On campus or published combined dorm/off-campus budget",
+    "aidAssumption": 0,
+    "sources": [
+      {
+        "url": "https://www.tarleton.edu/finaid/cost/undergraduate/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Merit and regional waiver eligibility not yet evaluated."
+  },
+  "school-031": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 33466,
+    "academicYear": "2026–27",
+    "summary": "Published annual cost $33,466 (resident tuition, before aid).",
+    "asOf": "2026-12-08",
+    "residency": "resident",
+    "housing": "On campus or published combined dorm/off-campus budget",
+    "aidAssumption": 0,
+    "sources": [
+      {
+        "url": "https://www.uco.edu/admissions/aid/cost",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Merit and regional waiver eligibility not yet evaluated."
   }
 }
