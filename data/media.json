@@ -429,7 +429,17 @@
       "verification": "Image search displayed the photograph with matching source context; direct endpoint and app rendering not independently tested."
     },
     "logo": {
-      "search": "University of Houston official athletics logo"
+      "search": "University of Houston official athletics logo",
+      "url": "https://content.sportslogos.net/logos/31/700/full/houston_cougars_logo_primary_2017_sportslogosnet-1807.png",
+      "page": "https://www.sportslogos.net/logos/view/70018072017/Houston-Cougars-Logo/2017/Primary-Logo",
+      "alt": "Houston Cougars",
+      "source": "SportsLogos.net",
+      "credit": "Image source: SportsLogos.net · university trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "External reference only; copyright and trademark permissions not established.",
+      "verification": "Image search displayed matching mark; endpoint and app rendering not independently tested."
     }
   },
   "school-012": {
@@ -460,7 +470,17 @@
       "verification": "Image search displayed the photograph with matching source context; direct endpoint and app rendering not independently tested."
     },
     "logo": {
-      "search": "University of Texas at Austin official athletics logo"
+      "search": "University of Texas at Austin official athletics logo",
+      "url": "https://d1aarzeg4vkb0r.cloudfront.net/teams/10432.png",
+      "page": "https://www.odditt.com/products",
+      "alt": "Texas Longhorns",
+      "source": "Odditt",
+      "credit": "Image source: Odditt · university trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "External reference only; copyright and trademark permissions not established.",
+      "verification": "Image search displayed matching mark; endpoint and app rendering not independently tested."
     }
   },
   "school-013": {
@@ -491,7 +511,17 @@
       "verification": "Image search displayed the photograph with matching source context; direct endpoint and app rendering not independently tested."
     },
     "logo": {
-      "search": "Missouri State University official athletics logo"
+      "search": "Missouri State University official athletics logo",
+      "url": "https://b.fssta.com/uploads/application/college/team-logos/MissouriState.vresize.400.400.medium.0.png",
+      "page": "https://www.foxsports.com/college-football/missouri-state-bears-team",
+      "alt": "Missouri State Bears",
+      "source": "FOX Sports",
+      "credit": "Image source: FOX Sports · university trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "External reference only; copyright and trademark permissions not established.",
+      "verification": "Image search displayed matching mark; endpoint and app rendering not independently tested."
     }
   },
   "school-014": {
@@ -522,7 +552,17 @@
       "verification": "Image search displayed the photograph with matching source context; direct endpoint and app rendering not independently tested."
     },
     "logo": {
-      "search": "Wichita State University official athletics logo"
+      "search": "Wichita State University official athletics logo",
+      "url": "https://content.sportslogos.net/logos/35/911/full/wichita_state_shockers_logo_secondary_20116827.png",
+      "page": "https://www.sportslogos.net/logos/view/91153432010/Wichita-State-Shockers-Logo/2011/Secondary-Logo",
+      "alt": "Wichita State Shockers secondary W mark",
+      "source": "SportsLogos.net",
+      "credit": "Image source: SportsLogos.net · university trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "External reference only; copyright and trademark permissions not established.",
+      "verification": "Image search displayed matching mark; endpoint and app rendering not independently tested."
     }
   },
   "school-015": {
@@ -553,7 +593,17 @@
       "verification": "Image search displayed the photograph with matching source context; direct endpoint and app rendering not independently tested."
     },
     "logo": {
-      "search": "University of Tulsa official athletics logo"
+      "search": "University of Tulsa official athletics logo",
+      "url": "https://cdn.freebiesupply.com/logos/large/2x/tulsa-golden-hurricane-1-logo-png-transparent.png",
+      "page": "https://freebiesupply.com/logos/tulsa-golden-hurricane-logo-3/",
+      "alt": "Tulsa Golden Hurricane TU mark",
+      "source": "Freebie Supply",
+      "credit": "Image source: Freebie Supply · university trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "External reference only; copyright and trademark permissions not established.",
+      "verification": "Image search displayed matching mark; endpoint and app rendering not independently tested."
     }
   },
   "school-016": {
@@ -584,12 +634,31 @@
       "verification": "Image search displayed the photograph with matching source context; direct endpoint and app rendering not independently tested."
     },
     "logo": {
-      "search": "University of Central Arkansas official athletics logo"
+      "search": "University of Central Arkansas official athletics logo",
+      "url": "https://images.seeklogo.com/logo-png/64/1/central-arkansas-bears-logo-png_seeklogo-642045.png",
+      "page": "https://seeklogo.com/vector-logo/642045/central-arkansas-bears",
+      "alt": "Central Arkansas Bears",
+      "source": "Seeklogo",
+      "credit": "Image source: Seeklogo · university trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "External reference only; copyright and trademark permissions not established.",
+      "verification": "Image search displayed matching mark; endpoint and app rendering not independently tested."
     }
   },
   "school-017": {
     "campus": {
-      "search": "University of North Texas Denton, TX campus buildings"
+      "search": "University of North Texas Denton, TX campus buildings",
+      "url": "https://images.unsplash.com/photo-1725633719949-12db7cdbfb9b?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=3000",
+      "page": "https://unsplash.com/photos/an-aerial-view-of-a-campus-with-a-clock-tower-5Q5pbfxXWIg",
+      "alt": "University of North Texas campus clock tower",
+      "credit": "Nils Huenerfuerst / Unsplash",
+      "source": "Unsplash",
+      "licenseName": "Not independently reviewed",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "verification": "Image search displayed campus clock tower; source context identifies UNT; endpoint and app rendering not independently tested."
     },
     "field": {
       "search": "University of North Texas Denton, TX softball field stadium",
@@ -605,7 +674,17 @@
       "verification": "Image search displayed the photograph with matching source context; direct endpoint and app rendering not independently tested."
     },
     "logo": {
-      "search": "University of North Texas official athletics logo"
+      "search": "University of North Texas official athletics logo",
+      "url": "https://b.fssta.com/uploads/application/college/team-logos/NorthTexas.png",
+      "page": "https://www.foxsports.com/college-basketball/north-texas-mean-green-team-standings",
+      "alt": "North Texas Mean Green",
+      "source": "FOX Sports",
+      "credit": "Image source: FOX Sports · university trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "External reference only; copyright and trademark permissions not established.",
+      "verification": "Image search displayed matching mark; endpoint and app rendering not independently tested."
     }
   },
   "school-018": {
@@ -636,7 +715,17 @@
       "verification": "Image search displayed the photograph with matching source context; direct endpoint and app rendering not independently tested."
     },
     "logo": {
-      "search": "Tarleton State University official athletics logo"
+      "search": "Tarleton State University official athletics logo",
+      "url": "https://content.sportslogos.net/logos/34/6818/full/tarleton_texans_logo_misc_2017_sportslogosnet-1294.png",
+      "page": "https://www.sportslogos.net/logos/view/681812942017/Tarleton_Texans/2017/Misc_Logo",
+      "alt": "Tarleton Texans alternate mark",
+      "source": "SportsLogos.net",
+      "credit": "Image source: SportsLogos.net · university trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "External reference only; copyright and trademark permissions not established.",
+      "verification": "Image search displayed matching mark; endpoint and app rendering not independently tested."
     }
   },
   "school-019": {
@@ -667,7 +756,17 @@
       "verification": "Image search displayed the photograph with matching source context; direct endpoint and app rendering not independently tested."
     },
     "logo": {
-      "search": "Sam Houston State University official athletics logo"
+      "search": "Sam Houston State University official athletics logo",
+      "url": "https://www.lasoniansvg.com/cdn/shop/collections/Sam_Houston_Bearkats_1200x1200.png?v=1716634005",
+      "page": "https://www.lasoniansvg.com/collections/sam-houston-bearkats-svg",
+      "alt": "Sam Houston Bearkats",
+      "source": "Lasonian SVG",
+      "credit": "Image source: Lasonian SVG · university trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "External reference only; copyright and trademark permissions not established.",
+      "verification": "Image search displayed matching mark; endpoint and app rendering not independently tested."
     }
   },
   "school-020": {
