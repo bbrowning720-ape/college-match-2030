@@ -1,1 +1,76 @@
-{}
+{
+  "school-001": {
+    "score": 4,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 49,
+        "losses": 12,
+        "conferenceWins": 21,
+        "conferenceLosses": 6,
+        "conferenceFinish": 3,
+        "postseason": "WCWS"
+      },
+      {
+        "year": 2025,
+        "wins": 35,
+        "losses": 20,
+        "conferenceWins": 13,
+        "conferenceLosses": 9,
+        "conferenceFinish": 4,
+        "postseason": "Regional",
+        "finalRank": 25
+      },
+      {
+        "year": 2026,
+        "wins": 41,
+        "losses": 17,
+        "conferenceWins": 16,
+        "conferenceLosses": 8,
+        "conferenceFinish": "Tied second",
+        "postseason": "Super Regional",
+        "finalNFCARank": 13
+      }
+    ],
+    "components": {
+      "performance": {
+        "score": 4,
+        "weight": 0.3
+      },
+      "conference": {
+        "score": 4,
+        "weight": 0.2
+      },
+      "postseason": {
+        "score": 4,
+        "weight": 0.25
+      },
+      "rankingsSchedule": {
+        "score": 4,
+        "weight": 0.15
+      },
+      "trajectory": {
+        "score": 4,
+        "weight": 0.1
+      }
+    },
+    "weightedScore": 4,
+    "rationale": "Sustained winning and top-four Big 12 finishes, three NCAA berths, rebound in 2026 after 2025 decline. Consistent postseason competitor; full three-year strength-of-schedule comparison outstanding.",
+    "sources": [
+      {
+        "url": "https://okstate.com/sports/softball/roster/coaches/kenny-gajewski/3759",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://okstate.com/news/2025/12/10/cowgirl-softball-releases-2026-schedule",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://nfca.org/divnews/ncaa1/di-top-25-coaches-poll-6-9-26-final",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+}
