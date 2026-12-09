@@ -222,5 +222,397 @@
     ],
     "rationale": "Published nonresident range 64204–72916; midpoint 68560 used for screening; 12-hour enrollment basis. No guaranteed merit aid established.",
     "missing": "2030 costs and award policies may differ."
+  },
+  "school-003": {
+    "score": 1,
+    "confidence": "moderate",
+    "annualCost": 59488,
+    "estimatedNetCost": 59488,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $59k/year before additional aid. Tier 1 on-campus COA; merit awards not assumed.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://financialaid.missouri.edu/cost-of-attendance/undergraduate/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Tier 1 on-campus COA; merit awards not assumed.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-007": {
+    "score": 1,
+    "confidence": "moderate",
+    "annualCost": 46762,
+    "estimatedNetCost": 46762,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $47k/year before additional aid. Sum of published nonresident dependent on-campus components: 29864+1586+11162+800+2450+900.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://financialaid.iastate.edu/getting-started/cost/cost-of-attendance/undergraduate-students/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Sum of published nonresident dependent on-campus components: 29864+1586+11162+800+2450+900.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-009": {
+    "score": 1,
+    "confidence": "moderate",
+    "annualCost": 62272,
+    "estimatedNetCost": 62272,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $62k/year before additional aid. Catalog nonresident annual estimate; resident comparison $33,180, no waiver assumed.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://catalog.tamu.edu/undergraduate/tuition-fees-financial-information/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Catalog nonresident annual estimate; resident comparison $33,180, no waiver assumed.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-010": {
+    "score": 1,
+    "confidence": "moderate",
+    "annualCost": 90000,
+    "estimatedNetCost": 90000,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $90k/year before additional aid. Rounded screening estimate: tuition $67,756 plus housing/meals $17,222 plus estimated $5,022 other expenses; merit not assumed.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://admissions.web.baylor.edu/costs-financial-aid",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Rounded screening estimate: tuition $67,756 plus housing/meals $17,222 plus estimated $5,022 other expenses; merit not assumed.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-011": {
+    "score": 1,
+    "confidence": "moderate",
+    "annualCost": 45000,
+    "estimatedNetCost": 45000,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $45k/year before additional aid. Rounded screening estimate using published science tuition schedule and approximate living/other costs; no waiver assumed.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.uh.edu/one-stop/financial/undergraduate/tuition-fees/tuition/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Rounded screening estimate using published science tuition schedule and approximate living/other costs; no waiver assumed.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-014": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 41720,
+    "estimatedNetCost": 30620,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $31k/year with applicable regional tuition discount scenario. Shocker City Partnership includes Tulsa County; resident-equivalent COA $30,620, regular nonresident $41,720.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www-dev.wichita.edu/administration/financial_aid/coa_undergrad.php",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wichita.edu/admissions/undergraduate/tuition_programs/shocker_city.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Shocker City Partnership includes Tulsa County; resident-equivalent COA $30,620, regular nonresident $41,720.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-015": {
+    "score": 1,
+    "confidence": "moderate",
+    "annualCost": 80668,
+    "estimatedNetCost": 80668,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $81k/year before additional aid. Published federal on-campus COA; living at home alternative $73,154; merit not assumed.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://utulsa.edu/tuition-aid/tuition-costs/federal-cost-of-attendance-2026-27/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published federal on-campus COA; living at home alternative $73,154; merit not assumed.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-016": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 40247,
+    "estimatedNetCost": 32147,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $32k/year with applicable regional tuition discount scenario. Screening estimate from resident COA $31,237 plus $9,010 nonresident tuition/transportation; housing and GPA >=2.5 qualify for waiver consideration. Approximate tuition reduction $8,100; confirm domestic award amount.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://uca.edu/financialaid/files/2026/03/Cost-of-Attendance-2627-with-Out-of-State.pdf",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://uca.edu/studentaccounts/fee-waivers/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://uca.edu/internationaladmissions/cost-of-attendance/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Screening estimate from resident COA $31,237 plus $9,010 nonresident tuition/transportation; housing and GPA >=2.5 qualify for waiver consideration. Approximate tuition reduction $8,100; confirm domestic award amount.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-017": {
+    "score": 2,
+    "confidence": "moderate",
+    "annualCost": 42538,
+    "estimatedNetCost": 42538,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $43k/year before additional aid. Resident COA $29,698 + nonresident tuition difference $12,840; qualifying scholarship may enable waiver, not assumed.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://financialaid.unt.edu/undergraduate",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.unt.edu/admissions/tuition-costs-aid",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Resident COA $29,698 + nonresident tuition difference $12,840; qualifying scholarship may enable waiver, not assumed.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-019": {
+    "score": 2,
+    "confidence": "moderate",
+    "annualCost": 41860,
+    "estimatedNetCost": 41860,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $42k/year before additional aid. Published nonresident COA; resident comparison $29,420, no waiver assumed.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.shsu.edu/cost-aid/cost-attendance",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published nonresident COA; resident comparison $29,420, no waiver assumed.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-020": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 43412,
+    "estimatedNetCost": 31472,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $31k/year with applicable regional tuition discount scenario. Published border-state rate $31,472; Oklahoma borders Texas; verify residency documentation.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.sfasu.edu/cost-aid",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published border-state rate $31,472; Oklahoma borders Texas; verify residency documentation.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-021": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 27000,
+    "estimatedNetCost": 27000,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $27k/year before additional aid. Domestic tuition applies regardless of state; published tuition/housing/meals/books $23,106.20 plus rounded $3,894 other costs.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://semo.edu/student-support/financial-services/cost/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Domestic tuition applies regardless of state; published tuition/housing/meals/books $23,106.20 plus rounded $3,894 other costs.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-022": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 29966,
+    "estimatedNetCost": 29966,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $30k/year before additional aid. All domestic undergraduates pay resident tuition; insurance excluded assuming comparable coverage.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://siu.edu/costs/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://fao.siu.edu/cost/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "All domestic undergraduates pay resident tuition; insurance excluded assuming comparable coverage.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-023": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 33269,
+    "estimatedNetCost": 33269,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $33k/year before additional aid. Nonregional COA; Oklahoma not listed among regional states.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://murraystate.edu/admissions/BursarsOffice/tuition/UndergraduateTuition.aspx",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Nonregional COA; Oklahoma not listed among regional states.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-024": {
+    "score": 1,
+    "confidence": "moderate",
+    "annualCost": 46928,
+    "estimatedNetCost": 46928,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $47k/year before additional aid. Conditional $8,000 merit scholarship may qualify for resident tuition ($31,642 less scholarship = $23,642); funding dependent, not assumed.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.uta.edu/administration/fao/average-cost",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.uta.edu/administration/fao/scholarships/competitive-scholarship-non-resident-tuition-waiver",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Conditional $8,000 merit scholarship may qualify for resident tuition ($31,642 less scholarship = $23,642); funding dependent, not assumed.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-025": {
+    "score": 2,
+    "confidence": "moderate",
+    "annualCost": 37317,
+    "estimatedNetCost": 37317,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $37k/year before additional aid. Published 10-hour-quarter budget. Bulldog waiver conditional on ACT 23/SAT 1130 and GPA 2.5 for Oklahoma residents; resident budget $28,404.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.latech.edu/documents/financial-aid/informational-forms/fa-info-26-27-coa.pdf",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.latech.edu/admissions/scholarships/freshman-scholarships.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published 10-hour-quarter budget. Bulldog waiver conditional on ACT 23/SAT 1130 and GPA 2.5 for Oklahoma residents; resident budget $28,404.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-026": {
+    "score": 1,
+    "confidence": "moderate",
+    "annualCost": 65550,
+    "estimatedNetCost": 65550,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $66k/year before additional aid. Published $61,950 direct costs plus $70 loan fees, $200 supplies, $1,830 personal and $1,500 transportation.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://acu.edu/admissions-aid/undergraduate/tuition-and-fees",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published $61,950 direct costs plus $70 loan fees, $200 supplies, $1,830 personal and $1,500 transportation.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-027": {
+    "score": 2,
+    "confidence": "moderate",
+    "annualCost": 43720,
+    "estimatedNetCost": 43720,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $44k/year before additional aid. Published nonresident on-campus COA; resident comparison $30,880.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://onestop.txst.edu/cost-payments/cost-attendance/undergraduate-coa.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published nonresident on-campus COA; resident comparison $30,880.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-028": {
+    "score": 1,
+    "confidence": "moderate",
+    "annualCost": 45452,
+    "estimatedNetCost": 45452,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $45k/year before additional aid. Omaha Urban Rate does not include Oklahoma; no waiver assumed.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.unomaha.edu/undergraduate-admissions/tuition-and-aid/estimated-cost-of-attendance.php",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.unomaha.edu/accounting-services/cashiering-and-student-accounts/tuition-fees-and-refunds/omaha-urban-rate-our-tuition.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Omaha Urban Rate does not include Oklahoma; no waiver assumed.",
+    "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-030": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 32540,
+    "estimatedNetCost": 32540,
+    "academicYear": "2024–25",
+    "estimated": false,
+    "summary": "About $33k/year before additional aid. Older published nonresident on-campus COA; current rate and merit eligibility not verified.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://uapb.edu/admissions/undergraduate-admissions/tuition-and-fees/cost-of-attendance/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Older published nonresident on-campus COA; current rate and merit eligibility not verified.",
+    "missing": "2030 rates and individual awards not guaranteed."
   }
 }
