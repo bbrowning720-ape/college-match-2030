@@ -1,1 +1,4184 @@
-{}
+{
+  "school-001": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Stillwater has 30 residence halls, more than 500 student groups, and plenty of ways to play intramural sports. The Colvin area also has academic support nearby.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Stillwater, OK",
+    "components": {
+      "residential": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "30 halls in four housing styles and nine living-learning programs"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "500+ organizations including Greek life and student government"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Dozens of intramurals and Colvin courts"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Stillwater campus with a strong college-town focus"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Academic Initiatives Center and residential support"
+      }
+    },
+    "weightedScore": 4.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Stillwater has 30 residence halls, more than 500 student groups, and plenty of ways to play intramural sports. The Colvin area also has academic support nearby.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://go.okstate.edu/student-life",
+        "title": "Student Life | Oklahoma State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://reslife.okstate.edu/residential-experience/academic-initiatives-center",
+        "title": "Academic Initiatives Center | Oklahoma State University",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-002": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Fayetteville’s hilltop campus has residence halls and apartments, club sports and aquatics, plus tutoring at the CORD and after hours.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Fayetteville, AR",
+    "components": {
+      "residential": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "More than 7,000 housing contracts across halls and apartments"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "Student organizations and campus traditions"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Fitness centers, club and intramural sports, and aquatics"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Hilltop Fayetteville campus with outdoor access"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "CORD and CLASS+ after-hours tutoring"
+      }
+    },
+    "weightedScore": 4.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Fayetteville’s hilltop campus has residence halls and apartments, club sports and aquatics, plus tutoring at the CORD and after hours.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.uark.edu/student-life/",
+        "title": "Student Life | University of Arkansas",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://housing.uark.edu/live-here/housing-rates.php",
+        "title": "Housing Rates | Housing | University of Arkansas",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://admissions.uark.edu/orientation/getting-involved.php",
+        "title": "Getting Involved | University of Arkansas",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://success.uark.edu/academic-initiatives/tutoring.php",
+        "title": "Tutoring | Student Success | University of Arkansas",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-003": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Mizzou has 700-plus student groups. Its 1.5-mile campus recreation trail connects to Columbia’s paths, and the student resource guide includes success coaching.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Columbia, MO",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Residence halls and apartment options with in-hall programming"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "700+ organizations and Tiger Walk"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "MizzouRec and a 1.5-mile trail"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Trail links to the Columbia walking and biking network"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Student success coaching and online resource guide"
+      }
+    },
+    "weightedScore": 4.6,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Mizzou has 700-plus student groups. Its 1.5-mile campus recreation trail connects to Columbia’s paths, and the student resource guide includes success coaching.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://admissions.missouri.edu/student-life/campus-activities/",
+        "title": "Campus Activities - Mizzou Admissions",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://studentaffairs.missouri.edu/resource-guide-for-students/",
+        "title": "Resource Guide for Students - Student Affairs",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mizzourec.missouri.edu/mizzourec-trail/",
+        "title": "MizzouRec Trail – MizzouRec",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mizzourec.missouri.edu/",
+        "title": "MizzouRec",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-004": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "OU’s Norman campus offers several styles of first-year housing, including residential colleges. You can join student groups, play intramurals, or get tutoring through Residence Life.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Norman, OK",
+    "components": {
+      "residential": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "Traditional halls, Cross Village and residential colleges"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "Student programs, organizations and campus events"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Campus recreation and intramural opportunities"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Residential campus in Norman"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Residence Life connects students with tutoring and faculty-led events"
+      }
+    },
+    "weightedScore": 4.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. OU’s Norman campus offers several styles of first-year housing, including residential colleges. You can join student groups, play intramurals, or get tutoring through Residence Life.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://ou.edu/campuslife/",
+        "title": "Campus Life",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://ou.edu/housingandfood/housing/halls-and-apartments/residence-halls",
+        "title": "Residence Halls",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://ou.edu/housingandfood/housing/residence-life/academic-initiatives",
+        "title": "Academic Initiatives",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.ou.edu/studentlife",
+        "title": "Student Life",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-005": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "KU has four housing neighborhoods, including scholarship halls. The Ambler center offers club sports and fitness, and Watkins provides campus health services.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Lawrence, KS",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Four housing neighborhoods with halls, apartments and scholarship halls"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "Clubs and student programs including campus traditions"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Ambler center, outdoor fields, sport clubs and fitness"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Hilltop campus and Lawrence college-town setting"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Watkins Health Services and campus counseling"
+      }
+    },
+    "weightedScore": 4.6,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. KU has four housing neighborhoods, including scholarship halls. The Ambler center offers club sports and fitness, and Watkins provides campus health services.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://admissions.ku.edu/explore/student-life",
+        "title": "Student Life at KU | Housing, Clubs & Wellness at the University of Kansas",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://studentaffairs.ku.edu/student-affairs-departments",
+        "title": "Student Affairs Departments | Student Affairs",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://housing.ku.edu/neighborhoods",
+        "title": "Neighborhoods | Housing & Residence Life",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://admissions.ku.edu/campus-housing",
+        "title": "KU Campus Housing | Your Home Away from Home",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-006": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Nebraska pairs nearly 500 student organizations with pools and gyms. Its City Campus connects directly to downtown Lincoln’s food, shops, and arts venues.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Lincoln, NE",
+    "components": {
+      "residential": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "First-year residential program with multiple hall options"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "Nearly 500 recognized organizations"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Pools, open gyms, equipment and club sports"
+      },
+      "surroundingCommunity": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "City Campus connects to downtown Lincoln attractions"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Campus involvement and support resources across departments"
+      }
+    },
+    "weightedScore": 5,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Nebraska pairs nearly 500 student organizations with pools and gyms. Its City Campus connects directly to downtown Lincoln’s food, shops, and arts venues.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://housing.unl.edu/residence-life/",
+        "title": "Residence Life | University Housing | Nebraska",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.unl.edu/life-nebraska/involvement-support/",
+        "title": "Involvement & Support | University of Nebraska–Lincoln",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.unl.edu/life-nebraska/living-campus/",
+        "title": "Living on Campus | University of Nebraska–Lincoln",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.unl.edu/life-nebraska/recreation-well-being/",
+        "title": "Recreation & Well-Being | University of Nebraska–Lincoln",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://admissions.unl.edu/visit/explore-campus/",
+        "title": "Explore Campus | Undergraduate Office of Admissions | Nebraska",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://admissions.unl.edu/visit/plan-your-trip/",
+        "title": "Plan Your Trip | Undergraduate Office of Admissions | Nebraska",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-007": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Iowa State’s Memorial Union brings student groups and services together. Ames offers arts and entertainment, and the campus has a large intramural program and an Academic Success Center.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Ames, IA",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "On-campus residence programs include academic support"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "Memorial Union programming and student groups"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Large intramural program and club sports"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "University describes arts, culture and entertainment in Ames"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Academic Success Center services are available to residents"
+      }
+    },
+    "weightedScore": 4.6,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Iowa State’s Memorial Union brings student groups and services together. Ames offers arts and entertainment, and the campus has a large intramural program and an Academic Success Center.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.iastate.edu/life-at-iowa-state",
+        "title": "Life at Iowa State - Iowa State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.housing.iastate.edu/academic-success/",
+        "title": "Academic Success - Department of Residence",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.iastate.edu/life-at-iowa-state/activities-involvement",
+        "title": "Activities and Involvement - Iowa State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://apps.admissions.iastate.edu/pdf/sports_exercise_science.pdf#page=4",
+        "title": "Club Sports",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.iastate.edu/life-at-iowa-state/campus-and-ames",
+        "title": "Campus and Ames - Iowa State University",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-008": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Texas Tech has a leisure pool, intramurals, student clubs, and residence-hall tutoring. It’s a large residential campus in Lubbock.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Lubbock, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Campus housing serves more than 8,000 students"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "Academic, professional, religious and service organizations"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Aquatics, fitness, climbing and intramurals"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Campus programs are in Lubbock, a regional city"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Tutoring, writing help and supplemental instruction in housing"
+      }
+    },
+    "weightedScore": 4.45,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Texas Tech has a leisure pool, intramurals, student clubs, and residence-hall tutoring. It’s a large residential campus in Lubbock.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.depts.ttu.edu/housing/residencelifebio.php",
+        "title": "Residence Life | Housing | Texas Tech",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.depts.ttu.edu/provost/studentlife/about.php",
+        "title": "About Student Life | Texas Tech University | Student Life | Texas Tech",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.depts.ttu.edu/officialpublications/facultyhb/fac_serv_s-z.php",
+        "title": "Office of Official Publications | Faculty Handbook | Official Publications | Texas Tech",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.depts.ttu.edu/studentengagement/SYE/getinvolved.php",
+        "title": "Getting Involved | Sophomore Year Experience (SYE) | Student Engagement | TTU",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.depts.ttu.edu/recreation/aquatics/facilities.php",
+        "title": "Aquatic Facilities | Rec Center | TTU | University Recreation | Texas Tech",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-009": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Texas A&M has Aggie traditions, lots of student organizations, and a large recreation center. Residence Life also offers tutoring and study spaces.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "College Station, TX",
+    "components": {
+      "residential": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "Residence halls and apartments with live-in support"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "Service, leadership, the Corps of Cadets and student groups"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Flagship recreation center, clubs and outdoor programs"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "College Station campus with a strong university-centered community"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Residential tutoring, labs and faculty engagement"
+      }
+    },
+    "weightedScore": 4.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Texas A&M has Aggie traditions, lots of student organizations, and a large recreation center. Residence Life also offers tutoring and study spaces.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://reslife.tamu.edu/living-on-campus/",
+        "title": "Living on-campus – Residence Life",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.tamu.edu/campus-community/student-life/index.html",
+        "title": "Student Life | Texas A&M University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://reslife.tamu.edu/residential-support-services/",
+        "title": "Residential Support Services – Residence Life",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.tamu.edu/campus-community/student-life/student-orgs-and-activities.html",
+        "title": "Student Organizations and Activities | Texas A&M University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://recsports.tamu.edu/facilities/student-rec-center/",
+        "title": "Student Rec Center – Texas A&M Rec Sports",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-010": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Baylor brings together Christian campus life, residence halls, intramurals at the McLane Student Life Center, and tutoring at the Foster Success Center.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Waco, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Residential communities with student programming"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "Student activities, campus events and Christian community"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "McLane Student Life Center and organized intramurals"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Waco university campus and community"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Foster Success Center offers appointments and drop-in tutoring"
+      }
+    },
+    "weightedScore": 4.25,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Baylor brings together Christian campus life, residence halls, intramurals at the McLane Student Life Center, and tutoring at the Foster Success Center.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://cll.web.baylor.edu/housing-resources/student-life",
+        "title": "Student Life | Campus Living & Learning | Baylor University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://admissions.web.baylor.edu/about-baylor/campus-life/student-activities",
+        "title": "Student Activities | Undergraduate Admissions | Baylor University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://campusrec.web.baylor.edu/intramurals",
+        "title": "Intramurals | Campus Recreation | Baylor University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cll.web.baylor.edu/about-cll/campus-living-learning",
+        "title": "Campus Living & Learning | Campus Living & Learning | Baylor University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://successcenter.web.baylor.edu/tutoring",
+        "title": "Tutoring | Paul L. Foster Success Center | Baylor University",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-011": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Houston has more than 400 student organizations and a big recreation center with indoor and outdoor pools. LAUNCH offers tutoring and one-on-one coaching.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Houston, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Residence halls with different options and well-being resources"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "More than 400 organizations"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "264,000-square-foot center with pools, an indoor track and fitness classes"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Urban Houston setting"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "LAUNCH offers tutoring, workshops and individual coaching"
+      }
+    },
+    "weightedScore": 4.6,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Houston has more than 400 student organizations and a big recreation center with indoor and outdoor pools. LAUNCH offers tutoring and one-on-one coaching.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.uh.edu/housing/housing-options/",
+        "title": "Housing Options | University of Houston",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.uh.edu/dos/commuter/faq/",
+        "title": "Frequently Asked Questions | University of Houston",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.uh.edu/undergraduate-admissions/visit/campus-visit/selfguidedtour_web.pdf#page=1",
+        "title": "SelfGuidedTour_Web",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.pos.uh.edu/ussc/tutoring/",
+        "title": "University of Houston Undergraduate Tutoring | Undergraduate Student Success Center | University of Houston | University of Houston",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.uh.edu/ussc/undergradss/resources/",
+        "title": "Resources | Undergraduate Student Success Center | University of Houston | University of Houston",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-012": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "UT Austin has more than 1,000 student organizations and 15 residence halls. You can use campus rec programs or head into Austin for music, arts, and food.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Austin, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "15 residence halls and university housing options"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "1,000+ organizations and concerts, screenings, and other events"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "RecSports offers programs and facilities for students"
+      },
+      "surroundingCommunity": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Campus is in central Austin with nearby arts and entertainment"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Single-session and drop-in academic tutoring"
+      }
+    },
+    "weightedScore": 4.75,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. UT Austin has more than 1,000 student organizations and 15 residence halls. You can use campus rec programs or head into Austin for music, arts, and food.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.utexas.edu/campus-life/student-involvement",
+        "title": "Student Involvement | University of Texas at Austin",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://admissions.utexas.edu/explore/student-life/",
+        "title": "Student Life - University of Texas Admissions",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://catalog.utexas.edu/general-information/student-services/university-housing-and-dining/",
+        "title": "University Housing and Dining < The University of Texas at Austin",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://catalog.utexas.edu/general-information/student-services/recreational-sports/",
+        "title": "Recreational Sports < The University of Texas at Austin",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://undergraduates.utexas.edu/tutoring-academic-assistance/sanger-learning-center/academic-support",
+        "title": "Academic Support | Academic Programs for Undergraduates",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-013": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Missouri State has 300-plus student groups, a recreation program with aquatics and outdoor activities, and peer tutoring through Bear CLAW in Meyer Library.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Springfield, MO",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Housing and dining through Residence Life"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "300+ organizations and student traditions"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Aquatics, recreation and outdoor activities"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Springfield location and campus community"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Bear CLAW peer tutoring and individual appointments"
+      }
+    },
+    "weightedScore": 4.6,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Missouri State has 300-plus student groups, a recreation program with aquatics and outdoor activities, and peer tutoring through Bear CLAW in Meyer Library.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.missouristate.edu/admissions/campus-life-and-traditions.htm",
+        "title": "Campus Life and Traditions",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.missouristate.edu/admissions/findyourplace.htm",
+        "title": "Discover Your Place",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.missouristate.edu/services/student-life.htm",
+        "title": "Student Life",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://studentaffairs.missouristate.edu/tutoring.htm",
+        "title": "Tutoring - Student Affairs - Missouri State",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://bearclaw.missouristate.edu/contact.htm",
+        "title": "Contact Us",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-014": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Wichita State has suite-style first-year housing and a Shocker Success Center that brings dozens of student services into one place.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Wichita, KS",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Suite-style first-year housing with other residence options"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student involvement and campus programming"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Campus recreation and spaces on the main campus"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Wichita city campus and Innovation Campus setting"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Shocker Success Center combines dozens of support services"
+      }
+    },
+    "weightedScore": 4.15,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Wichita State has suite-style first-year housing and a Shocker Success Center that brings dozens of student services into one place.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.wichita.edu/student_life/",
+        "title": "Student Life: What's it like to be a student at Wichita State?",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wichita.edu/student_life/housing/",
+        "title": "Housing and Residence Life",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wichita.edu/services/shocker_success_center/",
+        "title": "Shocker Success Center",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www-dev.wichita.edu/services/studentsuccess/slc/tutor-request.php",
+        "title": "Find Tutoring",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-015": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Tulsa has five residence halls, six apartment villages, and more than 65 student organizations. The Collins Fitness Center offers fitness classes and intramurals.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Tulsa, OK",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Five residence halls and six apartment villages"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "65+ organizations including international, academic and social groups"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Collins Fitness Center and intramural programs"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Residential campus in Tulsa with access to city activities"
+      },
+      "studentSupport": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Residence and international student resources are documented"
+      }
+    },
+    "weightedScore": 3.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Tulsa has five residence halls, six apartment villages, and more than 65 student organizations. The Collins Fitness Center offers fitness classes and intramurals.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://utulsa.edu/student-life/",
+        "title": "Student Life - The University of Tulsa",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://utulsa.edu/about/facilities/campus-recreation/",
+        "title": "Campus Recreation - The University of Tulsa",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://utulsa.edu/student-life/international-students/international-student-life/",
+        "title": "International Student Life - The University of Tulsa",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://utulsa.edu/about/facilities/campus-recreation/facilities-membership/",
+        "title": "Facilities & Membership - The University of Tulsa",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://utulsa.edu/about/facilities/campus-recreation/fitness-classes/",
+        "title": "Fitness Classes - The University of Tulsa",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-016": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Central Arkansas has 200-plus student organizations and housing for different class years. Campus recreation and the TASC tutoring center give students more ways to get involved or get help.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Conway, AR",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "First-year halls, upperclassman options, apartments and Greek Village"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "200+ recognized student organizations"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Campus Recreation and its intramural program"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Residential campus in Conway"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "TASC tutoring and a Student Success center"
+      }
+    },
+    "weightedScore": 4.2,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Central Arkansas has 200-plus student organizations and housing for different class years. Campus recreation and the TASC tutoring center give students more ways to get involved or get help.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://uca.edu/student-life/",
+        "title": "Campus Life — University of Central Arkansas",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://uca.edu/campusrecreation/intramurals/",
+        "title": "Intramurals",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://uca.edu/housing/housing-options/",
+        "title": "Housing Options",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://uca.edu/studentsuccess/tutoring/",
+        "title": "Tutoring and Academic Support Center (TASC)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://uca.edu/studentsuccess/",
+        "title": "Student Success — UCA",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-017": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "UNT has 15 residence halls and a campus scene with intramurals, live music and arts. Denton adds more to do, and the Learning Center has one-on-one tutoring.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Denton, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "15 residence halls with traditions"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "Campus events, festivals and student activities"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Intramurals and campus recreation"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Denton campus with music and arts culture"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Tutoring, supplemental instruction and academic coaching"
+      }
+    },
+    "weightedScore": 4.6,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. UNT has 15 residence halls and a campus scene with intramurals, live music and arts. Denton adds more to do, and the Learning Center has one-on-one tutoring.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.unt.edu/student-life.html",
+        "title": "Student Life | University of North Texas",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.unt.edu/admissions/apply/campus-life.html",
+        "title": "Campus Life | The UNT Experience | University of North Texas",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://learningcenter.unt.edu/tutoring/tutoring-availability.html",
+        "title": "One-on-One Tutoring | University of North Texas",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://learningcenter.unt.edu/about-learning-center/contact-us.html",
+        "title": "Contact Us | University of North Texas",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-018": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Tarleton has more than 100 student organizations, free tutoring in the library, and a recreation center, aquatics center, and challenge course.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Stephenville, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Campus housing with live-in directors and student leaders"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "100+ groups and a student programming board"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Recreation center, aquatics center and challenge course"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Stephenville campus in a regional town"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Free tutoring at Dick Smith Library"
+      }
+    },
+    "weightedScore": 4.05,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Tarleton has more than 100 student organizations, free tutoring in the library, and a recreation center, aquatics center, and challenge course.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.tarleton.edu/housing/",
+        "title": "Residence Life - Tarleton State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.tarleton.edu/tlc/tutoring/",
+        "title": "Tutoring Overview | Tutoring and Learning Center",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.tarleton.edu/visitors/",
+        "title": "Visitor Information - Tarleton State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.tarleton.edu/ses/campus-involvement/",
+        "title": "Campus Involvement | Division of Student Engagement & Success",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.tarleton.edu/campusrec/intramurals/",
+        "title": "Intramural Sports | Campus Recreation",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.tarleton.edu/campusrec/facilities/",
+        "title": "Facilities | Campus Recreation",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-019": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Sam Houston State has an on-campus bowling alley, residence life, and tutoring in several subjects. Huntsville adds history and outdoor recreation close to campus.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Huntsville, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Residence halls with student programming and easy campus access"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Greek life and campus culture"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Campus bowling and recreation"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Huntsville offers outdoor recreation and local historic sites"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Peer tutoring across writing, math, sciences and languages"
+      }
+    },
+    "weightedScore": 4.35,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Sam Houston State has an on-campus bowling alley, residence life, and tutoring in several subjects. Huntsville adds history and outdoor recreation close to campus.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.shsu.edu/campus-life/",
+        "title": "Campus Life",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.shsu.edu/about/locations/huntsville",
+        "title": "Huntsville",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.shsu.edu/offices-departments/residence-life/",
+        "title": "Residence Life",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.shsu.edu/offices-departments/academic-success/",
+        "title": "Academic Success Center",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://catalog.shsu.edu/undergraduate/support-services/academic-support-services/",
+        "title": "Academic Support Services < Sam Houston State University",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-020": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "SFA offers different housing options, student events and traditions, and recreation on its Nacogdoches campus. Student services include academic support.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Nacogdoches, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Housing options for different students and budgets"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student traditions, activities and events"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Campus recreation and fitness options"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Nacogdoches residential college setting"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Academic support services are listed in campus resources"
+      }
+    },
+    "weightedScore": 3.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. SFA offers different housing options, student events and traditions, and recreation on its Nacogdoches campus. Student services include academic support.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.sfasu.edu/campus-life",
+        "title": "Campus Life | Stephen F. Austin State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://sfasu.edu/docs/residence-life/community-guidelines.pdf#page=3",
+        "title": "1 | Residence Life",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-021": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "SEMO has traditional halls and a campus aquatics center. The Student Activities Council runs events, and tutoring is available in person or online.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Cape Girardeau, MO",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Traditional and other residence hall options"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student Activities Council and campus events"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Aquatic Center, intramurals and club sports"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Cape Girardeau campus and University Center"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "One-on-one and small-group tutoring, online and in person"
+      }
+    },
+    "weightedScore": 3.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. SEMO has traditional halls and a campus aquatics center. The Student Activities Council runs events, and tutoring is available in person or online.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://semo.edu/life-at-semo/",
+        "title": "Life at SEMO | SEMO",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://semo.edu/campus-life/",
+        "title": "Campus Life and Event Services | SEMO",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://semo.edu/life-at-semo/living-on-campus/residence-halls/",
+        "title": "Residence Halls | SEMO",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://semo.edu/life-at-semo/student-life/clubs-intramurals/",
+        "title": "Intramurals and Club Sports | SEMO",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://semo.edu/student-support/academic-support/learning-assistance/tutoring",
+        "title": "Academic Support Lab | SEMO",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-022": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "SIU Carbondale has 300-plus student groups, residence-hall councils, and club sports. Its Touch of Nature center offers outdoor programs near the Shawnee National Forest.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Carbondale, IL",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Residence halls with area councils and student leadership"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "More than 300 recognized student organizations"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Student rec center, intramurals and clubs"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Touch of Nature Outdoor Education Center in the Shawnee area"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Student health and student services"
+      }
+    },
+    "weightedScore": 4.45,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. SIU Carbondale has 300-plus student groups, residence-hall councils, and club sports. Its Touch of Nature center offers outdoor programs near the Shawnee National Forest.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://studentlife.siu.edu/",
+        "title": "Student Life | SIU Carbondale",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://studentlife.siu.edu/services/",
+        "title": "Student Services | SIU Campus Life | SIU",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://getinvolved.siu.edu/",
+        "title": "Home | Student Engagement | SIU",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.housing.siu.edu/about-us/leadership.php",
+        "title": "Student Leadership | University Housing | SIU",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cola.siu.edu/advisement-and-resources/student-resources.php",
+        "title": "Student Resources | College of Liberal Arts | SIU",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://ton.siu.edu/",
+        "title": "Touch of Nature Outdoor Education Center | SIU Carbondale",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-023": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Murray State in Kentucky organizes campus housing into residential colleges, where faculty and student staff run events. It also has the Bauernfeind Wellness Center and peer tutoring.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Murray, KY",
+    "components": {
+      "residential": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "Residential colleges connect faculty and staff with students in halls"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Organizations, Greek life, weekly programs and activity nights"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Bauernfeind Wellness Center and recreation"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Murray campus in a small college town"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Tutoring and Racer Writing Center"
+      }
+    },
+    "weightedScore": 4.1,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Murray State in Kentucky organizes campus housing into residential colleges, where faculty and student staff run events. It also has the Bauernfeind Wellness Center and peer tutoring.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.murraystate.edu/campus/index.aspx",
+        "title": "Our Campus - College in Murray, Kentucky | Murray State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.murraystate.edu/campus/Housing/",
+        "title": "Contact Murray State Housing Office",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.murraystate.edu/campus/Housing/index.aspx",
+        "title": "Contact Murray State Housing Office",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.murraystate.edu/campus/orgsRecreation/index.aspx",
+        "title": "Student Organizations - Greek Life and Recreation | Murray State",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.murraystate.edu/about/administration/StudentAffairs/departments/success/tutoring-center.aspx",
+        "title": "Tutoring Center",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.murraystate.edu/campus/orgsRecreation/campus-rec-and-wellness/wellness-center/index.aspx",
+        "title": "Recreation and Wellness Center | Murray State",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-024": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "UT Arlington has 300-plus student organizations, intramurals, and clubs. Students can choose halls or campus apartments and get tutoring and peer coaching.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Arlington, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Residence halls and campus apartments including Arbor Oaks"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "300+ student organizations and EXCEL programs"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Club sports, intramurals, fitness and wellness"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Arlington campus in the Dallas–Fort Worth area"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Free tutoring, study groups and peer coaching through ASC"
+      }
+    },
+    "weightedScore": 4.45,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. UT Arlington has 300-plus student organizations, intramurals, and clubs. Students can choose halls or campus apartments and get tutoring and peer coaching.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.uta.edu/student-affairs/get-involved",
+        "title": "Get Involved - Student Affairs - The University of Texas at Arlington",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.uta.edu/student-life/",
+        "title": "Student Life - The University of Texas at Arlington",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.uta.edu/student-life/health-recreation",
+        "title": "Health and Recreation - Student Life - The University of Texas at Arlington",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.uta.edu/student-affairs/campus-recreation/about",
+        "title": "About - Campus Recreation - The University of Texas at Arlington",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.uta.edu/student-success/tutoring",
+        "title": "Tutoring - Division of Student Success - The University of Texas at Arlington",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.uta.edu/campus-ops/housing/apartments/",
+        "title": "Apartments - Housing - The University of Texas at Arlington",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.uta.edu/student-affairs/health-and-wellness/parenting-students/on-campus-resources",
+        "title": "On-Campus Resources for Student Parents - Student Affairs - The University of Texas at Arlington",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-025": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Louisiana Tech has more than 160 organizations and 14 intramural sports. The Lambright recreation center is free for enrolled students, and student services include career guidance.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Ruston, LA",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student life guidance includes campus housing"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "160+ organizations"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "14 intramural sports and the Lambright Sports and Wellness Center"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Ruston campus and surrounding community"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Academic, personal and career support services"
+      }
+    },
+    "weightedScore": 3.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Louisiana Tech has more than 160 organizations and 14 intramural sports. The Lambright recreation center is free for enrolled students, and student services include career guidance.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.latech.edu/student-life/student-support-and-resources/intramural-sports-recreation/lambright-sports-wellness-center/index.php",
+        "title": "Lambright Sports and Wellness Center",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.latech.edu/student-life/student-support-and-resources/index.php",
+        "title": "Student Support And Resources",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.latech.edu/admissions/student-life.php",
+        "title": "Student Life",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.latech.edu/documents/campus_map_color.pdf/#page=1",
+        "title": "MAIN CAMPUS",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-026": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Abilene Christian offers campus housing, productions, and recreational leagues for different skill levels. Its Alpha Scholars program offers tutoring and accommodation support.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Abilene, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Residential program with campus halls"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Activities include organizations, Greek life and productions"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Recreation and Wellness Center, intramural and club sports"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Abilene campus with a Christian residential community"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Free course tutoring and Alpha Scholars accommodations and coaching"
+      }
+    },
+    "weightedScore": 4,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Abilene Christian offers campus housing, productions, and recreational leagues for different skill levels. Its Alpha Scholars program offers tutoring and accommodation support.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://acu.edu/student-life/",
+        "title": "Student Life | Abilene Christian University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://acu.edu/student-life/beyond-the-classroom/",
+        "title": "Student Engagement | Abilene Christian University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://acu.edu/student-life/life-on-campus/",
+        "title": "Living on Campus | ACU",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://acu.edu/student-life/beyond-the-classroom/intramural-sports/",
+        "title": "Intramural & Club Sports | Abilene Christian University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://acu.edu/student-life/recreation-wellness/",
+        "title": "Student Recreation and Wellness Center (SRWC) | Abilene Christian University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://acu.edu/about/uap/academic-support-services/",
+        "title": "Academic Support Services | Abilene Christian University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://acu.edu/about/uap/overview/",
+        "title": "Alpha Scholars | Abilene Christian University",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-027": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "At Texas State, you can swim or relax by the San Marcos River at Sewell Park. The campus also has residence halls, student clubs, and free academic help through SLAC.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "San Marcos, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Campus residence halls and residential programs"
+      },
+      "communityActivities": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "Organizations, leadership, service and volunteer events"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Recreation center and outdoor program at Sewell Park"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Spring-fed San Marcos River is adjacent to campus"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "SLAC walk-in and small-group tutoring and instruction"
+      }
+    },
+    "weightedScore": 4.6,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. At Texas State, you can swim or relax by the San Marcos River at Sewell Park. The campus also has residence halls, student clubs, and free academic help through SLAC.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.txst.edu/student-life.html",
+        "title": "Student Life : Texas State University : Texas State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.txst.edu/slac.html",
+        "title": "Student Learning Assistance Center : Texas State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.reslife.txst.edu/",
+        "title": "Housing & Residential Life : Texas State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://studentinvolvement.txst.edu/",
+        "title": "Student Involvement and Engagement : Texas State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.campusrecreation.txst.edu/outdoor-recreation/outdoorcenter.html",
+        "title": "Outdoor Center at Sewell Park : Campus Recreation : Texas State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.txst.edu/about/history-traditions/sewell-park.html",
+        "title": "Sewell Park : Texas State University : Texas State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.campusrecreation.txst.edu/",
+        "title": "Campus Recreation : Texas State University",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-028": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "UNO blends city access with campus housing. Resident assistants organize trips around Omaha, and the Math-Science Learning Center runs peer tutoring and study groups.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Omaha, NE",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Campus housing and floor programming led by resident assistants"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Hundreds of ways to get involved through clubs and activities"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Campus recreation and organized resident outings"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Omaha access includes resident trips to the zoo and other sites"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Math-Science and Computer Science learning centers"
+      }
+    },
+    "weightedScore": 4.15,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. UNO blends city access with campus housing. Resident assistants organize trips around Omaha, and the Math-Science Learning Center runs peer tutoring and study groups.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.unomaha.edu/student-life/housing-and-residential-life/prospective-students/residence-life.php",
+        "title": "Residence Life | Student Life | University of Nebraska at Omaha",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.unomaha.edu/student-life/index.php",
+        "title": "Student Life | Clubs & Campus Involvement | University of Nebraska Omaha | Student Life | University of Nebraska at Omaha",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://catalog.unomaha.edu/aboutuno/student-services-a-z/student-life-wellbeing/",
+        "title": "Student Life & Wellbeing < University of Nebraska Omaha",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.unomaha.edu/student-life/housing-and-residential-life/index.php",
+        "title": "Housing & Residential Life | Student Life | University of Nebraska at Omaha",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://catalog.unomaha.edu/aboutuno/student-services-a-z/math-science-learning-ctr/",
+        "title": "Math-Science Learning Center < University of Nebraska Omaha",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://catalog.unomaha.edu/aboutuno/student-services-a-z/computer-science-learning-ctr/",
+        "title": "Computer Science Learning Center < University of Nebraska Omaha",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-029": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "UT Martin has residence halls, clubs, and intramural sports. The campus also offers advising, wellness support, and disability services.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Martin, TN",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Traditional and semi-suite residence options"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student clubs, Greek life and involvement"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Student Recreation Center, sport clubs and intramurals"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Residential campus in Martin"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Advising, wellness, testing and disability services"
+      }
+    },
+    "weightedScore": 3.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. UT Martin has residence halls, clubs, and intramural sports. The campus also offers advising, wellness support, and disability services.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.utm.edu/offices-and-services/ut-martin-advisory-board/_media/UTM%20Advisory%20Board%20Packet%20-%20September%202024.pdf#page=37",
+        "title": "MARTINADVISORY BOAR",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.utm.edu/offices-and-services/campus-recreation/_media/Sport%20Club%20Manual%202024-2025.pdf#page=3",
+        "title": "Campus Recreation",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.utm.edu/offices-and-services/academic-records/_media/UTM_Catalog_14-15.pdf#page=23",
+        "title": "THE UNIVERSITY OF TENNESSEE",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://tennessee.edu/academics/student-success-initiatives/",
+        "title": "UT Student Success Initiatives | University of Tennessee System",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.utm.edu/offices-and-services/residence-life-and-housing/_media/UTM%20Housing%20Handbook%202023-2024.pdf#page=3",
+        "title": "2023-2024",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-030": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Pine Bluff has more than 100 student organizations, intramurals through its student union, and residence halls with a living-learning program. Students can access tutoring and counseling.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Pine Bluff, AR",
+    "components": {
+      "residential": {
+        "score": 3,
+        "weight": 0.25,
+        "evidence": "Harrold and Delta housing complexes with living-learning activities"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Over 100 organizations and leadership programs"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "L.A. Davis Student Union and intramural activities"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Campus in Pine Bluff"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Tutoring, counseling, wellness and accommodations"
+      }
+    },
+    "weightedScore": 3.6,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Pine Bluff has more than 100 student organizations, intramurals through its student union, and residence halls with a living-learning program. Students can access tutoring and counseling.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://uapb.edu/campus-life/",
+        "title": "Campus Life - University of Arkansas at Pine Bluff",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://uapb.edu/academics/living-learning-center/",
+        "title": "Living Learning Center - University of Arkansas at Pine Bluff",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://uapb.edu/campus-life/campus-living/student-involvement-and-leadership/student-organizations/",
+        "title": "Student Organizations - University of Arkansas at Pine Bluff",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://uapb.edu/campus-life/campus-living/student-involvement-and-leadership/l-a-davis-student-union/",
+        "title": "L.A. Davis Student Union - University of Arkansas at Pine Bluff",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://uapb.edu/campus-life/campus-support-services/",
+        "title": "Campus Support Services - University of Arkansas at Pine Bluff",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-031": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "UCO has more than 200 clubs, several residence halls, and a Wellness Center. The Broncho Education and Learning Lab offers peer tutoring in Edmond.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Edmond, OK",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Five residence hall options in the catalog"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "200+ student clubs"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Wellness Center and campus activities"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Edmond campus close to Oklahoma City"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "BELL peer tutoring and supplemental instruction"
+      }
+    },
+    "weightedScore": 4.15,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. UCO has more than 200 clubs, several residence halls, and a Wellness Center. The Broncho Education and Learning Lab offers peer tutoring in Edmond.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://blogs.uco.edu/housing/",
+        "title": "Housing Hub",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://fliphtml5.com/yqbty/UCOAdmissionsViewbook2026/",
+        "title": "UCO Admissions Viewbook | 2026 - Flipbook by UCO University Communications | FlipHTML5",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.uco.edu/students/involvement/student-orgs/",
+        "title": "UCO: Student Organizations",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://sites.uco.edu/academic-affairs/files/ug-catalog/ug-about-uco.pdf#page=14",
+        "title": "University of Central Oklahoma Undergraduate Catalog 2023-2024",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.uco.edu/wellness/wellness-center/",
+        "title": "UCO: UCO Wellness Center",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.uco.edu/academics/bell/",
+        "title": "UCO: Broncho Education and Learning Lab (BELL)",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-032": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Missouri Southern has residence-hall activities, a student recreation center, and academic support on its Joplin campus.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Joplin, MO",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Campus housing and a Residence Hall Association"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student activities and hall governance"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Beimdiek Recreation Center and Mayes Student Life Center"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Campus in Joplin"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Academic support and student affairs resources"
+      }
+    },
+    "weightedScore": 3.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Missouri Southern has residence-hall activities, a student recreation center, and academic support on its Joplin campus.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.mssu.edu/student-affairs/",
+        "title": "MSSU - Student Affairs",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.mssu.edu/admissions/files/Admissions%20Guide_2025_WebVersion2.pdf#page=3",
+        "title": "Admissions Guide 2025-2026",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.mssu.edu/student-affairs/student-success-center/advising/advising-academic-support.php",
+        "title": "MSSU - Academic Support",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.mssu.edu/student-affairs/_files/Student-Handbook-2025-2026.pdf#page=31",
+        "title": "Student Handbook Cover",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.mssu.edu/student-affairs/recreation/biemdiek.php",
+        "title": "MSSU - Beimdiek Recreation Center",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-033": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Pitt State has traditional residence halls, club sports, and a rec center. The Overman Student Center is a hub for campus events, and the Success Center offers tutoring and advising.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Pittsburg, KS",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Traditional halls and other student housing options"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Overman Student Center programming and student life"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Fitness classes and club and intramural sports"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Pittsburg campus supports regional arts and athletics"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Tutoring, study skills, advising and career counseling"
+      }
+    },
+    "weightedScore": 4.15,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Pitt State has traditional residence halls, club sports, and a rec center. The Overman Student Center is a hub for campus events, and the Success Center offers tutoring and advising.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.pittstate.edu/studentlife/",
+        "title": "Student Life | Pittsburg State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.pittstate.edu/housing/",
+        "title": "Housing | Pittsburg State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.pittstate.edu/studentcenter/",
+        "title": "Jack H. Overman Student Center | Pittsburg State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.pittstate.edu/about/",
+        "title": "About Pittsburg State University | Pittsburg State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.pittstate.edu/recreation/",
+        "title": "Campus Recreation | Pittsburg State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.pittstate.edu/success/tutoring.html",
+        "title": "Tutoring | Pittsburg State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.pittstate.edu/success/",
+        "title": "Student Success Center | Pittsburg State University",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-034": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Rogers State has on-campus apartments in Claremore and an office for student activities. Students who want Tulsa-area access get a smaller residential campus as their home base.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Claremore, OK",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Modern apartments and campus housing at Claremore"
+      },
+      "communityActivities": {
+        "score": 3,
+        "weight": 0.25,
+        "evidence": "Student activities office"
+      },
+      "amenitiesRecreation": {
+        "score": 3,
+        "weight": 0.2,
+        "evidence": "General campus facilities documented, fewer specific recreation options verified"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Claremore residential campus in the Tulsa area"
+      },
+      "studentSupport": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Institution describes student success support"
+      }
+    },
+    "weightedScore": 3.25,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Rogers State has on-campus apartments in Claremore and an office for student activities. Students who want Tulsa-area access get a smaller residential campus as their home base.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.rsu.edu/wp-content/uploads/2021/10/CleryActReport2021.pdf#page=8",
+        "title": "2021 Submission for the Annual Security and Fire Safety Report",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://digitalprairie.ok.gov/digital/api/collection/stgovpub/id/685755/download#page=1",
+        "title": "2024-25 Counselor's Resource Book",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.rsu.edu/wp-content/uploads/2024/10/CleryActReport2024.pdf#page=4",
+        "title": "Rogers State University",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-035": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Southern Arkansas has several residence halls, an outdoor fitness area, and group study sessions in the halls and library. It’s a residential campus in Magnolia.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Magnolia, AR",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Magnolia and other halls with student residential leadership"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Campus Activities and Residence Hall Association"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Outdoor fitness equipment and Mulerider Activity Center"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Magnolia campus and walking trail"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Team Study holds sessions in halls and Magale Library"
+      }
+    },
+    "weightedScore": 3.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Southern Arkansas has several residence halls, an outdoor fitness area, and group study sessions in the halls and library. It’s a residential campus in Magnolia.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.saumag.edu/students/studentlife/",
+        "title": "Office of Student Life | Student Life | Southern Arkansas University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.saumag.edu/housing/hall/magnolia-hall/",
+        "title": "Magnolia Hall | University Housing | Southern Arkansas University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.saumag.edu/housing/options/rha/",
+        "title": "Residence Hall Association | University Housing | Southern Arkansas University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.saumag.edu/team-study/",
+        "title": "Team Study | Southern Arkansas University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.saumag.edu/students/campus-activities/",
+        "title": "Campus Activities | Student Life | Southern Arkansas University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.saumag.edu/news/2021/adcox-family-memorializes-beloved-sau-coach-with-fitness-stations-along-walking-trail/",
+        "title": "Adcox family memorializes beloved SAU coach with fitness stations along Walking Trail | News | Southern Arkansas University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.imleagues.com/School/ManageFacilities.aspx?SchId=c9d6571870c0463fbfa746192a6cb2ba",
+        "title": "IMLeagues | Southern Arkansas University | IM | School Home",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-036": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Arkansas Tech offers traditional and suite-style housing, campus recreation, and peer tutoring through the Tech Learning Center on its Russellville campus.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Russellville, AR",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Traditional and suite-style living among housing options"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Campus life programs and student involvement"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Campus recreation and the Ferguson Student Union and Recreation Center"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Russellville campus"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Tech Learning Center peer support"
+      }
+    },
+    "weightedScore": 3.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Arkansas Tech offers traditional and suite-style housing, campus recreation, and peer tutoring through the Tech Learning Center on its Russellville campus.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.atu.edu/campuslife/",
+        "title": "ATU Campus Life - University Campus Life and Student Living",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://catalog.atu.edu/undergraduate/campus-resources/student-affairs/residence-life/",
+        "title": "Residence Life | Arkansas Tech University Academic Catalog",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://catalog.atu.edu/undergraduate/campus-resources/student-affairs/campus-life/",
+        "title": "Campus Life | Arkansas Tech University Academic Catalog",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.atu.edu/campuslife/studentunion/docs/Russellville2DMap-FergusonOpening20261.pdf#page=1",
+        "title": "Russellville 2D Map - Ferguson Opening (2026)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.atu.edu/studenthandbook/ATU_Student_Handbook.pdf#page=152",
+        "title": "2025-26 Student Handbook",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.atu.edu/studenthandbook/ATU_Student_Handbook.pdf#page=23",
+        "title": "2025-26 Student Handbook",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-037": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Oklahoma Christian has traditional residence halls, lots of ways to join intramurals, and a Student Success Center. Its campus is in the Oklahoma City area.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Edmond, OK",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Traditional halls and live-in staff"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student life and residential programming"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Intramural sports with options for different skill levels"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Residential campus in the Oklahoma City area"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Student Success Center and academic services"
+      }
+    },
+    "weightedScore": 4,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Oklahoma Christian has traditional residence halls, lots of ways to join intramurals, and a Student Success Center. Its campus is in the Oklahoma City area.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.oc.edu/student-life/housing",
+        "title": "Oklahoma Christian University | Residence Life",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.oc.edu/student-life",
+        "title": "Oklahoma Christian University | Student Life",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.oc.edu/student-life/clubs-organizations/intramurals",
+        "title": "Oklahoma Christian University | Intramurals",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.oc.edu/campus-safety/security-and-access-to-campus-facilities",
+        "title": "Oklahoma Christian University | Security & Access to Campus Facilities",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://ddtjogezxr16i.cloudfront.net/images/documents/OklahomaChristianCampusMap.pdf#page=1",
+        "title": "CAMPUS MAP",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.oc.edu/academics/student-success",
+        "title": "Oklahoma Christian University | Student Success",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-038": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Oklahoma Baptist offers halls, suites and apartments in Shawnee. The 59,500-square-foot Recreation and Wellness Center is a standout feature on campus.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Shawnee, OK",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Traditional halls, suites, apartments and married student housing"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Clubs, student government and Christian campus programs"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "59,500-square-foot recreation and wellness facility"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Historic Shawnee campus with a smaller-city setting"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Residence Life programming and student support resources"
+      }
+    },
+    "weightedScore": 3.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Oklahoma Baptist offers halls, suites and apartments in Shawnee. The 59,500-square-foot Recreation and Wellness Center is a standout feature on campus.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.okbu.edu/student-life/student-housing/housing-options/",
+        "title": "Housing Options | Oklahoma Baptist University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.okbu.edu/about/shawnee",
+        "title": "Shawnee | Oklahoma Baptist University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.okbu.edu/student-life/student-housing/",
+        "title": "Housing and Dining | Oklahoma Baptist University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.okbu.edu/wellness/",
+        "title": "Bison RecWell | Oklahoma Baptist University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.okbu.edu/student-life/organizations/",
+        "title": "Student Organizations | Oklahoma Baptist University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.okbu.edu/student-life/organizations/sga",
+        "title": "Student Government Association | OBU",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-039": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "At NSU’s Tahlequah campus, students have residence halls, Greek life, and a fitness center. Free math tutoring is available on campus.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Tahlequah, OK",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Traditional residential campus at Tahlequah"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Greek life, student organizations and athletics"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Fitness center and campus facilities"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Green Country setting near the Ozark foothills"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Free campus math tutoring"
+      }
+    },
+    "weightedScore": 4,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. At NSU’s Tahlequah campus, students have residence halls, Greek life, and a fitness center. Free math tutoring is available on campus.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://offices.nsuok.edu/advising/NewStudentResources/CampusLife.aspx",
+        "title": "Campus Life | Northeastern State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.nsuok.edu/aboutus/ourcampuses.aspx",
+        "title": "Campuses | Northeastern State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.nsuok.edu/tahlequah.aspx",
+        "title": "NSU | Tahlequah",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://offices.nsuok.edu/engagement/StudentEngagement/StudentOrganizations/",
+        "title": "Student Organizations | Northeastern State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://nsuok.edu/CampusMaps/Tahlequah.aspx",
+        "title": "Tahlequah Campus Map - Northeastern State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://academics.nsuok.edu/mathematics/GetMathHelp.aspx",
+        "title": "Get Math Tutoring at NSU",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-040": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Northwest Missouri State has more than 150 student organizations, free access to fitness spaces, and tutoring in Owens Library. It’s a residential campus in Maryville.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Maryville, MO",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Residence halls and residential campus in Maryville"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "150+ organizations and involvement opportunities"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Foster Fitness Center and Student Recreation Center"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Maryville college-town setting"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Owens Library tutoring and academic support"
+      }
+    },
+    "weightedScore": 4,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Northwest Missouri State has more than 150 student organizations, free access to fitness spaces, and tutoring in Owens Library. It’s a residential campus in Maryville.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.nwmissouri.edu/housing/index.htm",
+        "title": "Housing and Residence Life - Housing | Northwest",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.nwmissouri.edu/studentaffairs/handbook/campus-life.htm",
+        "title": "Student Handbook: Campus Life - Student Affairs | Northwest",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.nwmissouri.edu/aboutus/facts/index.htm",
+        "title": "Northwest Facts | Northwest Missouri State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.nwmissouri.edu/admissions/viewbook/active-campus.htm",
+        "title": "Join our active campus. DAY ONE. - Northwest Admissions | Northwest",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://nwmissouri.edu/studentsuccess/support/tutoring.htm",
+        "title": "Tutoring - Student Success Center | Northwest",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.nwmissouri.edu/studentsuccess/support/index.htm",
+        "title": "Academic Support | Student Success Center - Student Success Center | Northwest",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-041": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "West Texas A&M has campus housing, student organizations, and recreation at the Virgil Henson Activities Center. The Jack B. Kelley Student Center is a hub for events.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Canyon, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "On-campus residential living and residence options"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student organizations and social activities in the JBK"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Virgil Henson Activities Center provides a range of recreation"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Canyon campus setting"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Residential support and student services"
+      }
+    },
+    "weightedScore": 3.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. West Texas A&M has campus housing, student organizations, and recreation at the Virgil Henson Activities Center. The Jack B. Kelley Student Center is a hub for events.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.wtamu.edu/student-life/jbk-student-center/index.html",
+        "title": "Jack B. Kelley Student Center | WTAMU",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wtamu.edu/student-life/handbook/student-life-rules/student-organizations.html",
+        "title": "Student Organizations | WTAMU",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wtamu.edu/student-life/residential-living/index.html",
+        "title": "Residential Living | WTAMU",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wtamu.edu/about/campus/facilities.html",
+        "title": "Campus Facilities | WTAMU",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wtamu.edu/student-life/recreational-sports/activities-center.html",
+        "title": "Virgil Henson Activities Center | WTAMU",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-042": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Fort Hays State has organized intramurals, aquatics, and outdoor recreation. The Fischli-Wills Center brings tutoring, career support, and campus involvement together.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Hays, KS",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Campus housing with residence options"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student organizations and Greek life"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Aquatics, outdoor recreation, pickup games and intramurals"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Hays college-town setting"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Fischli-Wills Center for tutoring, academic and career support"
+      }
+    },
+    "weightedScore": 4,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Fort Hays State has organized intramurals, aquatics, and outdoor recreation. The Fischli-Wills Center brings tutoring, career support, and campus involvement together.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.fhsu.edu/student-life/",
+        "title": "Student Life",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.fhsu.edu/reslife/housing/",
+        "title": "Housing",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.fhsu.edu/hhp/intramurals/",
+        "title": "Student Intramurals & Activities",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.fhsu.edu/fischli-wills/",
+        "title": "Fischli-Wills Center for Student Success",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-043": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Emporia State has more than 80 student groups and a recreation center. The renovated Abigail Morse Hall is one housing option, and peer tutoring is available in the Memorial Union.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Emporia, KS",
+    "components": {
+      "residential": {
+        "score": 3,
+        "weight": 0.25,
+        "evidence": "Residential halls include renovated Abigail Morse"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "80+ organizations and participation programs"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Student Recreation and Fitness Center plus intramurals"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Emporia campus in a regional town"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Certified peer tutoring based in Memorial Union"
+      }
+    },
+    "weightedScore": 3.6,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Emporia State has more than 80 student groups and a recreation center. The renovated Abigail Morse Hall is one housing option, and peer tutoring is available in the Memorial Union.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.emporia.edu/student-life/",
+        "title": "Student Life - Emporia State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.emporia.edu/student-life/mem-union-rec-center/student-recreation-center/",
+        "title": "Recreation Services - Emporia State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.emporia.edu/student-life/student-involvement-and-organizations/",
+        "title": "Student Involvement - Emporia State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.emporia.edu/student-life/res-life-dining/residential-life-emporia-state/",
+        "title": "Residential Life at Emporia State - Emporia State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.emporia.edu/academics-majors/academic-services-advising/academic-center-excellence-and-success/",
+        "title": "Tutoring Services - Emporia State University",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-044": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Washburn has a nearly 350-bed residence hall, intramurals, and clubs through BodsConnect. Its Topeka campus also has recreation and academic support centers.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Topeka, KS",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Residence halls include a nearly 350-bed option"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Welcome Week, organizations and BodsConnect event listings"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Intramural leagues and Student Recreation and Wellness Center"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Topeka campus with city activities"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Academic support resources and study spaces"
+      }
+    },
+    "weightedScore": 4,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Washburn has a nearly 350-bed residence hall, intramurals, and clubs through BodsConnect. Its Topeka campus also has recreation and academic support centers.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.washburn.edu/student-life/index.html",
+        "title": "Student Life - Washburn University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.washburn.edu/student-life/recreation-wellness/intramurals/index.html",
+        "title": "Intramurals - Washburn University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.washburn.edu/belonging/student-organizations.html",
+        "title": "Student Organizations - Washburn University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.washburn.edu/student-life/residential-living/residence-hall-options.html",
+        "title": "Residence Hall Options | Washburn University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.washburn.edu/student-life/residential-living/Resources/academics.html",
+        "title": "Academic Support Resources | Washburn University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.washburn.edu/student-life/recreation-wellness/index.html",
+        "title": "Student Recreation & Wellness Center | Washburn University",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-045": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Cameron has student housing, clubs, events, and the Aggie Rec Center on its Lawton campus. Tutoring is available in person and online.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Lawton, OK",
+    "components": {
+      "residential": {
+        "score": 3,
+        "weight": 0.25,
+        "evidence": "Housing and residence life at the Lawton campus"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student organizations and campus and community events"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Aggie Rec Center"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Lawton city campus"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "In-person tutoring plus online tutoring access"
+      }
+    },
+    "weightedScore": 3.75,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Cameron has student housing, clubs, events, and the Aggie Rec Center on its Lawton campus. Tutoring is available in person and online.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.cameron.edu/events-and-activities/campus-life",
+        "title": "Campus Life - Office of Campus Life | Cameron University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.cameron.edu/events-and-activities/campus-life/organizations",
+        "title": "Student Organizations - Office of Campus Life | Cameron University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.cameron.edu/current-students/student-services",
+        "title": "Student Services - Cameron University | Cameron University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.cameron.edu/housing",
+        "title": "Student Housing and Residence Life - Cameron University | Cameron University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.cameron.edu/events-and-activities",
+        "title": "Events and Activities | Cameron University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.cameron.edu/events-and-activities/campus-life/aggiereccenter",
+        "title": "Aggie Rec Center - Cameron University | Cameron University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.cameron.edu/opendoors/tutoring",
+        "title": "Open Doors Tutoring | Cameron University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.cameron.edu/online/tutor",
+        "title": "Tutoring Options | Cameron University",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-046": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Angelo State has several residence halls, 29 intramural and club sports teams, and a Tutor Center in the library. Campus recreation offers both indoor and outdoor activities.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "San Angelo, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Multiple on-campus halls including the Massies"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Campus life programming and student opportunities"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "29 intramural and club teams and outdoor recreation"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "San Angelo setting with campus recreational amenities"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Tutor Center in Porter Henderson Library with other support options"
+      }
+    },
+    "weightedScore": 4,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Angelo State has several residence halls, 29 intramural and club sports teams, and a Tutor Center in the library. Campus recreation offers both indoor and outdoor activities.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.angelo.edu/life-on-campus/",
+        "title": "Life on Campus · Angelo State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.angelo.edu/life-on-campus/live/residence-halls/",
+        "title": "On-Campus Housing: Residence Halls at Angelo State",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.angelo.edu/about-asu/",
+        "title": "About Angelo State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.angelo.edu/life-on-campus/play/university-recreation/",
+        "title": "University Recreation (UREC) · Angelo State University",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.angelo.edu/current-students/freshman-college/academic-tutoring.php",
+        "title": "Academic Support Center · Angelo State University",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-047": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Oklahoma’s Seminole State has two residential communities, college events, student organizations, and a Student Affairs office that connects students with support.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Seminole, OK",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Two residential communities on the Oklahoma campus"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "SGA, student clubs and campus activities"
+      },
+      "amenitiesRecreation": {
+        "score": 3,
+        "weight": 0.2,
+        "evidence": "College events and athletics create recreation opportunities"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Seminole campus with a community-college setting"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Student Affairs and campus services"
+      }
+    },
+    "weightedScore": 3.65,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Oklahoma’s Seminole State has two residential communities, college events, student organizations, and a Student Affairs office that connects students with support.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.sscok.edu/new/life-at-ssc/index.html",
+        "title": "Life at SSC",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.seminolestate.edu/student-affairs",
+        "title": "Welcome to Student Affairs - Seminole State College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://sscok.edu/life-at-ssc/student-orginizations/index.html",
+        "title": "Student Organizations",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.sscok.edu/new/life-at-ssc/housing/index.html",
+        "title": "Housing",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-048": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Grayson’s Denison campus has residence life, student activities, and a student success center. It sits between Denison and Sherman, and the Math Hub offers tutoring.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Denison, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Residence Life with staffed campus housing"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Leadership, civic and social activities"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Campus recreation and organized student activities"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Main campus between Sherman and Denison"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Math Hub tutoring and Student Success Center"
+      }
+    },
+    "weightedScore": 4,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Grayson’s Denison campus has residence life, student activities, and a student success center. It sits between Denison and Sherman, and the Math Hub offers tutoring.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.grayson.edu/campus-life/student-life/activities-and-recreation.html",
+        "title": "Activities and Recreation | Grayson College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.grayson.edu/campus-life/residence-life/",
+        "title": "Residence Life | Grayson College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.grayson.edu/campuses/main-campus.html",
+        "title": "Grayson College Denison Campus | Grayson College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.grayson.edu/campus-life/student-life/index.html",
+        "title": "Student Life and Development | Grayson College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.grayson.edu/current-students/academic-resources/student-labs/math-hub.html",
+        "title": "Math Hub | Grayson College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://moregroup-inc.com/portfolio/student-success-center/",
+        "title": "Student Success Center - Grayson College",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-049": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Paris Junior College has residence halls on the main campus, intramurals, and a recreation center. Students can get tutoring in person or online.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Paris, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Residence halls at Paris main campus for men and women"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Clubs, dances, lectures and other student events"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Intramurals and PJC Recreation Center"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Paris campus with a local community setting"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Face-to-face tutoring and Tutor.com"
+      }
+    },
+    "weightedScore": 3.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Paris Junior College has residence halls on the main campus, intramurals, and a recreation center. Students can get tutoring in person or online.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://parisjc.edu/student-life/index.php",
+        "title": "Student Life",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.parisjc.edu/academics/docs/2025-26-course-catalog.pdf#page=160",
+        "title": "Student Life Activities",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://parisjc.edu/student-life/housing.php",
+        "title": "Housing",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://dev.parisjc.edu/student-life/orgs.php",
+        "title": "Student Clubs & Organizations",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://parisjc.edu/academics/catalog/support-handbook.php",
+        "title": "Student Services",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://parisjc.edu/tutor/index.php",
+        "title": "Tutoring at PJC",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-050": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Butler has dorms on the El Dorado campus and events to help new students get settled. Students can get free tutoring, including at the El Dorado lab.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "El Dorado, KS",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "El Dorado dorms and residence programming"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "First Year Experience and campus activities"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Student life and campus activity opportunities"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "El Dorado campus setting"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Free tutoring and college health services"
+      }
+    },
+    "weightedScore": 3.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Butler has dorms on the El Dorado campus and events to help new students get settled. Students can get free tutoring, including at the El Dorado lab.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.butlercc.edu/sites/default/files/2026-10/2026-2027_Student_Handbook.pdf#page=54",
+        "title": "Student Handbook 2026-2027",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.butlercc.edu/student-experience/housing-dining",
+        "title": "Housing & Dining",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.butlercc.edu/sites/default/files/2026-05/2025-2026%20Student%20Handbook.pdf#page=36",
+        "title": "| Student Handbook None --- | --- 2 0 2 5 - 20 2 6",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.butlercc.edu/student-experience",
+        "title": "Student Experience",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://butlercc.edu/student-experience",
+        "title": "Student Experience",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://acquia.butlercc.edu/academics/support-advising/tutoring",
+        "title": "Free Tutoring",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-051": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Connors State offers apartment-style living in Warner, clubs, and intramurals. Math assistance and tutoring are available through the main campus.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Warner, OK",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Apartment-style campus housing"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Academic, religious and other student organizations"
+      },
+      "amenitiesRecreation": {
+        "score": 3,
+        "weight": 0.2,
+        "evidence": "Campus Life documents intramural and wellness opportunities"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Warner main-campus setting"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Tutoring Services and math assistance"
+      }
+    },
+    "weightedScore": 3.65,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Connors State offers apartment-style living in Warner, clubs, and intramurals. Math assistance and tutoring are available through the main campus.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://connorsstate.edu/student-life",
+        "title": "Office of Student Life – Connors State College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.connorsstate.edu/campuslife/",
+        "title": "Office of Campus Life – Connors State College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://connorsstate.edu/campuslife/housing/",
+        "title": "Residential Life – Connors State College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.connorsstate.edu/student-life/saa/",
+        "title": "Student Affairs – Connors State College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://connorsstate.edu/mathhelp",
+        "title": "Math Assistance – Connors State College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://connorsstate.edu/sss/tutor/",
+        "title": "Tutoring Services – Connors State College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://connorsstate.edu/wp-content/uploads/2022/04/2022-2023-Catalog-4.7.22.pdf#page=51",
+        "title": "A variety of Intramural programs are offered to all students including volleyball, dodge ball, softball, basketball, kickball, and many others.",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-052": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "NEO A&M has three housing options in Miami, Oklahoma. The campus offers intramurals and clubs, and student life organizes trips to events off campus.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Miami, OK",
+    "components": {
+      "residential": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "Three housing options including apartment-style living"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Clubs, student government and organized outings"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "26,500-square-foot Student Activity Center and intramurals"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Miami residential campus and campus-organized community excursions"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Student services and residential program support"
+      }
+    },
+    "weightedScore": 4.1,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. NEO A&M has three housing options in Miami, Oklahoma. The campus offers intramurals and clubs, and student life organizes trips to events off campus.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1081/Chs/cf6e664c-3a53-4d08-a8bd-d200cabd17e0/24-25-OSRHE_COUNS._RESOURCE_BOOK.pdf?disposition=inline#page=31",
+        "title": "2024-25 Counselor's Resource Book",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://neo.edu/app/uploads/2022/12/2022-2024-NEO-CATALOG.pdf#page=50",
+        "title": "A&• CI/IUIIE",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://housing.neo.edu/",
+        "title": "Northeastern Oklahoma A&M College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://neo.edu/app/uploads/2022/12/2022-2024-NEO-CATALOG.pdf#page=18",
+        "title": "A&• CI/IUIIE",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-053": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Murray State College in Tishomingo has campus housing, student clubs, and an Academic Resource Center that offers tutoring.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Tishomingo, OK",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "On-campus housing in Tishomingo and Resident Life support"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student organizations and campus clubs"
+      },
+      "amenitiesRecreation": {
+        "score": 3,
+        "weight": 0.2,
+        "evidence": "Tishomingo student recreation offerings are less fully documented"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Tishomingo main campus, distinct from the Ardmore location"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Academic Resource Center assistance in the library"
+      }
+    },
+    "weightedScore": 3.65,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Murray State College in Tishomingo has campus housing, student clubs, and an Academic Resource Center that offers tutoring.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.mscok.edu/_resources/pdf/catalogs/Murray%20State%20College%20Academic%20Catalog%2026-27.pdf#page=33",
+        "title": "Murray State College Academic Catalog 26-27",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.mscok.edu/student_life/housing/index",
+        "title": "Student Housing",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://open.ocolearnok.org/mschandbook/chapter/tutoring-services-available-to-students-murray-state-college-faculty-handbook/",
+        "title": "Tutoring and Academic Resources",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mscok.edu/student_life/organizations",
+        "title": "Student Organizations",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-054": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Cowley has student housing on its downtown Arkansas City campus, plus intramurals, campus events, tutoring and advising.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Arkansas City, KS",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student housing at the Arkansas City campus"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student life programming and campus activities"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Intramural sports and campus recreational activities"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Main campus is downtown in Arkansas City"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Academic advising and tutoring services"
+      }
+    },
+    "weightedScore": 4,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Cowley has student housing on its downtown Arkansas City campus, plus intramurals, campus events, tutoring and advising.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://cowley.edu/locations/arkansas-city-campus.html",
+        "title": "Arkansas City Campus of Cowley College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.cowley.edu/life-at-cowley/housing-and-dining/housing/index.html",
+        "title": "Residential Housing at Cowley College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.cowley.edu/life-at-cowley/clubs-and-activities/intramurals-and-activities/index.html",
+        "title": "Intramurals & Student Life Activities at Cowley College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.cowley.edu/life-at-cowley/index.html",
+        "title": "Life at Cowley | Experiences that last a lifetime!",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cowley.edu/learn-at-cowley/academic-support/advising-services/index.html",
+        "title": "Advising Services at Cowley College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cowley.edu/learn-at-cowley/academic-support/",
+        "title": "Academic Support at Cowley College",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-055": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Eastern Oklahoma State has traditional halls and apartments in Wilburton, plus clubs, a student center, and tutoring in several subjects through the TRIO Student Success Center.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Wilburton, OK",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Traditional halls, apartments and family housing"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student organizations and activities through the Tourtellotte Student Center"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Recreation options and a pool listed in current facilities reservations"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Wilburton residential campus"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Writing, reading, math and science tutoring plus TRIO services"
+      }
+    },
+    "weightedScore": 4,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Eastern Oklahoma State has traditional halls and apartments in Wilburton, plus clubs, a student center, and tutoring in several subjects through the TRIO Student Success Center.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.eosc.edu/student-life/student-housing",
+        "title": "Student Housing | Eastern Oklahoma State College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.eosc.edu/student-life",
+        "title": "Student Life | Eastern Oklahoma State College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.eosc.edu/student-life/student-activities",
+        "title": "Student Activities | Eastern Oklahoma State College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.eosc.edu/academics/academic-support/tutoring",
+        "title": "Tutoring | Eastern Oklahoma State College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.eosc.edu/academics/academic-support/trio",
+        "title": "TRiO Student Support Services | Eastern Oklahoma State College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.eosc.edu/quick-links/facility-reservations",
+        "title": "Facility Reservations | Eastern Oklahoma State College",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-056": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Northern Oklahoma’s Tonkawa campus has residence halls, intramurals, a Wellness Center, and peer tutoring in math, science, business, and writing.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Tonkawa, OK",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Residence halls at the Tonkawa campus"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student organizations and Maverick Athletics events"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Intramurals and Wellness Center"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Tonkawa campus setting"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Peer tutoring through the Cultural Engagement Center"
+      }
+    },
+    "weightedScore": 3.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Northern Oklahoma’s Tonkawa campus has residence halls, intramurals, a Wellness Center, and peer tutoring in math, science, business, and writing.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.noc.edu/students/future-students/reslife/",
+        "title": "Residence Halls | Northern Oklahoma College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.noc.edu/about-noc/campus-life/",
+        "title": "Campus Life | Northern Oklahoma College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.noc.edu/wp-content/uploads/2025/10/Residence-Hall-Handbook-2025-26-T-1.pdf#page=4",
+        "title": "Welcome to the Residence Halls at",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.noc.edu/student-life/",
+        "title": "Student Life | Northern Oklahoma College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.noc.edu/students/current-students/tutoringservices/tonkawa-tutoring/",
+        "title": "Tonkawa Tutoring | Northern Oklahoma College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.noc.edu/tonkawa/students-tonkawa/future-student-tonkawa/intramurals2/",
+        "title": "Intramurals | Northern Oklahoma College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.noc.edu/students/future-students/wellnesscenter/",
+        "title": "Wellness Center | Northern Oklahoma College",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-057": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "McLennan is a commuter college in Waco. Student Life runs events and clubs, and the college offers free tutoring and transfer support.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Waco, TX",
+    "components": {
+      "residential": {
+        "score": 1,
+        "weight": 0.25,
+        "evidence": "MCC confirms no campus housing or dorms"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Events, orientation and student organizations"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Student Life advertises recreational activities and events"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Waco campus and off-campus apartment or house living"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Free tutoring and support for transfer and career paths"
+      }
+    },
+    "weightedScore": 3.25,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. McLennan is a commuter college in Waco. Student Life runs events and clubs, and the college offers free tutoring and transfer support.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.mclennan.edu/student-engagement/student-life/index.html",
+        "title": "Student Life | McLennan Community College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mclennan.edu/about/",
+        "title": "About McLennan Community College | Waco, TX",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.mclennan.edu/admissions-and-recruitment/faq.html",
+        "title": "Admissions FAQ | McLennan Community College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mclennan.edu/student-engagement/",
+        "title": "Student Engagement at McLennan Community College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.mclennan.edu/catalog/campus-life.html",
+        "title": "Campus Life and Student Services 2026 - 27",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-058": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Temple College has student clubs and free walk-in tutoring. Its campus living option is run by a housing partner, so it works differently from a college-run dorm.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Temple, TX",
+    "components": {
+      "residential": {
+        "score": 3,
+        "weight": 0.25,
+        "evidence": "Campus Living housing operated by Central Texas Housing Consortium"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Clubs including campus NAACP and student programming"
+      },
+      "amenitiesRecreation": {
+        "score": 3,
+        "weight": 0.2,
+        "evidence": "Student activities are documented, but dedicated campus fitness breadth is unclear"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Temple main-city campus was the campus assessed"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Free walk-in tutoring through the Student Success Center"
+      }
+    },
+    "weightedScore": 3.55,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Temple College has student clubs and free walk-in tutoring. Its campus living option is run by a housing partner, so it works differently from a college-run dorm.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.templecollege.edu/resources/student-life/index.html",
+        "title": "Student Life | Temple College | Temple, TX",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.templecollege.edu/resources/student-life/student-organizations.html",
+        "title": "Student Organizations | Temple College | Temple, TX",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.templecollege.edu/resources/tutoring/index.html",
+        "title": "Student Success Center | Temple College | Temple, TX",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.templecollege.edu/about/campus-locations.html",
+        "title": "Campus Locations | Temple College | Temple, TX",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.templecollege.edu/resources/campus-living.html",
+        "title": "Campus Living",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-059": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Trinity Valley offers residence halls and intramurals at its Athens campus. The Cardinal Success Center provides tutoring and academic coaching.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Athens, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "On-campus housing at Athens for full-time students, with meal plan"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student organizations and activities through Student Life"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Intramurals and equipment checkout on the Athens campus"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Athens is the residential campus"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Cardinal Success Centers offer tutoring and coaching"
+      }
+    },
+    "weightedScore": 3.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Trinity Valley offers residence halls and intramurals at its Athens campus. The Cardinal Success Center provides tutoring and academic coaching.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://tvcc.edu/enrollment-aid/housing-dining/index.html",
+        "title": "Housing + Dining",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/tvcc_colleague_ethos/2022%20-%2023%20Catalog.pdf#page=105",
+        "title": "TABLE OF CONTENTS",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://coursedog-pdfs-public-prod.s3.us-east-2.amazonaws.com/tvcc_colleague_ethos/catalog/2b85138c-1055-41c9-85c3-41ad6beb7c4e-tvcc_colleague_ethos-catalog-1793716666365.pdf#page=88",
+        "title": "2026-2027 Catalog",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://coursedog-pdfs-public-prod.s3.us-east-2.amazonaws.com/tvcc_colleague_ethos/catalog/1467c0a8-0e8b-44c5-862d-f2ac0b8702e0-tvcc_colleague_ethos-catalog-1778078644636.pdf#page=96",
+        "title": "Trinity Valley Community College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://coursedog-pdfs-public-prod.s3.us-east-2.amazonaws.com/tvcc_colleague_ethos/catalog/2b85138c-1055-41c9-85c3-41ad6beb7c4e-tvcc_colleague_ethos-catalog-1793716666365.pdf#page=97",
+        "title": "2026-2027 Catalog",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-060": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Weatherford has Coyote Village and Durant Hall, clubs, and campus events. Its Academic Support Center offers drop-in or appointment tutoring and online help.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Weatherford, TX",
+    "components": {
+      "residential": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Coyote Village and Durant Hall provide campus housing"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Student government, clubs and events"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Campus recreation and activities are documented in the college viewbook"
+      },
+      "surroundingCommunity": {
+        "score": 3,
+        "weight": 0.15,
+        "evidence": "Weatherford residential campus"
+      },
+      "studentSupport": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Free tutoring across multiple subjects, in person and online"
+      }
+    },
+    "weightedScore": 3.85,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Weatherford has Coyote Village and Durant Hall, clubs, and campus events. Its Academic Support Center offers drop-in or appointment tutoring and online help.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://student-handbook.wc.edu/student-life-activities",
+        "title": "Student Life & Activities | Weatherford College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://wc.edu/current-students/academic/ace/index.php",
+        "title": "Academic Support Center",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://wc.edu/about/president/files/PAR2026-WEB.pdf#page=15",
+        "title": "STUDENT LIFE AT WC",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://wc.edu/campus-life/student-clubs-organizations.php",
+        "title": "Student Clubs & Organizations",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://wc.edu/campus-life/housing/index.php",
+        "title": "Housing",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://student-handbook.wc.edu/residence-life",
+        "title": "Residence Life | Weatherford College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://coursedog-pdfs-public-prod.s3.us-east-2.amazonaws.com/weatherford_college_colleague_ethos/catalog/5f647e04-950e-4fa0-bf02-216781062860-weatherford_college_colleague_ethos-catalog-1773343672833.pdf#page=23",
+        "title": "2026-2027 Catalog",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-061": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Johnson County is a commuter campus in Overland Park. Students still have a lot to do, including concerts, exhibits, clubs, and the Lifetime Fitness Center.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Overland Park, KS",
+    "components": {
+      "residential": {
+        "score": 1,
+        "weight": 0.25,
+        "evidence": "JCCC confirms no residence halls"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Concerts, athletics, lectures, exhibits and organizations"
+      },
+      "amenitiesRecreation": {
+        "score": 5,
+        "weight": 0.2,
+        "evidence": "Barbara Gill Lifetime Fitness Center and campus venues"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Overland Park campus in the Kansas City metro area"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Academic Resource Center and student resources"
+      }
+    },
+    "weightedScore": 3.6,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Johnson County is a commuter campus in Overland Park. Students still have a lot to do, including concerts, exhibits, clubs, and the Lifetime Fitness Center.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.jccc.edu/campus-life/",
+        "title": "Campus Life | Johnson County Community College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.jccc.edu/about/campus/",
+        "title": "The JCCC Campus | Johnson County Community College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.jccc.edu/student-resources/police-safety/police-department/files/pdfs/2023-annual-security-report.pdf#page=32",
+        "title": "2023 JCCC Annual Security Report",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.jccc.edu/campus-life/student-life-leadership/clubs-orgs-handbook.html",
+        "title": "Clubs and Orgs Handbook | Johnson County Community College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.jccc.edu/student-resources/academic-resource-center/",
+        "title": "Academic Resource Center | Johnson County Community College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.jccc.edu/student-resources/student-wellness/fitness-center.html",
+        "title": "Barbara Gill Lifetime Fitness Center | Johnson County Community College",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-062": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Iowa Western offers several housing options in Council Bluffs, plus clubs, intramurals, and the Marshall Wellness Center. Tutoring and advising are available through Student Resources.",
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "setting": "Council Bluffs, IA",
+    "components": {
+      "residential": {
+        "score": 5,
+        "weight": 0.25,
+        "evidence": "Multiple on-campus housing options with 24/7 housing staff"
+      },
+      "communityActivities": {
+        "score": 4,
+        "weight": 0.25,
+        "evidence": "Special interest and pre-professional clubs and free Campus Life events"
+      },
+      "amenitiesRecreation": {
+        "score": 4,
+        "weight": 0.2,
+        "evidence": "Marshall Wellness Center and intramural opportunities"
+      },
+      "surroundingCommunity": {
+        "score": 4,
+        "weight": 0.15,
+        "evidence": "Council Bluffs main campus"
+      },
+      "studentSupport": {
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Tutoring, advising and wellness resources"
+      }
+    },
+    "weightedScore": 4.4,
+    "weightCoverage": 1,
+    "rationale": "Campus opportunity and access are evaluated relative to institutional type. Iowa Western offers several housing options in Council Bluffs, plus clubs, intramurals, and the Marshall Wellness Center. Tutoring and advising are available through Student Resources.",
+    "uncertainty": "First-pass assessment from public campus resources. Club activity, housing availability, costs, hours and event calendars can change. Local ratings reflect published setting and access.",
+    "sources": [
+      {
+        "url": "https://www.iwcc.edu/students/residence-life/",
+        "title": "Residence Life - Iowa Western Community College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.iwcc.edu/wp-content/uploads/2024-2025-Catalog-FINAL-6.11.2024.pdf#page=31",
+        "title": "Iowa Western Community College General Catalog",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.iwcc.edu/students/campus-life/",
+        "title": "Campus Life - Iowa Western Community College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.iwcc.edu/students/",
+        "title": "Tutoring, Advising & Student Resources - Iowa Western Community College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.iwcc.edu/wp-content/uploads/Catalog-19-20.pdf#page=27",
+        "title": "Iowa Western Community College - 2019-2020 General Catalog.1",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+}

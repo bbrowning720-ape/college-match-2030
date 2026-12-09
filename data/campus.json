@@ -1,1 +1,436 @@
-{}
+{
+  "school-001": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Stillwater has 30 residence halls, more than 500 student groups, and plenty of ways to play intramural sports. The Colvin area also has academic support nearby.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-002": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Fayetteville’s hilltop campus has residence halls and apartments, club sports and aquatics, plus tutoring at the CORD and after hours.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-003": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Mizzou has 700-plus student groups. Its 1.5-mile campus recreation trail connects to Columbia’s paths, and the student resource guide includes success coaching.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-004": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "OU’s Norman campus offers several styles of first-year housing, including residential colleges. You can join student groups, play intramurals, or get tutoring through Residence Life.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-005": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "KU has four housing neighborhoods, including scholarship halls. The Ambler center offers club sports and fitness, and Watkins provides campus health services.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-006": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Nebraska pairs nearly 500 student organizations with pools and gyms. Its City Campus connects directly to downtown Lincoln’s food, shops, and arts venues.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-007": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Iowa State’s Memorial Union brings student groups and services together. Ames offers arts and entertainment, and the campus has a large intramural program and an Academic Success Center.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-008": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Texas Tech has a leisure pool, intramurals, student clubs, and residence-hall tutoring. It’s a large residential campus in Lubbock.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-009": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Texas A&M has Aggie traditions, lots of student organizations, and a large recreation center. Residence Life also offers tutoring and study spaces.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-010": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Baylor brings together Christian campus life, residence halls, intramurals at the McLane Student Life Center, and tutoring at the Foster Success Center.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-011": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Houston has more than 400 student organizations and a big recreation center with indoor and outdoor pools. LAUNCH offers tutoring and one-on-one coaching.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-012": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "UT Austin has more than 1,000 student organizations and 15 residence halls. You can use campus rec programs or head into Austin for music, arts, and food.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-013": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Missouri State has 300-plus student groups, a recreation program with aquatics and outdoor activities, and peer tutoring through Bear CLAW in Meyer Library.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-014": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Wichita State has suite-style first-year housing and a Shocker Success Center that brings dozens of student services into one place.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-015": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Tulsa has five residence halls, six apartment villages, and more than 65 student organizations. The Collins Fitness Center offers fitness classes and intramurals.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-016": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Central Arkansas has 200-plus student organizations and housing for different class years. Campus recreation and the TASC tutoring center give students more ways to get involved or get help.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-017": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "UNT has 15 residence halls and a campus scene with intramurals, live music and arts. Denton adds more to do, and the Learning Center has one-on-one tutoring.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-018": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Tarleton has more than 100 student organizations, free tutoring in the library, and a recreation center, aquatics center, and challenge course.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-019": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Sam Houston State has an on-campus bowling alley, residence life, and tutoring in several subjects. Huntsville adds history and outdoor recreation close to campus.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-020": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "SFA offers different housing options, student events and traditions, and recreation on its Nacogdoches campus. Student services include academic support.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-021": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "SEMO has traditional halls and a campus aquatics center. The Student Activities Council runs events, and tutoring is available in person or online.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-022": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "SIU Carbondale has 300-plus student groups, residence-hall councils, and club sports. Its Touch of Nature center offers outdoor programs near the Shawnee National Forest.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-023": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Murray State in Kentucky organizes campus housing into residential colleges, where faculty and student staff run events. It also has the Bauernfeind Wellness Center and peer tutoring.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-024": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "UT Arlington has 300-plus student organizations, intramurals, and clubs. Students can choose halls or campus apartments and get tutoring and peer coaching.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-025": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Louisiana Tech has more than 160 organizations and 14 intramural sports. The Lambright recreation center is free for enrolled students, and student services include career guidance.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-026": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Abilene Christian offers campus housing, productions, and recreational leagues for different skill levels. Its Alpha Scholars program offers tutoring and accommodation support.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-027": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "At Texas State, you can swim or relax by the San Marcos River at Sewell Park. The campus also has residence halls, student clubs, and free academic help through SLAC.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-028": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "UNO blends city access with campus housing. Resident assistants organize trips around Omaha, and the Math-Science Learning Center runs peer tutoring and study groups.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-029": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "UT Martin has residence halls, clubs, and intramural sports. The campus also offers advising, wellness support, and disability services.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-030": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Pine Bluff has more than 100 student organizations, intramurals through its student union, and residence halls with a living-learning program. Students can access tutoring and counseling.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-031": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "UCO has more than 200 clubs, several residence halls, and a Wellness Center. The Broncho Education and Learning Lab offers peer tutoring in Edmond.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-032": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Missouri Southern has residence-hall activities, a student recreation center, and academic support on its Joplin campus.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-033": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Pitt State has traditional residence halls, club sports, and a rec center. The Overman Student Center is a hub for campus events, and the Success Center offers tutoring and advising.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-034": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Rogers State has on-campus apartments in Claremore and an office for student activities. Students who want Tulsa-area access get a smaller residential campus as their home base.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-035": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Southern Arkansas has several residence halls, an outdoor fitness area, and group study sessions in the halls and library. It’s a residential campus in Magnolia.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-036": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Arkansas Tech offers traditional and suite-style housing, campus recreation, and peer tutoring through the Tech Learning Center on its Russellville campus.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-037": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Oklahoma Christian has traditional residence halls, lots of ways to join intramurals, and a Student Success Center. Its campus is in the Oklahoma City area.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-038": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Oklahoma Baptist offers halls, suites and apartments in Shawnee. The 59,500-square-foot Recreation and Wellness Center is a standout feature on campus.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-039": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "At NSU’s Tahlequah campus, students have residence halls, Greek life, and a fitness center. Free math tutoring is available on campus.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-040": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Northwest Missouri State has more than 150 student organizations, free access to fitness spaces, and tutoring in Owens Library. It’s a residential campus in Maryville.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-041": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "West Texas A&M has campus housing, student organizations, and recreation at the Virgil Henson Activities Center. The Jack B. Kelley Student Center is a hub for events.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-042": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Fort Hays State has organized intramurals, aquatics, and outdoor recreation. The Fischli-Wills Center brings tutoring, career support, and campus involvement together.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-043": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Emporia State has more than 80 student groups and a recreation center. The renovated Abigail Morse Hall is one housing option, and peer tutoring is available in the Memorial Union.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-044": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Washburn has a nearly 350-bed residence hall, intramurals, and clubs through BodsConnect. Its Topeka campus also has recreation and academic support centers.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-045": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Cameron has student housing, clubs, events, and the Aggie Rec Center on its Lawton campus. Tutoring is available in person and online.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-046": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Angelo State has several residence halls, 29 intramural and club sports teams, and a Tutor Center in the library. Campus recreation offers both indoor and outdoor activities.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-047": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Oklahoma’s Seminole State has two residential communities, college events, student organizations, and a Student Affairs office that connects students with support.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-048": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Grayson’s Denison campus has residence life, student activities, and a student success center. It sits between Denison and Sherman, and the Math Hub offers tutoring.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-049": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Paris Junior College has residence halls on the main campus, intramurals, and a recreation center. Students can get tutoring in person or online.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-050": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Butler has dorms on the El Dorado campus and events to help new students get settled. Students can get free tutoring, including at the El Dorado lab.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-051": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Connors State offers apartment-style living in Warner, clubs, and intramurals. Math assistance and tutoring are available through the main campus.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-052": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "NEO A&M has three housing options in Miami, Oklahoma. The campus offers intramurals and clubs, and student life organizes trips to events off campus.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-053": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Murray State College in Tishomingo has campus housing, student clubs, and an Academic Resource Center that offers tutoring.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-054": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Cowley has student housing on its downtown Arkansas City campus, plus intramurals, campus events, tutoring and advising.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-055": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Eastern Oklahoma State has traditional halls and apartments in Wilburton, plus clubs, a student center, and tutoring in several subjects through the TRIO Student Success Center.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-056": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Northern Oklahoma’s Tonkawa campus has residence halls, intramurals, a Wellness Center, and peer tutoring in math, science, business, and writing.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-057": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "McLennan is a commuter college in Waco. Student Life runs events and clubs, and the college offers free tutoring and transfer support.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-058": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Temple College has student clubs and free walk-in tutoring. Its campus living option is run by a housing partner, so it works differently from a college-run dorm.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-059": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Trinity Valley offers residence halls and intramurals at its Athens campus. The Cardinal Success Center provides tutoring and academic coaching.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-060": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Weatherford has Coyote Village and Durant Hall, clubs, and campus events. Its Academic Support Center offers drop-in or appointment tutoring and online help.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-061": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Johnson County is a commuter campus in Overland Park. Students still have a lot to do, including concerts, exhibits, clubs, and the Lifetime Fitness Center.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-062": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Iowa Western offers several housing options in Council Bluffs, plus clubs, intramurals, and the Marshall Wellness Center. Tutoring and advising are available through Student Resources.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  }
+}
