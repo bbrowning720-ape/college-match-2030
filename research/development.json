@@ -2460,13 +2460,13 @@
     ]
   },
   "school-051": {
-    "score": null,
-    "confidence": "unrated",
+    "score": 4,
+    "confidence": "moderate",
     "components": {
-      "improvement": null,
-      "earlyPlayingTime": null,
-      "advancement": null,
-      "coaching": null,
+      "improvement": 4,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": 3,
       "rosterComposition": null,
       "resources": null
     },
@@ -2478,18 +2478,18 @@
       "rosterComposition": 0.1,
       "resources": 0.05
     },
-    "weightCoverage": 0,
-    "weightedScore": null,
+    "weightCoverage": 0.85,
+    "weightedScore": 3.823529411764706,
     "asOf": "2026-12-08",
     "provisional": true,
-    "summary": "Connors State alum Tina Taylor went on to play at Oklahoma. The available records give limited evidence about current position-player starts and recent four-year placements.",
+    "summary": "Pitcher Brooke Wyatt went from 20 freshman starts to 30 as a sophomore and lowered her ERA from 4.58 to 2.81. Outfielder Kambri Johnson and infielder Kaylen Park moved on to Southwestern Christian.",
     "reviewedSeasons": [
       2024,
       2025,
       2026
     ],
-    "rationale": "Connors State alum Tina Taylor went on to play at Oklahoma. The available records give limited evidence about current position-player starts and recent four-year placements. Taylor is historical evidence and does not establish a current placement pattern.",
-    "missing": "Missing component evidence: individual improvement, freshman and sophomore playing opportunities, advancement and career outcomes, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable. The verified examples cover too little of the current development environment to support an integer rating.",
+    "rationale": "Wyatt provides verified first-year starts and sophomore improvement. Receiving schools document four-year placements for both a recent infielder and outfielder and for pitchers in the preceding cohorts. The four supported components cover 85% of the rubric, yielding a normalized score of 325/85, rounded to 4.",
+    "missing": "Full season start totals for current infielders and outfielders, season-to-season position-player statistics, roster-wide transfer and placement rates, and development resources remain unverified.",
     "sources": [
       {
         "url": "https://soonersports.com/news/2018/10/22/211777033",
@@ -2515,8 +2515,92 @@
         "url": "https://hometeamrecruiting.com/colleges/connors-state-college/softball",
         "title": "Connors State College Softball Recruiting: Questionnaire, Camps, Coaches · HomeTeam Recruiting",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://goriverhawksgo.com/sports/softball/roster/brooke-wyatt/7123",
+        "title": "Brooke Wyatt player bio – Northeastern State",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://macuathletics.com/sports/softball/roster/brooke-wyatt/3421",
+        "title": "Brooke Wyatt player bio – Mid-America Christian",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://scueagles.com/sports/softball/roster",
+        "title": "Southwestern Christian 2027 softball roster",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://kwucoyotes.com/sports/softball/roster/2024",
+        "title": "Kansas Wesleyan 2024 softball roster",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://neoathletics.com/sports/softball/stats/2025/connors-state-college/boxscore/7411",
+        "title": "Northeastern Oklahoma A&M vs. Connors State softball box score, April 24, 2025",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://connorsstate.edu/wp-content/uploads/2025/04/CSC-Alumni-Newsletter-February-2025-Final.pdf#page=2",
+        "title": "Connors State Alumni Newsletter, February 2025",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.connorsstate.edu/bobby-foreman-named-permanent-head-coach-of-connors-state-softball/",
+        "title": "Connors State announces Bobby Foreman as permanent head coach",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://connorsstate.edu/wp-content/uploads/2026/04/CSC-DeptQuickReferencePhoneList_April_2026.pdf#page=1",
+        "title": "Connors State department directory, April 2026",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://connorsstate.edu/wp-content/uploads/2025/02/CSC-Alumni-Newsletter-January-2025-Final-1.pdf#page=2",
+        "title": "Connors State Alumni Newsletter, January 2025",
+        "accessed": "2026-12-08"
       }
-    ]
+    ],
+    "componentAssessments": {
+      "improvement": {
+        "score": 4,
+        "evidence": "Brooke Wyatt reduced her ERA from 4.58 to 2.81 and rose from 57 to 88 strikeouts as her workload increased from 99⅓ to 176⅔ innings. First-team All-Region as a sophomore. This is a documented pitching example.",
+        "sources": [
+          "https://goriverhawksgo.com/sports/softball/roster/brooke-wyatt/7123",
+          "https://macuathletics.com/sports/softball/roster/brooke-wyatt/3421"
+        ]
+      },
+      "earlyPlayingTime": {
+        "score": 4,
+        "evidence": "Wyatt started 20 of 22 appearances as a freshman and 30 of 34 as a sophomore. An April 2025 opponent box score records K. Park at shortstop and K. Johnson in left field. Their junior listings in 2027 support early-career roles. The box score establishes one game for each position player.",
+        "sources": [
+          "https://goriverhawksgo.com/sports/softball/roster/brooke-wyatt/7123",
+          "https://neoathletics.com/sports/softball/stats/2025/connors-state-college/boxscore/7411",
+          "https://scueagles.com/sports/softball/roster",
+          "https://connorsstate.edu/wp-content/uploads/2025/04/CSC-Alumni-Newsletter-February-2025-Final.pdf#page=2"
+        ]
+      },
+      "advancement": {
+        "score": 4,
+        "evidence": "Wyatt went from Connors State to Mid-America Christian (NAIA) and then Northeastern State (NCAA Division II). Southwestern Christian (NAIA) lists outfielder Kambri Johnson and infielder Kaylen Park as 2027 juniors from Connors State. Kansas Wesleyan (NAIA) lists Caitlyn Collier as a 2024 junior from Connors State.",
+        "sources": [
+          "https://macuathletics.com/sports/softball/roster/brooke-wyatt/3421",
+          "https://goriverhawksgo.com/sports/softball/roster/brooke-wyatt/7123",
+          "https://scueagles.com/sports/softball/roster",
+          "https://kwucoyotes.com/sports/softball/roster/2024"
+        ]
+      },
+      "coaching": {
+        "score": 3,
+        "evidence": "Connors State named Bobby Foreman permanent head coach in 2022, named him head coach entering the 2025 season, and listed him for softball in April 2026. Continuity is documented. Beyond the player examples, the evidence on day-to-day instruction is limited.",
+        "sources": [
+          "https://www.connorsstate.edu/bobby-foreman-named-permanent-head-coach-of-connors-state-softball/",
+          "https://connorsstate.edu/wp-content/uploads/2026/04/CSC-DeptQuickReferencePhoneList_April_2026.pdf#page=1",
+          "https://connorsstate.edu/wp-content/uploads/2025/02/CSC-Alumni-Newsletter-January-2025-Final-1.pdf#page=2"
+        ]
+      }
+    }
   },
   "school-052": {
     "score": 3,
