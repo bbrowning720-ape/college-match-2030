@@ -1,7 +1,13 @@
 {
   "school-001": {
     "campus": {
-      "search": "Oklahoma State University Stillwater, OK Edmon Low Library"
+      "search": "Oklahoma State University Stillwater, OK Edmon Low Library",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edmon_Low_Library.jpg?width=960",
+      "page": "https://commons.wikimedia.org/wiki/File:Edmon_Low_Library.jpg",
+      "alt": "Edmon Low Library, Oklahoma State University",
+      "credit": "Helluvamatt · CC BY-SA 3.0 · cropped to fit",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "verified": "2026-12-08"
     },
     "field": {
       "search": "Oklahoma State University Stillwater, OK Cowgirl Stadium"
@@ -12,7 +18,13 @@
   },
   "school-002": {
     "campus": {
-      "search": "University of Arkansas Fayetteville, AR Old Main"
+      "search": "University of Arkansas Fayetteville, AR Old Main",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Main%2C_University_of_Arkansas_(full_view).jpg?width=960",
+      "page": "https://commons.wikimedia.org/wiki/File:Old_Main%2C_University_of_Arkansas_(full_view).jpg",
+      "alt": "Old Main, University of Arkansas",
+      "credit": "EEJCC · CC BY-SA 4.0 · cropped to fit",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "verified": "2026-12-08"
     },
     "field": {
       "search": "University of Arkansas Fayetteville, AR Bogle Park"
