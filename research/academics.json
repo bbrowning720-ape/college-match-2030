@@ -672,5 +672,333 @@
     ],
     "rationale": "Adviser directs pre-vet students toward appropriate courses; biology/chemistry require at least one semester of research; detailed veterinary prerequisite mapping not established.",
     "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-029": {
+    "score": 4,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://landlifeandscience.tennessee.edu/periodical/spring-2026/great-grads-jason-roberts/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.thepacer.net/six-ut-martin-students-earn-golden-ticket-to-veterinary-school/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "UT System profile describes established pre-veterinary program and animal science faculty. Six students reportedly earned early DVM offers for fall 2026. Full prerequisite mapping not verified; veterinary technology is a distinct career pathway.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-034": {
+    "score": 2,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://medicine.okstate.edu/com/admissions/three-one-program/partner-university-requirements/rogers-state-university-requirements",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Medical/molecular biology curriculum includes general and organic chemistry, zoology, physics, genetics and microbiology. Published OSU partnership concerns human medicine, not veterinary admission; no dedicated veterinary pathway verified.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-045": {
+    "score": 3,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.cameron.edu/ag-bio-health/degree-programs/bachelor-of-science-in-agriculture",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.kswo.com/2026/11/19/cameron-university-offer-pre-veterinary-science-program/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Official agriculture degree lists animal science option. November 18, 2026 local reporting quotes university representative on streamlined pre-vet track. Current detailed track and practical animal access not verified.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-046": {
+    "score": 5,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.angelo.edu/departments/agriculture/pre-vet.php",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.angelo.edu/departments/agriculture/advising.php",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.angelo.edu/academics/programs/animal-science/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.angelo.edu/departments/agriculture/facilities.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Official prerequisite list and named specialist advisers; ranch supports livestock handling, health, reproduction and research; cattle, sheep and goats.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-047": {
+    "score": 3,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.sscok.edu/academics/degree-programs/stem/agriculture-as-pre-vet-emphasis/index.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "31 general education, 23 major field and 8 elective credits; biology, animal science, chemistry, statistics and optional microbiology/physics. Oklahoma public AA/AS general education transfer guarantee; major prerequisites vary. Animal placements not verified.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-048": {
+    "score": 2,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://catalog.grayson.edu/2025-2026/programs/biology/index.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "2025–26 catalog documents biological and physical sciences AS designed for transfer and advises consulting destination university. No specific veterinary mapping verified.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-049": {
+    "score": 2,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.parisjc.edu/pathways/stem/biology.php",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.parisjc.edu/pathways/business/agriculture.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Both AS programs are 60 credits; biology labs and agricultural study, faculty guidance. No dedicated veterinary prerequisite map verified.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-050": {
+    "score": 4,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.butlercc.edu/academics/degrees-certificates/pre-veterinary",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.butlercc.edu/academics/support-advising/transfer-information",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Pre-vet AS includes biology, organic chemistry, physics and livestock nutrition/management; transfer resources and paid student lab assistant roles documented. Target-specific articulation and animal placement not confirmed.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-051": {
+    "score": 3,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://connorsstate.edu/its_department-policies-and-procedures-manual/pvm/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://connorsstate.edu/agri/degreeemphasis/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Official option lists biology, zoology, microbiology, chemistry I/II, physics I/II and animal science. Agriculture division lists internships and transfer options; direct experiential participation not verified.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-052": {
+    "score": 2,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://visit.neo.edu/event/neo.events.837659",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Official college enrollment event confirms pre-vet science degree offerings. Detailed requirements, advising and relevant animal experience not verified; conservative rating.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-053": {
+    "score": 4,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://mscok.edu/academics/school_ag_business_ot/agriculture/index",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mscok.edu/academics/academics/degrees-programs",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Agriculture AS animal science pre-med/pre-vet emphasis and biochemistry/molecular biology option, internship opportunities, working Clyde Kindell Farm. Target-specific prerequisite map and specialist advising not confirmed.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-054": {
+    "score": 3,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.cowley.edu/programs-and-degrees/science-computer-technology-engineering-and-math/veterinary-pre-transfer.html",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cowley.edu/programs-and-degrees/science-computer-technology-engineering-and-math/medical-health-professions-transfer.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Official pre-veterinary transfer pathway prepares for four-year study; target vet school requirements vary. Detailed course equivalents and direct animal experiences not verified.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-055": {
+    "score": 3,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.eosc.edu/academics/explore-programs-majors/agriculture",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Official agriculture division lists pre-veterinary AS designed for university transfer and eventual veterinary admission; detailed checklist and specialist advising/animal access not verified.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-056": {
+    "score": 3,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.noc.edu/academics/programs/degreeprograms/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.noc.edu/academics/academic-divisions/agriculture-science1/ag-career-and-transfer-services/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.noc.edu/academics/academic-divisions/agriculture-science1/agriculture/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "2026–27 program inventory lists pre-veterinary AS option at Tonkawa; agriculture transfer services and livestock electives documented. Specific pre-vet course equivalencies and experiential scope outstanding.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-057": {
+    "score": 4,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.mclennan.edu/agriculture/transfer.html",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mclennan.edu/agriculture/facilities.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Official transfer page explicitly lists pre-veterinary medicine; Highlander Ranch 6 miles from campus, 10,000-square-foot animal hospital, labs and paddocks; exact clinical access and prerequisite mapping not confirmed.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-058": {
+    "score": 2,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.templecollege.edu/programs/natural-sciences/biology.html",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.templecollege.edu/admissions/advising/university-transfer.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Biology AS and field of study; transfer guides for Texas public universities and academic advising. No dedicated vet pathway or animal placements verified.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-059": {
+    "score": 2,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://catalog.tvcc.edu/programs/AGRI.AA",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://catalog.tvcc.edu/programs/AGRI.AA/requirements-EbHxU",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "60-credit Athens agriculture AA includes introductory animal science (4 credits) and livestock evaluation (3). Standard plan lacks several vet science prerequisites; faculty advise customized transfer emphasis.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-060": {
+    "score": 3,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://wc.edu/programs/all-programs/agriculture/index.php",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://wc.edu/current-students/academic/advising-and-registration/transfer-services.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Agriculture program designed to maximize transferable credits; university faculty/adviser partnerships and ranch horse team. Veterinary technology AAS is separate from DVM preparation; dedicated prerequisite mapping not verified.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-061": {
+    "score": 3,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://catalog.jccc.edu/transfer-guides/k-state/k-state-pre-vet/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "2026–27 K-State guide identifies 53 semester hours of prerequisites and maps JCCC courses including microbiology, chemistry and biochemistry; target institution advising required. No direct animal experience program verified.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
+  },
+  "school-062": {
+    "score": 2,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.iwcc.edu/academic_programs/stem/biology-transfer-major-a-s/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://educate.iowa.gov/higher-ed/community-colleges/transferring/transfer-majors",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Council Bluffs biology AS includes biology I/II (4 credits each), chemistry I/II (5 each), microbiology (4). Iowa statewide biology transfer framework includes IWCC and ISU. Specific veterinary mapping and animal experience not verified.",
+    "missing": "Future admissions, individual outcomes and unverified opportunities not assumed."
   }
 }
