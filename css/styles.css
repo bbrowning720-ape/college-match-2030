@@ -1,5 +1,5 @@
 
-*{box-sizing:border-box}body{margin:0;background:#f8f7fa;color:#17151b;font:16px system-ui,-apple-system,sans-serif}main{max-width:560px;margin:auto;padding:18px 16px 36px}h1{font-size:27px;margin:5px 0}h2{font-size:27px;line-height:1.12;margin:8px 0}h3{font-size:15px;margin:18px 0 6px}p{line-height:1.5;margin:8px 0}.muted{color:#625e69;font-size:13px}.top{display:flex;justify-content:space-between;align-items:center;gap:8px}.eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#65518f;font-weight:750}.progress{height:7px;background:#e6e2ec;border-radius:9px;overflow:hidden;margin:12px 0 16px}.progress i{display:block;background:#8969c4;height:100%;transition:width .2s}.card{background:white;border:1px solid #e5e2e9;border-radius:20px;overflow:hidden;box-shadow:0 7px 26px #17151b10}.inner{padding:19px}.photo{height:225px;background:linear-gradient(130deg,#eee8f8,#ddd1ef);display:grid;place-items:center;position:relative;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.photo span{padding:22px;text-align:center;color:#51416b;font-weight:650}.credit{font-size:11px;padding:5px 16px;background:#f5f2fa}.links{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}a{color:#6543a0;text-underline-offset:3px;font-size:13px}.tag{background:#eee8f8;color:#513581;padding:5px 9px;border-radius:20px;font-size:12px;font-weight:700;display:inline-block}.facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}.fact{background:#f6f4f8;border-radius:12px;padding:12px;font-size:13px}.fact b{display:block;font-size:17px;margin-top:4px}ul{padding-left:19px;margin:7px 0;line-height:1.5;font-size:14px}li{margin:4px 0}button,select{font:inherit;border:1px solid #ddd9e3;background:white;color:#24212a;border-radius:12px;padding:11px;cursor:pointer}button:active{transform:scale(.97)}.votes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}.votes button{font-size:13px;font-weight:700;padding:12px 4px}.votes span{display:block;font-size:28px;margin-bottom:4px}.pass{background:#fbece9}.maybe{background:#fff6db}.yes{background:#eee8f8}.nav{display:flex;justify-content:space-between;gap:8px;margin-top:12px}.primary{background:#6b46a6;color:white;border:0;font-weight:700;width:100%;margin:5px 0}.small{font-size:13px;padding:8px}.filters{display:flex;gap:8px;margin:10px 0}.filters select{min-width:0;flex:1;font-size:13px}.item{display:flex;align-items:center;gap:8px;border-bottom:1px solid #eee;padding:10px 0}.item div{flex:1}.item button{font-size:12px;padding:7px}.star{font-size:23px;padding:5px 9px}.hidden{display:none}.notice{background:#fff6df;padding:10px;border-radius:10px;font-size:12px;margin:12px 0}footer{font-size:12px;color:#625e69;margin:18px 0}button:focus-visible,a:focus-visible{outline:3px solid #8056bd} 
+*{box-sizing:border-box}body{margin:0;background:#f8f7fa;color:#17151b;font:16px system-ui,-apple-system,sans-serif}main{max-width:560px;margin:auto;padding:18px 16px 36px}h1{font-size:27px;margin:5px 0}h2{font-size:27px;line-height:1.12;margin:8px 0}h3{font-size:15px;margin:18px 0 6px}p{line-height:1.5;margin:8px 0}.muted{color:#625e69;font-size:13px}.top{display:flex;justify-content:space-between;align-items:center;gap:8px}.eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#65518f;font-weight:750}.progress{height:7px;background:#e6e2ec;border-radius:9px;overflow:hidden;margin:12px 0 16px}.progress i{display:block;background:#8969c4;height:100%;transition:width .2s}.card{background:white;border:1px solid #e5e2e9;border-radius:20px;overflow:hidden;box-shadow:0 7px 26px #17151b10}.inner{padding:19px}.photo{height:225px;background:linear-gradient(130deg,#eee8f8,#ddd1ef);display:grid;place-items:center;position:relative;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.photo span{padding:22px;text-align:center;color:#51416b;font-weight:650}.links{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}a{color:#6543a0;text-underline-offset:3px;font-size:13px}.tag{background:#eee8f8;color:#513581;padding:5px 9px;border-radius:20px;font-size:12px;font-weight:700;display:inline-block}.facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}.fact{background:#f6f4f8;border-radius:12px;padding:12px;font-size:13px}.fact b{display:block;font-size:17px;margin-top:4px}ul{padding-left:19px;margin:7px 0;line-height:1.5;font-size:14px}li{margin:4px 0}button,select{font:inherit;border:1px solid #ddd9e3;background:white;color:#24212a;border-radius:12px;padding:11px;cursor:pointer}button:active{transform:scale(.97)}.votes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}.votes button{font-size:13px;font-weight:700;padding:12px 4px}.votes span{display:block;font-size:28px;margin-bottom:4px}.pass{background:#fbece9}.maybe{background:#fff6db}.yes{background:#eee8f8}.nav{display:flex;justify-content:space-between;gap:8px;margin-top:12px}.primary{background:#6b46a6;color:white;border:0;font-weight:700;width:100%;margin:5px 0}.small{font-size:13px;padding:8px}.filters{display:flex;gap:8px;margin:10px 0}.filters select{min-width:0;flex:1;font-size:13px}.item{display:flex;align-items:center;gap:8px;border-bottom:1px solid #eee;padding:10px 0}.item div{flex:1}.item button{font-size:12px;padding:7px}.star{font-size:23px;padding:5px 9px}.hidden{display:none}.notice{background:#fff6df;padding:10px;border-radius:10px;font-size:12px;margin:12px 0}footer{font-size:12px;color:#625e69;margin:18px 0}button:focus-visible,a:focus-visible{outline:3px solid #8056bd} 
 .reasons{display:flex;flex-wrap:wrap;gap:6px}.reasons .selected{background:#6b46a6;color:white}.fact small{margin-top:4px}
 
 /* School identity and intentional photo browsing */
@@ -138,8 +138,6 @@ body.reviewing .vote-dock .nav button{min-height:44px}
 .media-tabs,#fit-section,#cost-section,#notes-section,#overview-section{scroll-margin-top:120px}
 @media(max-width:360px){.identity-row{gap:6px}.identity-row .school-logo{width:34px;height:34px;flex-basis:34px}.quick-votes{gap:4px}.quick-votes button{padding-inline:8px}}
 
-/* Hide unused photo attribution rows */
-.credit:empty{display:none}
 
 /* v1.7 — monochrome foundation, lavender accent */
 :root{color-scheme:light;--ink:#17151b;--paper:#fff;--accent:#6b46a6;--lavender:#c9b5ed;--lavender-soft:#f1ecf8}
@@ -167,3 +165,65 @@ button, .vote-dock, .quick-votes, .main-menu summary, .media-tabs button{touch-a
 .photo-info{position:absolute;right:6px;bottom:6px;z-index:3;min-width:44px;min-height:44px;padding:0;border:0;border-radius:50%;background:#17151bdb;color:#fff;font-size:23px;display:grid;place-items:center;touch-action:manipulation}
 .photo-credit-panel{position:absolute;right:6px;bottom:54px;z-index:2;width:min(280px,calc(100% - 12px));max-height:calc(100% - 60px);overflow:auto;background:#fff;color:#17151b;border:1px solid #e5e2e9;border-radius:10px;padding:10px;font-size:12px;box-shadow:0 4px 18px #0003}
 .photo-credit-panel[hidden]{display:none}.photo-credit-panel a{display:block;padding:5px 0;color:#6543a0}.photo-credit-panel p{font-size:12px;line-height:1.35}
+
+.photo-open {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+.photo-open:focus-visible {
+  outline: 3px solid white;
+  outline-offset: -5px;
+}
+.photo .photo-open-label {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  border-radius: 7px;
+  padding: 5px 8px;
+  background: #17151bdb;
+  color: white;
+  font-size: 12px;
+  line-height: 1.3;
+}
+.photo-caption {
+  margin: 0;
+  padding: 8px 16px;
+  color: #51416b;
+  font-size: 13px;
+  line-height: 1.35;
+}
+.photo-viewer {
+  width: min(920px, calc(100% - 24px));
+  max-height: calc(100% - 24px);
+  padding: 12px;
+  border: 0;
+  border-radius: 14px;
+  background: #17151b;
+  color: white;
+}
+.photo-viewer::backdrop { background: #17151be6; }
+.photo-viewer-controls {
+  display: flex;
+  justify-content: flex-end;
+  margin: 0 0 10px;
+}
+.photo-viewer img {
+  display: block;
+  width: 100%;
+  max-height: 72vh;
+  max-height: 72dvh;
+  object-fit: contain;
+}
+.photo-viewer p {
+  margin: 8px 0 0;
+  text-align: center;
+  font-size: 14px;
+}
