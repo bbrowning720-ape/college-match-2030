@@ -244,5 +244,171 @@
     ],
     "rationale": "Advising page provides science course mapping for KSU and other schools; 70 hours preprofessional and 12 hours humanities/social sciences cited as pathway without degree. Some admission test advice may be dated; verify current target DVM requirements separately. No dedicated animal experience program established.",
     "missing": "Future admissions and individual outcomes not assessed."
+  },
+  "school-016": {
+    "score": 3,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://uca.edu/biology/pre-veterinary/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://uca.edu/ubulletin/programs-by-program/preprofessional/veterinary-medicine/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "2026–27 bulletin lists complete LSU prerequisite pathway; dedicated pre-vet advisor; typically 3–4 years of preparation. Early degree award option requires 96 hours, 75 in residence and completion of core and major. Direct animal experience not established.",
+    "missing": "Future admissions and individual outcomes not assessed."
+  },
+  "school-017": {
+    "score": 3,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://healthcareers.unt.edu/pathways/preveterinary.html",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://eaglelink.unt.edu/organization-detail?recordId=a0HVz00000VTurZMAT",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Dedicated health professions advising and pre-vet plan; club connects members to animal experience. Advising page recommends 100+ hours veterinary shadowing and 100+ animal experience; these are recommendations not admission guarantees. Institution-operated animal program not established.",
+    "missing": "Future admissions and individual outcomes not assessed."
+  },
+  "school-018": {
+    "score": 5,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.tarleton.edu/coanr/pre-vet-options/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.tarleton.edu/prehealth/pre-veterinary-medicine/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.tarleton.edu/biology/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://catalog.tarleton.edu/undergrad/collegeofagricultureandnaturalresources/animalscience/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Pre-vet advisor, animal science and biomedical pathways, 35-hour pre-vet concentration in animal science catalog, hands-on livestock and wildlife opportunities. MOA allows up to five additional qualifying Tarleton students annually at TAMU; not guaranteed.",
+    "missing": "Future admissions and individual outcomes not assessed."
+  },
+  "school-019": {
+    "score": 5,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.shsu.edu/academics/majors-programs/animal-science-pre-veterinary-medicine",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://catalog.shsu.edu/undergraduate/colleges-academic-departments/science-and-engineering-technology/agricultural-science/bs-animal-science-pre-veterinary-medicine/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "120-credit BS in 2026–27 catalog, animal nutrition, anatomy, reproduction, disease, biology and chemistry labs. Faculty with veterinary expertise advise prerequisite planning; Gibbs Ranch provides livestock, equine, wildlife and companion animal contact.",
+    "missing": "Future admissions and individual outcomes not assessed."
+  },
+  "school-020": {
+    "score": 4,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://sfaweb.sfasu.edu/academics/majors-programs/agriculture-bs-animal-science-pre-veterinary",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "BS agriculture pre-vet concentration, field learning, undergraduate research and internships; university reports alumni at TAMU, LSU, OSU, KSU and other veterinary schools. Dedicated specialist advising not confirmed.",
+    "missing": "Future admissions and individual outcomes not assessed."
+  },
+  "school-021": {
+    "score": 3,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://semo.edu/academics/programs/stem/agriculture/preveterinary-medicine",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://semo.edu/academics/programs/stem/agriculture/preveterinary-science",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Preprofessional pathway and animal science degree option with substitutions designed to meet prerequisites. Direct animal opportunities and dedicated advising not yet established by sources reviewed; conservative score.",
+    "missing": "Future admissions and individual outcomes not assessed."
+  },
+  "school-022": {
+    "score": 3,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://catalog.siu.edu/colleges/calps.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "2026–27 catalog: pre-veterinary designation alongside degree-oriented major; health care professions advisor; common majors animal science and zoology. Specific experiential opportunities not yet established.",
+    "missing": "Future admissions and individual outcomes not assessed."
+  },
+  "school-023": {
+    "score": 4,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.murraystate.edu/programs/soa/prevet.aspx",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.murraystate.edu/academics/CollegesDepartments/HutsonSchoolOfAgriculture/facilities/index.aspx",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://murraystate.edu/vetmedicine/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Animal health pre-vet track; required 300-hour animal care internship; anatomy and clinical labs, surgery suite and kennels. New DVM college received state approval January 2026; accreditation process not confirmed complete. Specialized pre-vet advising and complete prerequisite map not yet verified.",
+    "missing": "Future admissions and individual outcomes not assessed."
+  },
+  "school-025": {
+    "score": 4,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.latech.edu/academics/degrees-programs/applied-natural-sciences/animal-science-bs.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Pre-veterinary concentration; on-campus labs with beef cattle, swine, sheep, goats and poultry, animal behavior, nutrition and anatomy. Dedicated advising and full prerequisite coverage not yet established.",
+    "missing": "Future admissions and individual outcomes not assessed."
+  },
+  "school-027": {
+    "score": 4,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://advising.txst.edu/university-advising-center/pre-professional/pre-veterinary.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Animal science pre-veterinary concentration includes common prerequisites and hands-on animal experience; minor available for other majors; society offers networking and industry trips. Specialized veterinary advising depth not established.",
+    "missing": "Future admissions and individual outcomes not assessed."
   }
 }
