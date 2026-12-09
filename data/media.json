@@ -10,7 +10,11 @@
       "verified": "2026-12-08"
     },
     "field": {
-      "search": "Oklahoma State University Stillwater, OK Cowgirl Stadium"
+      "search": "Oklahoma State University Stillwater, OK Cowgirl Stadium",
+      "page": "https://okstate.com/sports/2015/3/17/GEN_2014010161",
+      "status": "official-source-only",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "No reuse permission established; link only."
     },
     "logo": {
       "search": "Oklahoma State University official athletics logo"
@@ -27,7 +31,11 @@
       "verified": "2026-12-08"
     },
     "field": {
-      "search": "University of Arkansas Fayetteville, AR Bogle Park"
+      "search": "University of Arkansas Fayetteville, AR Bogle Park",
+      "page": "https://arkansasrazorbacks.com/bogle-park/",
+      "status": "official-source-only",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "No reuse permission established; link only."
     },
     "logo": {
       "search": "University of Arkansas official athletics logo"
@@ -35,7 +43,17 @@
   },
   "school-003": {
     "campus": {
-      "search": "University of Missouri Columbia, MO Jesse Hall and the Columns"
+      "search": "University of Missouri Columbia, MO Jesse Hall and the Columns",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Jesse_Hall_and_the_Columns,_University_of_Missouri_-_panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jesse_Hall_and_the_Columns,_University_of_Missouri_-_panoramio.jpg",
+      "alt": "Jesse Hall and the Columns, University of Missouri, Columbia",
+      "credit": "VoyagerMU · CC BY-SA 3.0 · cropped to fit",
+      "author": "VoyagerMU",
+      "licenseName": "CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "verified": "2026-12-08",
+      "status": "verified-image",
+      "verification": "Original JPEG opened and inspected; Commons source identifies campus and records Panoramio license review on 2016-11-02."
     },
     "field": {
       "search": "University of Missouri Columbia, MO Mizzou Softball Stadium"
