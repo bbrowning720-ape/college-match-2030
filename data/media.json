@@ -56,7 +56,11 @@
       "verification": "Original JPEG opened and inspected; Commons source identifies campus and records Panoramio license review on 2016-11-02."
     },
     "field": {
-      "search": "University of Missouri Columbia, MO Mizzou Softball Stadium"
+      "search": "University of Missouri Columbia, MO Mizzou Softball Stadium",
+      "page": "https://mutigers.com/facilities/mizzou-softball-stadium",
+      "status": "official-source-only",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "No reuse grant confirmed; source link only."
     },
     "logo": {
       "search": "University of Missouri official athletics logo"
@@ -64,10 +68,24 @@
   },
   "school-004": {
     "campus": {
-      "search": "University of Oklahoma Norman, OK South Oval"
+      "search": "University of Oklahoma Norman, OK South Oval",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/University_of_Oklahoma_July_2019_69_%28Bizzell_Memorial_Library%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:University_of_Oklahoma_July_2019_69_(Bizzell_Memorial_Library).jpg",
+      "alt": "University of Oklahoma — Bizzell Memorial Library, Norman",
+      "credit": "Michael Barera · CC BY-SA 4.0 · cropped to fit",
+      "author": "Michael Barera",
+      "licenseName": "CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "verified": "2026-12-08",
+      "status": "verified-image",
+      "verification": "Commons file description and license reviewed; linked JPEG opened and visually inspected."
     },
     "field": {
-      "search": "University of Oklahoma Norman, OK Love's Field"
+      "search": "University of Oklahoma Norman, OK Love's Field",
+      "page": "https://soonersports.com/facilities/loves-field/34",
+      "status": "official-source-only",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "No reuse grant confirmed; source link only."
     },
     "logo": {
       "search": "University of Oklahoma official athletics logo"
@@ -75,10 +93,24 @@
   },
   "school-005": {
     "campus": {
-      "search": "University of Kansas Lawrence, KS Mount Oread campus"
+      "search": "University of Kansas Lawrence, KS Mount Oread campus",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Fraser_Hall_%28University_of_Kansas%29.jpg/960px-Fraser_Hall_%28University_of_Kansas%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fraser_Hall_(University_of_Kansas).jpg",
+      "alt": "University of Kansas — Fraser Hall, Lawrence",
+      "credit": "Gen. Quon · CC0 1.0 · cropped to fit",
+      "author": "Gen. Quon",
+      "licenseName": "CC0 1.0",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verified": "2026-12-08",
+      "status": "verified-image",
+      "verification": "Commons file description and license reviewed; linked JPEG opened and visually inspected."
     },
     "field": {
-      "search": "University of Kansas Lawrence, KS Arrocha Ballpark"
+      "search": "University of Kansas Lawrence, KS Arrocha Ballpark",
+      "page": "https://kuathletics.com/facilities/arrocha-ballpark/313",
+      "status": "official-source-only",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "No reuse grant confirmed; source link only."
     },
     "logo": {
       "search": "University of Kansas official athletics logo"
@@ -86,7 +118,17 @@
   },
   "school-006": {
     "campus": {
-      "search": "University of Nebraska–Lincoln Lincoln, NE Lincoln city campus"
+      "search": "University of Nebraska–Lincoln Lincoln, NE Lincoln city campus",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/University_of_Nebraska_Lincoln_Campus.jpg/960px-University_of_Nebraska_Lincoln_Campus.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:University_of_Nebraska_Lincoln_Campus.jpg",
+      "alt": "University of Nebraska–Lincoln — City Campus, Lincoln",
+      "credit": "Tony Webster · CC BY 2.0 · cropped to fit",
+      "author": "Tony Webster",
+      "licenseName": "CC BY 2.0",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "verified": "2026-12-08",
+      "status": "verified-image",
+      "verification": "Commons file description and license reviewed; linked JPEG opened and visually inspected."
     },
     "field": {
       "search": "University of Nebraska–Lincoln Lincoln, NE Bowlin Stadium"
@@ -97,7 +139,17 @@
   },
   "school-007": {
     "campus": {
-      "search": "Iowa State University Ames, IA Central Campus"
+      "search": "Iowa State University Ames, IA Central Campus",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/ISU_campanile.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:ISU_campanile.jpg",
+      "alt": "Iowa State University — Campanile, Ames",
+      "credit": "Cburnett · CC BY-SA 3.0 · cropped to fit",
+      "author": "Cburnett",
+      "licenseName": "CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "verified": "2026-12-08",
+      "status": "verified-image",
+      "verification": "Commons file description and license reviewed; linked JPEG opened and visually inspected."
     },
     "field": {
       "search": "Iowa State University Ames, IA Cyclone Sports Complex"
@@ -119,10 +171,24 @@
   },
   "school-009": {
     "campus": {
-      "search": "Texas A&M University College Station, TX Academic Plaza"
+      "search": "Texas A&M University College Station, TX Academic Plaza",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Texas_A%26M_University_Academic_Building.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Texas_A%26M_University_Academic_Building.jpg",
+      "alt": "Texas A&M University — Academic Building, College Station",
+      "credit": "Donnie Ray Jones · CC BY 2.0 · cropped to fit",
+      "author": "Donnie Ray Jones",
+      "licenseName": "CC BY 2.0",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "verified": "2026-12-08",
+      "status": "verified-image",
+      "verification": "Commons file description and license reviewed; linked JPEG opened and visually inspected."
     },
     "field": {
-      "search": "Texas A&M University College Station, TX Davis Diamond"
+      "search": "Texas A&M University College Station, TX Davis Diamond",
+      "page": "https://12thman.com/facilities/davis-diamond",
+      "status": "official-source-only",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "No reuse grant confirmed; source link only."
     },
     "logo": {
       "search": "Texas A&M University official athletics logo"
