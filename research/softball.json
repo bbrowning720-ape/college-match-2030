@@ -72,5 +72,995 @@
         "accessed": "2026-12-08"
       }
     ]
+  },
+  "school-013": {
+    "score": 2,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "22–28 overall and 10–17 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 22,
+        "losses": 28,
+        "conferenceWins": 10,
+        "conferenceLosses": 17
+      }
+    ],
+    "components": {
+      "overall": 2,
+      "conference": 2,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 2,
+    "sources": [
+      {
+        "url": "https://conferenceusa.com/standings.aspx?path=softball",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-019": {
+    "score": 3,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "29–27 overall and 13–14 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 29,
+        "losses": 27,
+        "conferenceWins": 13,
+        "conferenceLosses": 14
+      }
+    ],
+    "components": {
+      "overall": 3,
+      "conference": 2,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 2.5999999999999996,
+    "sources": [
+      {
+        "url": "https://conferenceusa.com/standings.aspx?path=softball",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-020": {
+    "score": 3,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "31–28 overall and 13–14 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 31,
+        "losses": 28,
+        "conferenceWins": 13,
+        "conferenceLosses": 14
+      }
+    ],
+    "components": {
+      "overall": 3,
+      "conference": 2,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 2.5999999999999996,
+    "sources": [
+      {
+        "url": "https://www.southland.org/allstandings.aspx",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-021": {
+    "score": 2,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "23–30 overall and 16–10 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 23,
+        "losses": 30,
+        "conferenceWins": 16,
+        "conferenceLosses": 10
+      }
+    ],
+    "components": {
+      "overall": 2,
+      "conference": 3,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 2.4000000000000004,
+    "sources": [
+      {
+        "url": "https://ovcsports.com/standings.aspx?standings=133",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-022": {
+    "score": 4,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "34–17 overall and 21–6 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 34,
+        "losses": 17,
+        "conferenceWins": 21,
+        "conferenceLosses": 6
+      }
+    ],
+    "components": {
+      "overall": 4,
+      "conference": 4,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 4,
+    "sources": [
+      {
+        "url": "https://mvc-sports.com/standings.aspx?path=softball",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-023": {
+    "score": 3,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "29–23 overall and 17–9 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 29,
+        "losses": 23,
+        "conferenceWins": 17,
+        "conferenceLosses": 9
+      }
+    ],
+    "components": {
+      "overall": 3,
+      "conference": 4,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 3.4,
+    "sources": [
+      {
+        "url": "https://mvc-sports.com/standings.aspx?path=softball",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-025": {
+    "score": 3,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "31–25 overall and 15–12 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 31,
+        "losses": 25,
+        "conferenceWins": 15,
+        "conferenceLosses": 12
+      }
+    ],
+    "components": {
+      "overall": 3,
+      "conference": 3,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 3,
+    "sources": [
+      {
+        "url": "https://conferenceusa.com/standings.aspx?path=softball",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-027": {
+    "score": 3,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "39–22 overall and 16–8 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 39,
+        "losses": 22,
+        "conferenceWins": 16,
+        "conferenceLosses": 8
+      }
+    ],
+    "components": {
+      "overall": 3,
+      "conference": 4,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 3.4,
+    "sources": [
+      {
+        "url": "https://sunbeltsports.org/standings.aspx?path=softball",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-028": {
+    "score": 4,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "37–12 overall and 15–2 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 37,
+        "losses": 12,
+        "conferenceWins": 15,
+        "conferenceLosses": 2
+      }
+    ],
+    "components": {
+      "overall": 4,
+      "conference": 5,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 4.4,
+    "sources": [
+      {
+        "url": "https://thesummitleague.org/standings.aspx?standings=190",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-029": {
+    "score": 3,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "33–21 overall and 20–6 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 33,
+        "losses": 21,
+        "conferenceWins": 20,
+        "conferenceLosses": 6
+      }
+    ],
+    "components": {
+      "overall": 3,
+      "conference": 4,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 3.4,
+    "sources": [
+      {
+        "url": "https://ovcsports.com/standings.aspx?standings=133",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-030": {
+    "score": 2,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "14–31 overall and 7–15 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 14,
+        "losses": 31,
+        "conferenceWins": 7,
+        "conferenceLosses": 15
+      }
+    ],
+    "components": {
+      "overall": 2,
+      "conference": 2,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 2,
+    "sources": [
+      {
+        "url": "https://swac.org/standings.aspx?path=softball",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-031": {
+    "score": 4,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "46–16 overall and 18–6 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 43,
+        "losses": 15
+      },
+      {
+        "year": 2025,
+        "wins": 52,
+        "losses": 11
+      },
+      {
+        "year": 2026,
+        "wins": 46,
+        "losses": 16,
+        "conferenceWins": 18,
+        "conferenceLosses": 6
+      }
+    ],
+    "components": {
+      "overall": 4,
+      "conference": 4,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 4,
+    "sources": [
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=167",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=144",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=157",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-032": {
+    "score": 4,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "54–10 overall and 20–4 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 33,
+        "losses": 22
+      },
+      {
+        "year": 2025,
+        "wins": 39,
+        "losses": 19
+      },
+      {
+        "year": 2026,
+        "wins": 54,
+        "losses": 10,
+        "conferenceWins": 20,
+        "conferenceLosses": 4
+      }
+    ],
+    "components": {
+      "overall": 4,
+      "conference": 5,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 4.4,
+    "sources": [
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=167",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=144",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=157",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-033": {
+    "score": 4,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "47–11 overall and 17–7 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 53,
+        "losses": 8
+      },
+      {
+        "year": 2025,
+        "wins": 38,
+        "losses": 16
+      },
+      {
+        "year": 2026,
+        "wins": 47,
+        "losses": 11,
+        "conferenceWins": 17,
+        "conferenceLosses": 7
+      }
+    ],
+    "components": {
+      "overall": 4,
+      "conference": 4,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 4,
+    "sources": [
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=167",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=144",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=157",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-034": {
+    "score": 4,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "37–21 overall and 14–10 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 46,
+        "losses": 12
+      },
+      {
+        "year": 2025,
+        "wins": 38,
+        "losses": 15
+      },
+      {
+        "year": 2026,
+        "wins": 37,
+        "losses": 21,
+        "conferenceWins": 14,
+        "conferenceLosses": 10
+      }
+    ],
+    "components": {
+      "overall": 4,
+      "conference": 3,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 3.6,
+    "sources": [
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=167",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=144",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=157",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-035": {
+    "score": 4,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "48–9 overall and 26–6 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 34,
+        "losses": 19
+      },
+      {
+        "year": 2025,
+        "wins": 43,
+        "losses": 10
+      },
+      {
+        "year": 2026,
+        "wins": 48,
+        "losses": 9,
+        "conferenceWins": 26,
+        "conferenceLosses": 6
+      }
+    ],
+    "components": {
+      "overall": 4,
+      "conference": 5,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 4.4,
+    "sources": [
+      {
+        "url": "https://greatamericanconference.com/standings.aspx?path=softball",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://greatamericanconference.com/standings.aspx?standings=189",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://greatamericanconference.com/standings.aspx?standings=203",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-036": {
+    "score": 4,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "42–14 overall and 27–6 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 26,
+        "losses": 21
+      },
+      {
+        "year": 2025,
+        "wins": 27,
+        "losses": 28
+      },
+      {
+        "year": 2026,
+        "wins": 42,
+        "losses": 14,
+        "conferenceWins": 27,
+        "conferenceLosses": 6
+      }
+    ],
+    "components": {
+      "overall": 3,
+      "conference": 5,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 3.8,
+    "sources": [
+      {
+        "url": "https://greatamericanconference.com/standings.aspx?path=softball",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://greatamericanconference.com/standings.aspx?standings=189",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://greatamericanconference.com/standings.aspx?standings=203",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-037": {
+    "score": 4,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "43–16 overall and 30–10 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 43,
+        "losses": 16,
+        "conferenceWins": 30,
+        "conferenceLosses": 10
+      }
+    ],
+    "components": {
+      "overall": 4,
+      "conference": 4,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 4,
+    "sources": [
+      {
+        "url": "https://lonestarconference.org/standings.aspx?path=softball",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-038": {
+    "score": 4,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "41–14 overall and 26–7 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 41,
+        "losses": 14
+      },
+      {
+        "year": 2025,
+        "wins": 36,
+        "losses": 17
+      },
+      {
+        "year": 2026,
+        "wins": 41,
+        "losses": 14,
+        "conferenceWins": 26,
+        "conferenceLosses": 7
+      }
+    ],
+    "components": {
+      "overall": 4,
+      "conference": 4,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 4,
+    "sources": [
+      {
+        "url": "https://greatamericanconference.com/standings.aspx?path=softball",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://greatamericanconference.com/standings.aspx?standings=189",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://greatamericanconference.com/standings.aspx?standings=203",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-039": {
+    "score": 3,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "29–23 overall and 12–12 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 29,
+        "losses": 23,
+        "conferenceWins": 12,
+        "conferenceLosses": 12
+      }
+    ],
+    "components": {
+      "overall": 3,
+      "conference": 3,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 3,
+    "sources": [
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=167",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-040": {
+    "score": 3,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "31–21 overall and 10–14 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 31,
+        "losses": 21,
+        "conferenceWins": 10,
+        "conferenceLosses": 14
+      }
+    ],
+    "components": {
+      "overall": 3,
+      "conference": 2,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 2.5999999999999996,
+    "sources": [
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=167",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-041": {
+    "score": 5,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "54–10 overall and 36–4 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 54,
+        "losses": 10,
+        "conferenceWins": 36,
+        "conferenceLosses": 4
+      }
+    ],
+    "components": {
+      "overall": 5,
+      "conference": 5,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 5,
+    "sources": [
+      {
+        "url": "https://lonestarconference.org/standings.aspx?path=softball",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-042": {
+    "score": 2,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "19–30 overall and 5–19 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 19,
+        "losses": 30,
+        "conferenceWins": 5,
+        "conferenceLosses": 19
+      }
+    ],
+    "components": {
+      "overall": 2,
+      "conference": 1,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 1.6,
+    "sources": [
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=167",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-043": {
+    "score": 3,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "29–18 overall and 14–10 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 29,
+        "losses": 18,
+        "conferenceWins": 14,
+        "conferenceLosses": 10
+      }
+    ],
+    "components": {
+      "overall": 3,
+      "conference": 3,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 3,
+    "sources": [
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=167",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-044": {
+    "score": 4,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "36–19 overall and 12–12 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 36,
+        "losses": 19,
+        "conferenceWins": 12,
+        "conferenceLosses": 12
+      }
+    ],
+    "components": {
+      "overall": 4,
+      "conference": 3,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 3.6,
+    "sources": [
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=167",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-045": {
+    "score": 3,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "28–25 overall and 20–20 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 28,
+        "losses": 25,
+        "conferenceWins": 20,
+        "conferenceLosses": 20
+      }
+    ],
+    "components": {
+      "overall": 3,
+      "conference": 3,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 3,
+    "sources": [
+      {
+        "url": "https://lonestarconference.org/standings.aspx?path=softball",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+  },
+  "school-046": {
+    "score": 4,
+    "confidence": "moderate",
+    "provisional": true,
+    "summary": "47–14 overall and 32–8 in conference in 2026. Preliminary strength rating based on available records.",
+    "asOf": "2026-12-08",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 47,
+        "losses": 14,
+        "conferenceWins": 32,
+        "conferenceLosses": 8
+      }
+    ],
+    "components": {
+      "overall": 4,
+      "conference": 5,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": null
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 4.4,
+    "sources": [
+      {
+        "url": "https://lonestarconference.org/standings.aspx?path=softball",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
   }
 }
