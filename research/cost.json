@@ -1014,5 +1014,257 @@
     ],
     "rationale": "Published out-of-state annual on-campus COA.",
     "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-051": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 17214.03,
+    "estimatedNetCost": 17214.03,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $17k/year, including living expenses, at Oklahoma resident tuition. Before scholarships.",
+    "asOf": "2026-12-08",
+    "residency": "Oklahoma resident",
+    "rationale": "State report institution detail: $12,214.03 tuition, fees, books and room/board plus $5,000 estimated transportation/personal.",
+    "sources": [
+      {
+        "url": "https://okhighered.org/wp-content/uploads/2026/08/Agenda-Item-28-c-3-Student-Cost-Report.pdf",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+  },
+  "school-052": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 21396,
+    "estimatedNetCost": 21396,
+    "academicYear": "2024–25",
+    "estimated": false,
+    "summary": "About $21k/year, including living expenses, at Oklahoma resident tuition. Before scholarships.",
+    "asOf": "2026-12-08",
+    "residency": "Oklahoma resident",
+    "rationale": "IPEDS 2024–25 full cost including $5,600 other expenses; older baseline.",
+    "sources": [
+      {
+        "url": "https://www.collegesimply.com/colleges/oklahoma/northeastern-oklahoma-aandm-college/price",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+  },
+  "school-053": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 20815.46,
+    "estimatedNetCost": 20815.46,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $21k/year, including living expenses, at Oklahoma resident tuition. Before scholarships.",
+    "asOf": "2026-12-08",
+    "residency": "Oklahoma resident",
+    "rationale": "State report institution detail $15,815.46 plus $5,000 estimated transportation/personal; college housing page confirms $3,955 per semester for 15-meal plan.",
+    "sources": [
+      {
+        "url": "https://okhighered.org/wp-content/uploads/2026/08/Agenda-Item-28-c-3-Student-Cost-Report.pdf",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mscok.edu/student_life/housing/index",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+  },
+  "school-054": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 19950,
+    "estimatedNetCost": 19950,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $20k/year, including living expenses, at the Oklahoma discount rate. Before scholarships.",
+    "asOf": "2026-12-08",
+    "residency": "Oklahoma special rate",
+    "rationale": "Published Oklahoma-specific total $19,950 versus ordinary nonresident $21,230; includes $5,950 tuition/fees, $7,800 housing/food, $1,500 books, $3,200 transportation, $1,500 miscellaneous.",
+    "sources": [
+      {
+        "url": "https://www.cowley.edu/paying-for-college/tuition-and-fees/index.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+  },
+  "school-055": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 17425.88,
+    "estimatedNetCost": 17425.88,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $17k/year, including living expenses, at Oklahoma resident tuition. Before scholarships.",
+    "asOf": "2026-12-08",
+    "residency": "Oklahoma resident",
+    "rationale": "State report institution detail $12,425.88 plus $5,000 estimated transportation/personal. College confirms double dorm with 18 meals $2,845 per semester.",
+    "sources": [
+      {
+        "url": "https://okhighered.org/wp-content/uploads/2026/08/Agenda-Item-28-c-3-Student-Cost-Report.pdf",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.eosc.edu/admissions-aid/tuition-fees",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+  },
+  "school-056": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 18638.5,
+    "estimatedNetCost": 18638.5,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $19k/year, including living expenses, at Oklahoma resident tuition. Before scholarships.",
+    "asOf": "2026-12-08",
+    "residency": "Oklahoma resident",
+    "rationale": "State report institution detail $13,638.50 plus $5,000 estimated transportation/personal.",
+    "sources": [
+      {
+        "url": "https://okhighered.org/wp-content/uploads/2026/08/Agenda-Item-28-c-3-Student-Cost-Report.pdf",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+  },
+  "school-057": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 22386,
+    "estimatedNetCost": 22386,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $22k/year, including living expenses, at Texas nonresident tuition. Before scholarships.",
+    "asOf": "2026-12-08",
+    "residency": "Texas nonresident",
+    "rationale": "Published out-of-district off-campus COA $20,676 plus ($181−$124) × 30 credits = $1,710 nonresident difference.",
+    "sources": [
+      {
+        "url": "https://mclennan.edu/financial-aid/coa.html",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mclennan.edu/tuition/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+  },
+  "school-058": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 19560,
+    "estimatedNetCost": 19560,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $20k/year, including living expenses, at Texas nonresident tuition. Before scholarships.",
+    "asOf": "2026-12-08",
+    "residency": "Texas nonresident",
+    "rationale": "Published full-time nonresident on-campus total $19,560; tuition/fees $8,400, housing/food $7,660, books $1,300, other $2,200.",
+    "sources": [
+      {
+        "url": "https://www.templecollege.edu/admissions/right-to-know/cost-of-attending.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+  },
+  "school-059": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 17884,
+    "estimatedNetCost": 17884,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $18k/year, including living expenses, at Texas nonresident tuition. Before scholarships.",
+    "asOf": "2026-12-08",
+    "residency": "Texas nonresident",
+    "rationale": "30 credits at $164 = $4,920; double room/19 meals $3,232 per semester = $6,464; estimated books $1,500 and transportation/personal $5,000.",
+    "sources": [
+      {
+        "url": "https://catalog.tvcc.edu/studentresources/payingforcollege/tuitionandcosts",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.tvcc.edu/enrollment-aid/housing-dining/housing-meal-costs.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+  },
+  "school-060": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 24771,
+    "estimatedNetCost": 24771,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $25k/year, including living expenses, at Texas nonresident tuition. Before scholarships.",
+    "asOf": "2026-12-08",
+    "residency": "Texas nonresident",
+    "rationale": "Published out-of-district on-campus budget $22,011 plus ($312−$220) × 30 = $2,760 nonresident differential.",
+    "sources": [
+      {
+        "url": "https://wc.edu/current-students/financial/cost-of-attendance.php",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wc.edu/paying-for-weatherford/tuition-and-fees.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+  },
+  "school-061": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 24176,
+    "estimatedNetCost": 24176,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $24k/year, including living expenses, at Kansas nonresident tuition. Before scholarships.",
+    "asOf": "2026-12-08",
+    "residency": "Kansas nonresident",
+    "rationale": "Published standard nonresident off-campus budget at 24 credits; Oklahoma does not qualify for metro rate.",
+    "sources": [
+      {
+        "url": "https://www.jccc.edu/admissions/financial-aid/coa.html",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.jccc.edu/admissions/tuition/rates.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+  },
+  "school-062": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 23859,
+    "estimatedNetCost": 23859,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $24k/year, including living expenses, at Iowa nonresident tuition. Before scholarships.",
+    "asOf": "2026-12-08",
+    "residency": "Iowa nonresident",
+    "rationale": "Published total $23,859: tuition/fees $7,500, housing/food $9,450, books $1,500, personal $3,078, travel $2,331.",
+    "sources": [
+      {
+        "url": "https://www.iwcc.edu/financial-aid/cost-of-attendance/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
   }
 }
