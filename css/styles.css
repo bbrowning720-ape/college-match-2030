@@ -55,3 +55,14 @@
 #school-notes{display:block;width:100%;resize:vertical;border:1px solid #d9e0dc;border-radius:10px;padding:10px;font:inherit;font-size:16px;background:#fff;color:#202b29}
 #notes-section small{display:block;margin:5px 0 15px}
 @media(max-width:380px){.section-nav{margin-inline:-10px}.fit-bar{width:64px;gap:2px}.fit-row summary{gap:6px}.fit-label{font-size:13px}}
+
+/* Local family reviewers and school requests */
+.family-toolbar{display:flex;gap:8px;justify-content:space-between;margin:10px 0}
+.family-toolbar button{min-height:44px;max-width:60%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.family-panel form{display:grid;gap:8px;margin:18px 0}
+.family-panel label{display:block;font-size:14px;font-weight:650;margin-top:8px}
+.family-panel input:not([type=file]),.family-panel textarea{width:100%;border:1px solid #d9e0dc;border-radius:10px;padding:12px;font:inherit;font-size:16px;background:#fff;color:#202b29}
+.family-panel input[type=file]{max-width:100%;font-size:13px;margin:10px 0}
+.family-panel #reviewer-list,.family-panel #request-history{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.family-panel .primary{min-height:44px}
+.family-panel [hidden]{display:none}
