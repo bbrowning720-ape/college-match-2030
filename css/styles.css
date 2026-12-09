@@ -29,3 +29,29 @@
 .filters select,.small,.reasons button{min-height:44px}
 @media(max-width:380px){main{padding-inline:10px}.inner{padding:15px}.vote-dock{margin-inline:-15px;margin-bottom:-15px;padding-inline:15px}.school-header{padding:14px}.school-logo{width:48px;height:48px;flex-basis:48px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}button:active{transform:none}}
+
+/* Release 1.3: compact student-first scorecard */
+.section-nav{position:sticky;top:0;z-index:10;display:grid;grid-template-columns:repeat(5,1fr);background:#f5f3ef;padding:calc(5px + env(safe-area-inset-top,0px)) 4px 5px;margin:-18px -16px 14px;box-shadow:0 2px 8px #233b3215}
+.section-nav button{border:0;background:transparent;border-radius:0;display:grid;justify-items:center;gap:4px;padding:8px 2px;font-size:12px;min-height:49px}
+.section-nav button[aria-current=true]{box-shadow:inset 0 -3px #467c6b;color:#234d41;font-weight:750}
+.section-nav svg,.fit-row svg{width:23px;height:23px;color:#355e45;flex-shrink:0}
+.school-header,.media-tabs,#fit-section,#cost-section,#notes-section,#overview-section{scroll-margin-top:90px}
+.snapshot{margin:4px 0 18px}
+.snapshot>h3{font-size:20px;letter-spacing:-.02em;margin:0 0 10px}
+.fit-row{border-bottom:1px solid #e6e9e4;padding:9px 0}
+.fit-row summary{display:flex;align-items:center;gap:8px;list-style:none;min-height:44px;cursor:pointer}
+.fit-row summary::-webkit-details-marker{display:none}
+.fit-label{flex:1;min-width:0;font-size:14px;font-weight:650;line-height:1.25}
+.fit-label small{display:block;font-size:11px;color:#66736e;font-weight:400;margin-top:3px;overflow-wrap:anywhere}
+.fit-score{font-size:14px;min-width:29px;text-align:right;font-variant-numeric:tabular-nums}
+.fit-bar{display:flex;gap:3px;width:85px;flex:none}
+.fit-bar i{flex:1;height:13px;border-radius:3px;background:#dce2dc}
+.fit-bar i.filled{background:#527b43}
+.fit-row>p{font-size:13px;color:#53665b;padding-left:31px}
+.fit-hint{font-size:12px;color:#53665b;background:#eef2eb;padding:9px;border-radius:8px;margin-top:12px}
+.dollars{color:#356c5a;white-space:nowrap}
+.school-tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.school-tags span{background:#eef2eb;border-radius:20px;padding:5px 9px;font-size:12px}
+#school-notes{display:block;width:100%;resize:vertical;border:1px solid #d9e0dc;border-radius:10px;padding:10px;font:inherit;font-size:16px;background:#fff;color:#202b29}
+#notes-section small{display:block;margin:5px 0 15px}
+@media(max-width:380px){.section-nav{margin-inline:-10px}.fit-bar{width:64px;gap:2px}.fit-row summary{gap:6px}.fit-label{font-size:13px}}
