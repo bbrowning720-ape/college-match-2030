@@ -159,3 +159,6 @@ body.reviewing .vote-dock .nav #prev{background:#fff;color:#17151b}
 #filter-toggle svg circle{fill:#fff}
 .quick-votes #filter-toggle[aria-expanded=true] svg circle{fill:#eee8f8}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid #8969c4;outline-offset:2px}
+
+/* v1.7.1: prevent double-tap zoom on controls while retaining pinch zoom. */
+button, .vote-dock, .quick-votes, .main-menu summary, .media-tabs button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
