@@ -1,1 +1,8 @@
-{}
+{
+  "school-001": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Reached the NCAA tournament in all three recent seasons, including the 2024 College World Series and 2026 Super Regional.",
+    "asOf": "2026-12-08"
+  }
+}
