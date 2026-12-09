@@ -1,1 +1,136 @@
-{}
+{
+  "school-001": {
+    "score": 5,
+    "confidence": "moderate",
+    "minutes": 95,
+    "miles": 82,
+    "summary": "About 1 hr 35 min to the campus city from Bixby (82 mi).",
+    "asOf": "2026-12-08",
+    "origin": "Bixby, OK",
+    "destination": "Stillwater, OK",
+    "endpointType": "city-to-city proxy",
+    "sources": [
+      {
+        "url": "https://www.travelmath.com/driving-time/from/Bixby%2C%2BOK/to/Stillwater%2C%2BOK",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.travelmath.com/drive-distance/from/Bixby%2C%2BOK/to/Stillwater%2C%2BOK",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Exact campus endpoint; route may vary."
+  },
+  "school-002": {
+    "score": 4,
+    "confidence": "moderate",
+    "minutes": 125,
+    "miles": 122,
+    "summary": "About 2 hr 5 min to the campus city from Bixby (122 mi).",
+    "asOf": "2026-12-08",
+    "origin": "Bixby, OK",
+    "destination": "Fayetteville, AR",
+    "endpointType": "city-to-city proxy",
+    "sources": [
+      {
+        "url": "https://www.trippy.com/drive/Bixby-to-Fayetteville-AR",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Exact campus endpoint; route may vary."
+  },
+  "school-004": {
+    "score": 4,
+    "confidence": "moderate",
+    "minutes": 122,
+    "miles": 129,
+    "summary": "About 2 hr 2 min to the campus city from Bixby (129 mi).",
+    "asOf": "2026-12-08",
+    "origin": "Bixby, OK",
+    "destination": "Norman, OK",
+    "endpointType": "city-to-city proxy",
+    "sources": [
+      {
+        "url": "https://www.mapsof.net/distance/from/bixby",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Exact campus endpoint; route may vary."
+  },
+  "school-006": {
+    "score": 1,
+    "confidence": "moderate",
+    "minutes": 425,
+    "miles": 404,
+    "summary": "About 7 hr 5 min to the campus city from Bixby (404 mi).",
+    "asOf": "2026-12-08",
+    "origin": "Bixby, OK",
+    "destination": "Lincoln, NE",
+    "endpointType": "city-to-city proxy",
+    "sources": [
+      {
+        "url": "https://www.travelmath.com/driving-time/from/Bixby%2C%2BOK/to/Lincoln%2C%2BNE",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.travelmath.com/drive-distance/from/Bixby%2C%2BOK/to/Lincoln%2C%2BNE",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Exact campus endpoint; route may vary."
+  },
+  "school-008": {
+    "score": 2,
+    "confidence": "moderate",
+    "minutes": 400,
+    "miles": 459,
+    "summary": "About 6 hr 40 min to the campus city from Bixby (459 mi).",
+    "asOf": "2026-12-08",
+    "origin": "Bixby, OK",
+    "destination": "Lubbock, TX",
+    "endpointType": "city-to-city proxy",
+    "sources": [
+      {
+        "url": "https://check-distance.com/route/bixby-ok/lubbock-tx",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Exact campus endpoint; route may vary."
+  },
+  "school-014": {
+    "score": 4,
+    "confidence": "moderate",
+    "minutes": 181,
+    "miles": 198,
+    "summary": "About 3 hr 1 min to the campus city from Bixby (198 mi).",
+    "asOf": "2026-12-08",
+    "origin": "Bixby, OK",
+    "destination": "Wichita, KS",
+    "endpointType": "city-to-city proxy",
+    "sources": [
+      {
+        "url": "https://www.travelmath.com/from/Bixby%2C%2BOK/to/Wichita%2C%2BKS",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Exact campus endpoint; route may vary."
+  },
+  "school-015": {
+    "score": 5,
+    "confidence": "moderate",
+    "minutes": 29,
+    "miles": 23,
+    "summary": "About 29 min to the campus city from Bixby (23 mi).",
+    "asOf": "2026-12-08",
+    "origin": "Bixby, OK",
+    "destination": "Tulsa, OK",
+    "endpointType": "city-to-city proxy",
+    "sources": [
+      {
+        "url": "https://www.travelmath.com/cities-on-the-way/from/Bixby%2C%2BOK/to/Tulsa%2C%2BOK",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "missing": "Exact campus endpoint; route may vary."
+  }
+}
