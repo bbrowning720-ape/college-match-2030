@@ -82,5 +82,65 @@
     "confidence": "moderate",
     "summary": "Science classes and a pre-vet course guide aligned with Kansas State’s veterinary requirements.",
     "asOf": "2026-12-08"
+  },
+  "school-016": {
+    "score": 3,
+    "confidence": "high",
+    "summary": "Biology with a pre-vet concentration and an advisor who helps plan courses for veterinary school.",
+    "asOf": "2026-12-08"
+  },
+  "school-017": {
+    "score": 3,
+    "confidence": "high",
+    "summary": "Pre-vet advising and a club that connects students with animal experience.",
+    "asOf": "2026-12-08"
+  },
+  "school-018": {
+    "score": 5,
+    "confidence": "high",
+    "summary": "Animal science, livestock and wildlife experience, plus a special pathway to Texas A&M’s vet school.",
+    "asOf": "2026-12-08"
+  },
+  "school-019": {
+    "score": 5,
+    "confidence": "high",
+    "summary": "Animal science degree with pre-vet classes, faculty advising and direct work with animals at Gibbs Ranch.",
+    "asOf": "2026-12-08"
+  },
+  "school-020": {
+    "score": 4,
+    "confidence": "high",
+    "summary": "Animal science with pre-vet courses, animal handling, internships and opportunities to assist with veterinary procedures.",
+    "asOf": "2026-12-08"
+  },
+  "school-021": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Animal science or chemistry coursework can prepare you for veterinary school.",
+    "asOf": "2026-12-08"
+  },
+  "school-022": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Choose animal science or zoology and work with a health professions advisor on vet school preparation.",
+    "asOf": "2026-12-08"
+  },
+  "school-023": {
+    "score": 4,
+    "confidence": "high",
+    "summary": "Pre-vet track with a 300-hour animal care internship and clinical training facilities.",
+    "asOf": "2026-12-08"
+  },
+  "school-025": {
+    "score": 4,
+    "confidence": "high",
+    "summary": "Animal science pre-vet concentration with hands-on labs using university-owned animals.",
+    "asOf": "2026-12-08"
+  },
+  "school-027": {
+    "score": 4,
+    "confidence": "high",
+    "summary": "Animal science pre-vet major or minor, hands-on animal experience and a pre-vet society.",
+    "asOf": "2026-12-08"
   }
 }
