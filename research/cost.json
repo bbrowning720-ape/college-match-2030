@@ -614,5 +614,405 @@
     ],
     "rationale": "Older published nonresident on-campus COA; current rate and merit eligibility not verified.",
     "missing": "2030 rates and individual awards not guaranteed."
+  },
+  "school-029": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 31208,
+    "estimatedNetCost": 31208,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $31k/year for screening. Nonresident direct costs $26,208 plus $5,000 estimated indirect costs.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://tennessee.edu/wp-content/uploads/2026/10/Meeting-Book-FA-Committee-October-2026.pdf",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Nonresident direct costs $26,208 plus $5,000 estimated indirect costs.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-032": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 33200,
+    "estimatedNetCost": 24442,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $24k/year for screening. Lion Pride rate includes Oklahoma residents; published resident COA.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.mssu.edu/student-affairs/financial-aid/estimated-cost-attendance.php",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.mssu.edu/student-affairs/bursar/lion-pride-tuition.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Lion Pride rate includes Oklahoma residents; published resident COA.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-033": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 25518,
+    "estimatedNetCost": 25518,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $26k/year for screening. Gorilla Advantage applies to Oklahoma; published $20,518 direct/books plus $5,000 estimated personal/transportation.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://pittstate.org/admission/tuition-and-costs.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Gorilla Advantage applies to Oklahoma; published $20,518 direct/books plus $5,000 estimated personal/transportation.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-034": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 22000,
+    "estimatedNetCost": 22000,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $22k/year for screening. Rounded Oklahoma regional university proxy: state average $18,337 direct/books plus $3,663 indirect; institution-specific total not verified.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.okcollegestart.org/Financial_Aid_Planning/Financial_Aid_101/how_much_does_college_cost.aspx",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Rounded Oklahoma regional university proxy: state average $18,337 direct/books plus $3,663 indirect; institution-specific total not verified.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-035": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 29800,
+    "estimatedNetCost": 23770,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $24k/year for screening. Published $18,770 resident direct costs plus $5,000 estimated indirect/books; Oklahoma on-campus waiver saves $6,030.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.saumag.edu/admissions/why-sau/cost-and-scholarships/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.saumag.edu/admissions/about/tuition-and-fees/out-of-state-tuition-waivers/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published $18,770 resident direct costs plus $5,000 estimated indirect/books; Oklahoma on-campus waiver saves $6,030.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-036": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 34642,
+    "estimatedNetCost": 26692,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $27k/year for screening. Published $21,692 resident direct costs plus $5,000 estimated indirect/books; Oklahoma 2.0 GPA waiver, estimated $7,950 tuition differential at 30 credits.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.saumag.edu/admissions/why-sau/cost-and-scholarships/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.atu.edu/admissions/outofstate.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published $21,692 resident direct costs plus $5,000 estimated indirect/books; Oklahoma 2.0 GPA waiver, estimated $7,950 tuition differential at 30 credits.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-037": {
+    "score": 2,
+    "confidence": "moderate",
+    "annualCost": 44000,
+    "estimatedNetCost": 36000,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $36k/year for screening. Published $39,000 direct cost plus $5,000 estimated indirect/books; $8,000 automatic merit at 3.5 GPA under 2027–28 policy.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.oc.edu/admissions/financial-services/cost-details",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.oc.edu/admissions/financial-services/scholarships",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published $39,000 direct cost plus $5,000 estimated indirect/books; $8,000 automatic merit at 3.5 GPA under 2027–28 policy.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-038": {
+    "score": 2,
+    "confidence": "moderate",
+    "annualCost": 54650,
+    "estimatedNetCost": 37650,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $38k/year for screening. Published tuition/fees $38,830 plus on-campus indirect $15,820; GPA 3.7 award $17,000, GPA 3.75+ award $20,000 yields $34,650.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.okbu.edu/financial-aid/cost-of-attendance",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.okbu.edu/financial-aid/freshmen-scholarships",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published tuition/fees $38,830 plus on-campus indirect $15,820; GPA 3.7 award $17,000, GPA 3.75+ award $20,000 yields $34,650.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-039": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 25736,
+    "estimatedNetCost": 25736,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $26k/year for screening. Published Oklahoma resident on-campus COA.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://offices.nsuok.edu/financialaid/CostofAttendance.aspx",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published Oklahoma resident on-campus COA.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-040": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 38960,
+    "estimatedNetCost": 29960,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $30k/year for screening. Bearcat Advantage automatic full nonresident waiver at GPA 2.75; no additional merit assumed.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://nwmissouri.edu/finaid/cost/freshmen.htm",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.nwmissouri.edu/finaid/aid/scholarships/freshman.htm",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Bearcat Advantage automatic full nonresident waiver at GPA 2.75; no additional merit assumed.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-041": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 42800,
+    "estimatedNetCost": 29200,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $29k/year for screening. Rounded estimate from published border-state tuition $11,522, housing/food $11,101, books $1,600 plus $5,000 indirect; ordinary nonresident tuition $25,098. Border eligibility assumed for Oklahoma.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.wtamu.edu/student-support/financial-aid/financial-cost-of-attending.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Rounded estimate from published border-state tuition $11,522, housing/food $11,101, books $1,600 plus $5,000 indirect; ordinary nonresident tuition $25,098. Border eligibility assumed for Oklahoma.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-042": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 34962,
+    "estimatedNetCost": 21900,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $22k/year for screening. Regional tuition scenario $16,900.20 direct/books plus $5,000 indirect; Oklahoma eligibility needs confirmation from regional map.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.fhsu.edu/admissions/tuition/costofattendance",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Regional tuition scenario $16,900.20 direct/books plus $5,000 indirect; Oklahoma eligibility needs confirmation from regional map.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-043": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 32472,
+    "estimatedNetCost": 24076,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $24k/year for screening. Published two-semester resident budget; contiguous US resident-equivalent policy.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.emporia.edu/financial-aid/financial-information-consumers/cost-attendance/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://wagtail.emporia.edu/documents/4362/2026-2027_Comprehensive_Fee_Schedule.pdf",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published two-semester resident budget; contiguous US resident-equivalent policy.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-044": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 26071,
+    "estimatedNetCost": 26071,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $26k/year for screening. Published 2026–27 undergraduate budget; equal undergraduate tuition regardless of state.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://pubweb2-prod.washburn.edu/admissions/paying-for-college/financial-aid/cost-of-attendance.html",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.washburn.edu/student-life/business-office/tuition-fees.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published 2026–27 undergraduate budget; equal undergraduate tuition regardless of state.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-045": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 27098,
+    "estimatedNetCost": 27098,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $27k/year for screening. Published Oklahoma resident on-campus budget; year not explicitly shown on page.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.cameron.edu/financial_aid/understanding-your-financial-aid/cost-of-attendance/undergrad-resident-on-campus",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published Oklahoma resident on-campus budget; year not explicitly shown on page.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-046": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 41380,
+    "estimatedNetCost": 26540,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $27k/year for screening. Rounded 2026–27 COA from tuition and housing plus estimated other costs; $2,000 merit at GPA 3.25 plus $12,840 tuition waiver scenario, waiver subject to approval.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.angelo.edu/admissions-and-aid/paying-for-college/tuition-and-fees/costs-of-attendance.php",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.angelo.edu/admissions-and-aid/paying-for-college/scholarships/asu-distinguished/first-time/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.angelo.edu/admissions-and-aid/paying-for-college/tuition-and-fees/documents-forms-and-waivers/in-state-tuition-waiver.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Rounded 2026–27 COA from tuition and housing plus estimated other costs; $2,000 merit at GPA 3.25 plus $12,840 tuition waiver scenario, waiver subject to approval.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-047": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 24864,
+    "estimatedNetCost": 24864,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $25k/year for screening. Published on-campus annual sample budget; resident assumed.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.sscok.edu/FinAid%20ShoppingSheet/index.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published on-campus annual sample budget; resident assumed.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-048": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 22744,
+    "estimatedNetCost": 22744,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $23k/year for screening. Estimated nonresident cost: published in-district COA $19,444 plus $3,300 tuition difference at 30 credits.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.grayson.edu/FinancialAid/tuition-and-costs.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Estimated nonresident cost: published in-district COA $19,444 plus $3,300 tuition difference at 30 credits.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-049": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 19912,
+    "estimatedNetCost": 19912,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $20k/year for screening. Published nonresident on-campus COA.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://parisjc.edu/fin-aid/coa.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published nonresident on-campus COA.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+  },
+  "school-050": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 23326,
+    "estimatedNetCost": 23326,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $23k/year for screening. Published out-of-state annual on-campus COA.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://acquia.butlercc.edu/getting-started/cost-financial-aid/cost-of-attendance",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published out-of-state annual on-campus COA.",
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
   }
 }
