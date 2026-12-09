@@ -1,1 +1,91 @@
-{}
+{
+  "school-001": {
+    "score": 5,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://go.okstate.edu/undergraduate-academics/majors/pre-vet",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://go.okstate.edu/undergraduate-academics/majors/animal-science",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Dedicated advising and prerequisite-aligned animal science option; 15 farms and research facilities across 13,000 acres; undergraduate research and conditional 3+1 pathway. Meets all three level-5 criteria.",
+    "missing": "Individual admission outcomes and future program availability not assessed."
+  },
+  "school-002": {
+    "score": 4,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://catalog.uark.edu/undergraduatecatalog/collegesandschools/dalebumperscollegeofagriculturalfoodandlifesciences/animalscienceansc/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://animal-science.uark.edu/programs/undergraduate.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "2026–27 catalog: 120-hour BSA; 21-hour pre-professional requirements, including biochemistry, organic chemistry, physics and animal management electives. Relevant student clubs and judging teams documented; specialized advising and substantial direct veterinary opportunities not established.",
+    "missing": "Individual admission outcomes and future program availability not assessed."
+  },
+  "school-003": {
+    "score": 5,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://medopp.missouri.edu/pre-veterinary-medicine/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://majors.missouri.edu/pre-veterinary-medicine/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cafnr.missouri.edu/divisions/animal-sciences/experiential-learning/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cvm.missouri.edu/doctor-of-veterinary-medicine-program/preparation-as-an-undergraduate/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "MedOpp advising and course planning; animal science internships, equine teaching facility, research for credit. Veterinary college does not grant general preference to its own undergraduates; specific scholars programs are exceptions.",
+    "missing": "Individual admission outcomes and future program availability not assessed."
+  },
+  "school-004": {
+    "score": 3,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://ou.edu/admissions/academics/veterinary-medicine",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.ou.edu/cas/biological-sciences/academics/undergraduate",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Documented pre-vet course plan, two full-time advisers as described by admissions, pre-vet club; animal nutrition correspondence through OSU; no dedicated pre-vet degree or verified substantial hands-on program.",
+    "missing": "Individual admission outcomes and future program availability not assessed."
+  },
+  "school-005": {
+    "score": 3,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://prehealth.ku.edu/veterinary",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Pre-health veterinary advising, pre-admission coursework planning guide, Pre-Veterinary Society, guidance on shadowing and animal experience. No verified institutional hands-on animal program in evidence reviewed.",
+    "missing": "Individual admission outcomes and future program availability not assessed."
+  }
+}
