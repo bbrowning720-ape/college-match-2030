@@ -1,0 +1,187 @@
+{
+  "school-001": {
+    "site": "https://go.okstate.edu/",
+    "map": "https://go.okstate.edu/maps",
+    "tour": "https://go.okstate.edu/admissions/visit/virtual-events",
+    "places": [
+      "Stout Hall",
+      "Student Union dining",
+      "Animal Science Building",
+      "Cowgirl Stadium"
+    ],
+    "housing": [
+      "Stout Hall has shared bedrooms and bathrooms down the hall. Most first-year students have a live-on-campus requirement.",
+      "See Stout Hall rooms",
+      "https://reslife.okstate.edu/housing-options/halls/stout-hall"
+    ],
+    "study": [
+      "Pre-vet is an advising path you can pair with Animal Science. OSU offers hands-on classes at its teaching farms and research facilities.",
+      "Explore Animal Science",
+      "https://go.okstate.edu/undergraduate-academics/majors/animal-science"
+    ],
+    "softball": [
+      "First baseman Karli Godwin and second baseman Rosie Davis were both national Freshman of the Year finalists in 2024. That gives you two young infielders to look up.",
+      "See the 2024 Cowgirl roster",
+      "https://okstate.com/sports/softball/roster/2024"
+    ],
+    "life": [
+      "Check the Stillwater calendar for student events, arts programs, and things to do at the Botanic Garden.",
+      "Browse Stillwater events",
+      "https://events.okstate.edu/"
+    ],
+    "cost": [
+      "Oklahoma residents can use OSU’s net price calculator to see a personalized estimate after aid.",
+      "Try the net price calculator",
+      "https://orange.okstate.edu/register/net-price-calculator"
+    ],
+    "question": "Which Animal Science classes would get me working with animals in my first year?"
+  },
+  "school-002": {
+    "site": "https://www.uark.edu/",
+    "map": "https://campusmaps.uark.edu/",
+    "tour": "https://www.uark.edu/about/explore.php",
+    "places": [
+      "Maple Hill East",
+      "Fulbright Dining",
+      "Tyson Poultry Science Building",
+      "Bogle Park"
+    ],
+    "housing": [
+      "Maple Hill East has study rooms and lounge space. Most unmarried first-year students under 21 live on campus, with some exceptions.",
+      "See Maple Hill East",
+      "https://housing.uark.edu/halls/maple-hill-east.php"
+    ],
+    "study": [
+      "Animal Science has a pre-professional science concentration for students interested in vet school. The department also lists hands-on equine courses.",
+      "See the Animal Science degree plan",
+      "https://catalog.uark.edu/undergraduatecatalog/collegesandschools/dalebumperscollegeofagriculturalfoodandlifesciences/animalscienceansc/"
+    ],
+    "softball": [
+      "Ella McDowell started every game as a freshman, mostly at third base. Bogle Park is where Arkansas plays its home games.",
+      "Read Ella McDowell’s bio",
+      "https://arkansasrazorbacks.com/roster/ellamcdowell/"
+    ],
+    "life": [
+      "Look through the campus calendar for events or see what University Recreation offers when you want to get active.",
+      "Browse Fayetteville campus events",
+      "https://calendars.uark.edu/"
+    ],
+    "cost": [
+      "The New Arkansan award can cover part of the difference between resident and nonresident tuition for qualifying Oklahoma freshmen. The award level depends on GPA.",
+      "Check New Arkansan award eligibility",
+      "https://scholarships.uark.edu/nrta/"
+    ],
+    "question": "What would an Animal Science lab and an afternoon practice look like on the same day?"
+  },
+  "school-016": {
+    "site": "https://uca.edu/",
+    "map": "https://uca.edu/actm/files/2023/02/Campus-Map-Color.pdf",
+    "tour": "https://admissions.uca.edu/portal/tour",
+    "places": [
+      "Conway Hall",
+      "Christian Cafeteria",
+      "Lewis Science Center",
+      "Jeff Farris Softball Complex"
+    ],
+    "housing": [
+      "Conway Hall is one first-year option. UCA generally requires eligible freshmen to live in a residence hall for two semesters.",
+      "See Conway Hall",
+      "https://uca.edu/housing/conway/"
+    ],
+    "study": [
+      "Many pre-vet students at UCA study Biology with a pre-veterinary concentration. The department also has a Pre-Vet Club.",
+      "See the pre-vet pathway",
+      "https://uca.edu/biology/pre-veterinary/"
+    ],
+    "softball": [
+      "Edmond infielder LJ Smith went from 46 starts and a .219 batting average as a freshman to 57 starts and .281 as a sophomore.",
+      "See LJ Smith’s season-by-season bio",
+      "https://ucasports.com/sports/softball/roster/lj-smith/11273"
+    ],
+    "life": [
+      "The student-run Activities Board plans events. Campus Life also lists student groups and ways to get involved.",
+      "See what students organize",
+      "https://uca.edu/student-life/"
+    ],
+    "cost": [
+      "UCA lists a nonresident tuition scholarship for eligible students in campus housing. Entering freshmen need at least a 2.5 high school GPA for that housing-based option.",
+      "Read the tuition waiver rules",
+      "https://uca.edu/studentaccounts/fee-waivers/"
+    ],
+    "question": "What helped young infielders at UCA earn more starts in their second season?"
+  },
+  "school-031": {
+    "site": "https://www.uco.edu/",
+    "map": "https://www.uco.edu/about/locations/maps",
+    "tour": "https://www.uco.edu/admissions/visit/",
+    "places": [
+      "University Suites",
+      "Ayers Kitchen",
+      "Betz STEM Research and Learning Center",
+      "Gerry Pinkston Stadium"
+    ],
+    "housing": [
+      "Campus housing is optional. University Suites is one option if you want to live on campus, and you can keep commuting in the picture.",
+      "See University Suites",
+      "https://uco.edu/students/housing-dining/housing/suites"
+    ],
+    "study": [
+      "Biology is one degree to explore. The Pre-Vet and Animal Welfare Club lists local shelter volunteering among its activities.",
+      "Explore the Pre-Vet and Animal Welfare Club",
+      "https://ucore.uco.edu/p.a.w./home/"
+    ],
+    "softball": [
+      "Shortstop Emily Deramus earned MIAA Freshman of the Year. The conference honors archive shows which Bronchos earned recognition each season.",
+      "See UCO’s all-conference players",
+      "https://bronchosports.com/sports/2017/7/17/all-conference-players.aspx"
+    ],
+    "life": [
+      "The campus calendar is a place to look for things to do between classes. Student groups are listed separately on the UCO involvement site.",
+      "Browse Edmond campus events",
+      "https://calendar.uco.edu/"
+    ],
+    "cost": [
+      "UCO’s cost page shows its student budget by living arrangement. Compare living on campus with living at home or off campus.",
+      "Compare published student budgets",
+      "https://sites.uco.edu/admissions/aid/cost"
+    ],
+    "question": "If I commuted, where would I go to study or hang out between class and practice?"
+  },
+  "school-048": {
+    "site": "https://www.grayson.edu/",
+    "map": "https://www.grayson.edu/campuses/main-campus.html",
+    "tour": "https://www.grayson.edu/virtual-tour.html",
+    "places": [
+      "Jones Hall",
+      "Life Center dining",
+      "Science Building",
+      "Softball Field"
+    ],
+    "housing": [
+      "Jones Hall has suites for one, two, or four students. The housing page has layouts so you can see how the rooms are set up.",
+      "See Jones Hall and its layouts",
+      "https://www.grayson.edu/campus-life/residence-life/jones-hall.html"
+    ],
+    "study": [
+      "The Agricultural Science associate degree is designed for students who plan to continue at a four-year school. Which courses transfer depends on where you want to go.",
+      "See the Agricultural Science transfer guide",
+      "https://www.grayson.edu/pathways/agricultural-sciences/files/ag_sciences_transfer_guide.pdf"
+    ],
+    "softball": [
+      "Infielder and catcher Sophie Jenkins went from Grayson to Troy. Pitcher Riley Mays moved on to North Texas. Their paths show two examples of moving from junior college to Division I.",
+      "Read Sophie Jenkins’s Troy bio",
+      "https://troytrojans.com/sports/softball/roster/sophie-jenkins/12286"
+    ],
+    "life": [
+      "The Life Center is where you’ll find dining and Student Life. Look at its activities page for recreation and events on the Denison campus.",
+      "See Grayson’s activities and recreation",
+      "https://www.grayson.edu/campus-life/student-life/activities-and-recreation.html"
+    ],
+    "cost": [
+      "Grayson publishes tuition by residency and separate estimates for housing and other costs. Check the nonresident rate when comparing from Oklahoma.",
+      "See tuition and student budgets",
+      "https://www.grayson.edu/FinancialAid/tuition-and-costs.html"
+    ],
+    "question": "If I want to study animal science at a four-year school, what should I take in my first two semesters?"
+  }
+}

@@ -227,3 +227,34 @@ button, .vote-dock, .quick-votes, .main-menu summary, .media-tabs button{touch-a
   text-align: center;
   font-size: 14px;
 }
+
+/* School exploration and voting */
+.school-logo{background:transparent}
+.quick-votes{background:#e7def4;border-top-color:#d6c6ea}
+.quick-votes [data-v][aria-pressed=false]{background:#fff;border:1px solid #d2c1e8}
+.explore-entry{display:block;margin:13px 0 19px;font-weight:750}
+.explore-page{max-width:620px}
+.explore-back{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.explore-heading{padding:4px 0 15px}
+.explore-heading h1{font-size:clamp(26px,6vw,36px);line-height:1.12}
+.explore-heading p{margin:5px 0}
+.explore-heading a,.explore-panel a{font-size:14px;font-weight:700}
+.explore-photo{margin:0 0 14px}
+.explore-photo img{width:100%;height:clamp(150px,38vw,225px);object-fit:cover;display:block;border-radius:14px}
+.explore-photo figcaption{display:flex;flex-wrap:wrap;gap:4px 13px;justify-content:space-between;align-items:baseline;padding:5px 2px 0;font-size:12px;color:#625e69}
+.explore-photo summary{cursor:pointer}
+.explore-photo figcaption a{font-size:12px}
+.explore-panel,.explore-question{background:#fff;border:1px solid #e5e2e9;border-radius:14px;padding:15px 16px;margin:0 0 10px}
+.explore-panel h2,.explore-question h2{font-size:18px;line-height:1.25;margin:0 0 5px}
+.explore-panel p,.explore-question p{margin:0 0 8px;font-size:15px}
+.explore-map{background:#f4effa;border-color:#dfd3ee}
+.explore-stops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin:11px 0}
+.explore-stops li{display:grid;align-content:start;gap:3px;background:#fff;border-radius:9px;padding:8px 9px;font-size:14px;overflow-wrap:anywhere}
+.explore-stops strong{font-size:12px;color:#625e69}
+.explore-map-links{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px}
+.explore-map-links a{display:inline-flex;align-items:center;min-height:44px}
+.explore-primary{background:#563481;color:#fff;border-radius:8px;padding:0 12px;text-decoration:none}
+.explore-primary:hover,.explore-primary:focus-visible{color:#fff;text-decoration:underline}
+.explore-question{background:#f7f4fb;border-color:#ded2ec}
+.explore-question p{margin-bottom:0}
+@media(max-width:360px){.explore-stops{gap:6px}.explore-panel,.explore-question{padding:13px}}
