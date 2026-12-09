@@ -233,7 +233,44 @@ button, .vote-dock, .quick-votes, .main-menu summary, .media-tabs button{touch-a
 .quick-votes #star{background:#fff;border:1px solid #000;color:#000}
 .quick-votes #star svg{fill:#fff;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
 .quick-votes #star[aria-pressed=true] svg{fill:#7c51b6}
-.explore-entry{display:block;margin:13px 0 19px;font-weight:750}
+.explore-entry{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  min-height:52px;
+  margin:13px 0 19px;
+  padding:8px 13px 8px 10px;
+  border:1px solid #e2d8ed;
+  border-radius:12px;
+  background:#faf8fd;
+  color:#3e285f;
+  font-size:15px;
+  font-weight:700;
+  text-decoration:none;
+  touch-action:manipulation;
+}
+.explore-entry-icon{
+  display:grid;
+  place-items:center;
+  flex:0 0 32px;
+  height:32px;
+  border-radius:50%;
+  background:var(--lavender-soft);
+  color:var(--accent);
+}
+.explore-entry-icon svg,.explore-entry-arrow{
+  width:19px;
+  height:19px;
+}
+.explore-entry-arrow{
+  flex:none;
+  margin-inline-start:auto;
+  color:var(--accent);
+}
+.explore-entry:hover,.explore-entry:active{
+  background:var(--lavender-soft);
+  border-color:#c9b5ed;
+}
 .explore-page{max-width:620px}
 .explore-back{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
 .explore-heading{padding:4px 0 15px}
