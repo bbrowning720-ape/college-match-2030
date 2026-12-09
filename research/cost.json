@@ -24,22 +24,48 @@
     ]
   },
   "school-002": {
-    "score": 1,
+    "score": 2,
     "confidence": "moderate",
     "annualCost": 56256,
     "academicYear": "2026–27",
-    "summary": "Published annual cost $56,256 (nonresident tuition, before aid).",
+    "summary": "About $36–38k/year with qualifying Oklahoma-resident tuition award (3.6–3.8+ GPA); $56,256 without aid.",
     "asOf": "2026-12-08",
-    "residency": "nonresident",
+    "residency": "Oklahoma nonresident; eligible state for NRTA",
     "housing": "On campus or published combined dorm/off-campus budget",
-    "aidAssumption": 0,
+    "aidAssumption": "Conditional automatic NRTA at 3.60 GPA for screening; not guaranteed in 2030.",
     "sources": [
       {
-        "url": "https://finaid.uark.edu/cost-of-attendance.php",
+        "url": "https://scholarships.uark.edu/nrta/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://catalog.uark.edu/undergraduatecatalog/feeandcosts/estimatedexpenses/",
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "Merit and regional waiver eligibility not yet evaluated."
+    "missing": "2030 award policy and final eligibility not yet known.",
+    "estimatedNetCost": 38441.6,
+    "residentCost": 33988,
+    "residentTuition": 8336,
+    "nonresidentTuition": 30604,
+    "scenarios": [
+      {
+        "minimumGPA": 3.2,
+        "waiverPercent": 70,
+        "annualCost": 40668.4
+      },
+      {
+        "minimumGPA": 3.6,
+        "waiverPercent": 80,
+        "annualCost": 38441.6
+      },
+      {
+        "minimumGPA": 3.8,
+        "waiverPercent": 90,
+        "annualCost": 36214.8
+      }
+    ],
+    "renewal": "24 credits annually and cumulative GPA 2.75+"
   },
   "school-004": {
     "score": 2,
