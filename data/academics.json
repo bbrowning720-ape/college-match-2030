@@ -1,1 +1,32 @@
-{}
+{
+  "school-001": {
+    "score": 5,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "summary": "Dedicated pre-vet advising, animal science and hands-on research opportunities."
+  },
+  "school-002": {
+    "score": 4,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "summary": "Animal science degree with courses designed to prepare you for vet school."
+  },
+  "school-003": {
+    "score": 5,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "summary": "Pre-vet advising, animal internships and research opportunities."
+  },
+  "school-004": {
+    "score": 3,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "summary": "Pre-vet course planning and advising; some animal science coursework may be taken elsewhere."
+  },
+  "school-005": {
+    "score": 3,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "summary": "Pre-vet advising and a student club, with guidance on finding animal experience."
+  }
+}
