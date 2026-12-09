@@ -1,6 +1,6 @@
 {
   "school-001": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "asOf": "2026-12-08",
     "academicYear": "2026–27",
@@ -21,10 +21,11 @@
         "url": "https://go.okstate.edu/scholarships-financial-aid/cost-of-attendance/undergraduate-cost/in-state-cost/in-state-on-campus",
         "accessed": "2026-12-08"
       }
-    ]
+    ],
+    "costBandVersion": "2"
   },
   "school-002": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 56256,
     "academicYear": "2026–27",
@@ -65,10 +66,11 @@
         "annualCost": 36214.8
       }
     ],
-    "renewal": "24 credits annually and cumulative GPA 2.75+"
+    "renewal": "24 credits annually and cumulative GPA 2.75+",
+    "costBandVersion": "2"
   },
   "school-004": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 40145,
     "academicYear": "2026–27",
@@ -83,10 +85,11 @@
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "Merit and regional waiver eligibility not yet evaluated."
+    "missing": "Merit and regional waiver eligibility not yet evaluated.",
+    "costBandVersion": "2"
   },
   "school-013": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 39736,
     "academicYear": "2026–27",
@@ -101,10 +104,11 @@
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "Merit and regional waiver eligibility not yet evaluated."
+    "missing": "Merit and regional waiver eligibility not yet evaluated.",
+    "costBandVersion": "2"
   },
   "school-018": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 40956,
     "academicYear": "2026–27",
@@ -119,10 +123,11 @@
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "Merit and regional waiver eligibility not yet evaluated."
+    "missing": "Merit and regional waiver eligibility not yet evaluated.",
+    "costBandVersion": "2"
   },
   "school-031": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 33466,
     "academicYear": "2026–27",
@@ -137,10 +142,11 @@
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "Merit and regional waiver eligibility not yet evaluated."
+    "missing": "Merit and regional waiver eligibility not yet evaluated.",
+    "costBandVersion": "2"
   },
   "school-005": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 53660,
     "estimatedNetCost": 41660,
@@ -158,10 +164,11 @@
       }
     ],
     "rationale": "Nonresident on-campus total calculated from resident total 33725 plus tuition differential 31779-11844. At 3.70 GPA assume 12000 award conditional on timely application; 3.85 earns 14000, 3.95 earns 16000.",
-    "missing": "2030 costs and award policies may differ."
+    "missing": "2030 costs and award policies may differ.",
+    "costBandVersion": "2"
   },
   "school-006": {
-    "score": 1,
+    "score": 2,
     "confidence": "moderate",
     "annualCost": 49008,
     "estimatedNetCost": 49008,
@@ -179,10 +186,11 @@
       }
     ],
     "rationale": "Resident COA 28938; nonresident Chancellor award covers differential plus 4000, but eligibility not established.",
-    "missing": "2030 costs and award policies may differ."
+    "missing": "2030 costs and award policies may differ.",
+    "costBandVersion": "2"
   },
   "school-008": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 42382,
     "estimatedNetCost": 42382,
@@ -204,7 +212,8 @@
       }
     ],
     "rationale": "Resident COA 29783, conditional waiver plus 1000 scholarship yields 28783. Bixby is not a Texas border county; ACT unknown, do not assume award.",
-    "missing": "2030 costs and award policies may differ."
+    "missing": "2030 costs and award policies may differ.",
+    "costBandVersion": "2"
   },
   "school-012": {
     "score": 1,
@@ -221,10 +230,11 @@
       }
     ],
     "rationale": "Published nonresident range 64204–72916; midpoint 68560 used for screening; 12-hour enrollment basis. No guaranteed merit aid established.",
-    "missing": "2030 costs and award policies may differ."
+    "missing": "2030 costs and award policies may differ.",
+    "costBandVersion": "2"
   },
   "school-003": {
-    "score": 1,
+    "score": 2,
     "confidence": "moderate",
     "annualCost": 59488,
     "estimatedNetCost": 59488,
@@ -239,10 +249,11 @@
       }
     ],
     "rationale": "Tier 1 on-campus COA; merit awards not assumed.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-007": {
-    "score": 1,
+    "score": 2,
     "confidence": "moderate",
     "annualCost": 46762,
     "estimatedNetCost": 46762,
@@ -257,7 +268,8 @@
       }
     ],
     "rationale": "Sum of published nonresident dependent on-campus components: 29864+1586+11162+800+2450+900.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-009": {
     "score": 1,
@@ -275,7 +287,8 @@
       }
     ],
     "rationale": "Catalog nonresident annual estimate; resident comparison $33,180, no waiver assumed.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-010": {
     "score": 1,
@@ -293,10 +306,11 @@
       }
     ],
     "rationale": "Rounded screening estimate: tuition $67,756 plus housing/meals $17,222 plus estimated $5,022 other expenses; merit not assumed.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-011": {
-    "score": 1,
+    "score": 2,
     "confidence": "moderate",
     "annualCost": 45000,
     "estimatedNetCost": 45000,
@@ -311,10 +325,11 @@
       }
     ],
     "rationale": "Rounded screening estimate using published science tuition schedule and approximate living/other costs; no waiver assumed.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-014": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 41720,
     "estimatedNetCost": 30620,
@@ -333,7 +348,8 @@
       }
     ],
     "rationale": "Shocker City Partnership includes Tulsa County; resident-equivalent COA $30,620, regular nonresident $41,720.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-015": {
     "score": 1,
@@ -351,10 +367,11 @@
       }
     ],
     "rationale": "Published federal on-campus COA; living at home alternative $73,154; merit not assumed.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-016": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 40247,
     "estimatedNetCost": 32147,
@@ -377,10 +394,11 @@
       }
     ],
     "rationale": "Screening estimate from resident COA $31,237 plus $9,010 nonresident tuition/transportation; housing and GPA >=2.5 qualify for waiver consideration. Approximate tuition reduction $8,100; confirm domestic award amount.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-017": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 42538,
     "estimatedNetCost": 42538,
@@ -399,10 +417,11 @@
       }
     ],
     "rationale": "Resident COA $29,698 + nonresident tuition difference $12,840; qualifying scholarship may enable waiver, not assumed.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-019": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 41860,
     "estimatedNetCost": 41860,
@@ -417,10 +436,11 @@
       }
     ],
     "rationale": "Published nonresident COA; resident comparison $29,420, no waiver assumed.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-020": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 43412,
     "estimatedNetCost": 31472,
@@ -435,10 +455,11 @@
       }
     ],
     "rationale": "Published border-state rate $31,472; Oklahoma borders Texas; verify residency documentation.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-021": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 27000,
     "estimatedNetCost": 27000,
@@ -453,10 +474,11 @@
       }
     ],
     "rationale": "Domestic tuition applies regardless of state; published tuition/housing/meals/books $23,106.20 plus rounded $3,894 other costs.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-022": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 29966,
     "estimatedNetCost": 29966,
@@ -475,10 +497,11 @@
       }
     ],
     "rationale": "All domestic undergraduates pay resident tuition; insurance excluded assuming comparable coverage.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-023": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 33269,
     "estimatedNetCost": 33269,
@@ -493,10 +516,11 @@
       }
     ],
     "rationale": "Nonregional COA; Oklahoma not listed among regional states.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-024": {
-    "score": 1,
+    "score": 2,
     "confidence": "moderate",
     "annualCost": 46928,
     "estimatedNetCost": 46928,
@@ -515,10 +539,11 @@
       }
     ],
     "rationale": "Conditional $8,000 merit scholarship may qualify for resident tuition ($31,642 less scholarship = $23,642); funding dependent, not assumed.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-025": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 37317,
     "estimatedNetCost": 37317,
@@ -537,7 +562,8 @@
       }
     ],
     "rationale": "Published 10-hour-quarter budget. Bulldog waiver conditional on ACT 23/SAT 1130 and GPA 2.5 for Oklahoma residents; resident budget $28,404.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-026": {
     "score": 1,
@@ -555,10 +581,11 @@
       }
     ],
     "rationale": "Published $61,950 direct costs plus $70 loan fees, $200 supplies, $1,830 personal and $1,500 transportation.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-027": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 43720,
     "estimatedNetCost": 43720,
@@ -573,10 +600,11 @@
       }
     ],
     "rationale": "Published nonresident on-campus COA; resident comparison $30,880.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-028": {
-    "score": 1,
+    "score": 2,
     "confidence": "moderate",
     "annualCost": 45452,
     "estimatedNetCost": 45452,
@@ -595,10 +623,11 @@
       }
     ],
     "rationale": "Omaha Urban Rate does not include Oklahoma; no waiver assumed.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-030": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 32540,
     "estimatedNetCost": 32540,
@@ -613,10 +642,11 @@
       }
     ],
     "rationale": "Older published nonresident on-campus COA; current rate and merit eligibility not verified.",
-    "missing": "2030 rates and individual awards not guaranteed."
+    "missing": "2030 rates and individual awards not guaranteed.",
+    "costBandVersion": "2"
   },
   "school-029": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 31208,
     "estimatedNetCost": 31208,
@@ -631,10 +661,11 @@
       }
     ],
     "rationale": "Nonresident direct costs $26,208 plus $5,000 estimated indirect costs.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-032": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 33200,
     "estimatedNetCost": 24442,
@@ -653,10 +684,11 @@
       }
     ],
     "rationale": "Lion Pride rate includes Oklahoma residents; published resident COA.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-033": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 25518,
     "estimatedNetCost": 25518,
@@ -671,10 +703,11 @@
       }
     ],
     "rationale": "Gorilla Advantage applies to Oklahoma; published $20,518 direct/books plus $5,000 estimated personal/transportation.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-034": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 22000,
     "estimatedNetCost": 22000,
@@ -689,10 +722,11 @@
       }
     ],
     "rationale": "Rounded Oklahoma regional university proxy: state average $18,337 direct/books plus $3,663 indirect; institution-specific total not verified.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-035": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 29800,
     "estimatedNetCost": 23770,
@@ -711,10 +745,11 @@
       }
     ],
     "rationale": "Published $18,770 resident direct costs plus $5,000 estimated indirect/books; Oklahoma on-campus waiver saves $6,030.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-036": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 34642,
     "estimatedNetCost": 26692,
@@ -733,10 +768,11 @@
       }
     ],
     "rationale": "Published $21,692 resident direct costs plus $5,000 estimated indirect/books; Oklahoma 2.0 GPA waiver, estimated $7,950 tuition differential at 30 credits.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-037": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 44000,
     "estimatedNetCost": 36000,
@@ -755,10 +791,11 @@
       }
     ],
     "rationale": "Published $39,000 direct cost plus $5,000 estimated indirect/books; $8,000 automatic merit at 3.5 GPA under 2027–28 policy.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-038": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 54650,
     "estimatedNetCost": 37650,
@@ -777,10 +814,11 @@
       }
     ],
     "rationale": "Published tuition/fees $38,830 plus on-campus indirect $15,820; GPA 3.7 award $17,000, GPA 3.75+ award $20,000 yields $34,650.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-039": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 25736,
     "estimatedNetCost": 25736,
@@ -795,10 +833,11 @@
       }
     ],
     "rationale": "Published Oklahoma resident on-campus COA.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-040": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 38960,
     "estimatedNetCost": 29960,
@@ -817,10 +856,11 @@
       }
     ],
     "rationale": "Bearcat Advantage automatic full nonresident waiver at GPA 2.75; no additional merit assumed.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-041": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 42800,
     "estimatedNetCost": 29200,
@@ -835,10 +875,11 @@
       }
     ],
     "rationale": "Rounded estimate from published border-state tuition $11,522, housing/food $11,101, books $1,600 plus $5,000 indirect; ordinary nonresident tuition $25,098. Border eligibility assumed for Oklahoma.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-042": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 34962,
     "estimatedNetCost": 21900,
@@ -853,10 +894,11 @@
       }
     ],
     "rationale": "Regional tuition scenario $16,900.20 direct/books plus $5,000 indirect; Oklahoma eligibility needs confirmation from regional map.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-043": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 32472,
     "estimatedNetCost": 24076,
@@ -875,10 +917,11 @@
       }
     ],
     "rationale": "Published two-semester resident budget; contiguous US resident-equivalent policy.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-044": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 26071,
     "estimatedNetCost": 26071,
@@ -897,10 +940,11 @@
       }
     ],
     "rationale": "Published 2026–27 undergraduate budget; equal undergraduate tuition regardless of state.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-045": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 27098,
     "estimatedNetCost": 27098,
@@ -915,10 +959,11 @@
       }
     ],
     "rationale": "Published Oklahoma resident on-campus budget; year not explicitly shown on page.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-046": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 41380,
     "estimatedNetCost": 26540,
@@ -941,10 +986,11 @@
       }
     ],
     "rationale": "Rounded 2026–27 COA from tuition and housing plus estimated other costs; $2,000 merit at GPA 3.25 plus $12,840 tuition waiver scenario, waiver subject to approval.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-047": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 24864,
     "estimatedNetCost": 24864,
@@ -959,10 +1005,11 @@
       }
     ],
     "rationale": "Published on-campus annual sample budget; resident assumed.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-048": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 22744,
     "estimatedNetCost": 22744,
@@ -977,10 +1024,11 @@
       }
     ],
     "rationale": "Estimated nonresident cost: published in-district COA $19,444 plus $3,300 tuition difference at 30 credits.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-049": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 19912,
     "estimatedNetCost": 19912,
@@ -995,10 +1043,11 @@
       }
     ],
     "rationale": "Published nonresident on-campus COA.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-050": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 23326,
     "estimatedNetCost": 23326,
@@ -1013,10 +1062,11 @@
       }
     ],
     "rationale": "Published out-of-state annual on-campus COA.",
-    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged."
+    "missing": "2030 rates and award eligibility not guaranteed; estimates flagged.",
+    "costBandVersion": "2"
   },
   "school-051": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 17214.03,
     "estimatedNetCost": 17214.03,
@@ -1032,10 +1082,11 @@
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate.",
+    "costBandVersion": "2"
   },
   "school-052": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 21396,
     "estimatedNetCost": 21396,
@@ -1051,10 +1102,11 @@
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate.",
+    "costBandVersion": "2"
   },
   "school-053": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 20815.46,
     "estimatedNetCost": 20815.46,
@@ -1074,10 +1126,11 @@
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate.",
+    "costBandVersion": "2"
   },
   "school-054": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 19950,
     "estimatedNetCost": 19950,
@@ -1093,10 +1146,11 @@
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate.",
+    "costBandVersion": "2"
   },
   "school-055": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 17425.88,
     "estimatedNetCost": 17425.88,
@@ -1116,10 +1170,11 @@
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate.",
+    "costBandVersion": "2"
   },
   "school-056": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 18638.5,
     "estimatedNetCost": 18638.5,
@@ -1135,10 +1190,11 @@
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate.",
+    "costBandVersion": "2"
   },
   "school-057": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 22386,
     "estimatedNetCost": 22386,
@@ -1158,10 +1214,11 @@
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate.",
+    "costBandVersion": "2"
   },
   "school-058": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 19560,
     "estimatedNetCost": 19560,
@@ -1177,10 +1234,11 @@
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate.",
+    "costBandVersion": "2"
   },
   "school-059": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 17884,
     "estimatedNetCost": 17884,
@@ -1200,10 +1258,11 @@
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate.",
+    "costBandVersion": "2"
   },
   "school-060": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 24771,
     "estimatedNetCost": 24771,
@@ -1223,10 +1282,11 @@
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate.",
+    "costBandVersion": "2"
   },
   "school-061": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 24176,
     "estimatedNetCost": 24176,
@@ -1246,10 +1306,11 @@
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate.",
+    "costBandVersion": "2"
   },
   "school-062": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 23859,
     "estimatedNetCost": 23859,
@@ -1265,6 +1326,7 @@
         "accessed": "2026-12-08"
       }
     ],
-    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate."
+    "missing": "2030 rates and individual aid not assumed; constructed budgets approximate.",
+    "costBandVersion": "2"
   }
 }
