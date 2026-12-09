@@ -1112,7 +1112,17 @@
       "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "University of Nebraska Omaha Omaha, NE softball field stadium"
+      "search": "University of Nebraska Omaha Omaha, NE softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fnebomaha.sidearmsports.com%2Fimages%2F2026%2F4%2F21%2F39bbd168-f422-483e-9969-027a2f726308.IMG_6602.jpeg",
+      "page": "https://omavs.com/news/2026/4/21/record-2-320-fans-turn-out-for-softball-vs-no-1-nebraska.aspx",
+      "alt": "Connie Claussen Field during Omaha vs. Nebraska",
+      "source": "Omaha Athletics",
+      "credit": "Image source: Omaha Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
       "search": "University of Nebraska Omaha official athletics logo",
@@ -1130,7 +1140,17 @@
   },
   "school-029": {
     "campus": {
-      "search": "University of Tennessee at Martin Martin, TN campus buildings"
+      "search": "University of Tennessee at Martin Martin, TN campus buildings",
+      "url": "https://www.utm.edu/visit-ut-martin/_media/CampusAerials_002.JPG",
+      "page": "https://www.utm.edu/visit-ut-martin/",
+      "alt": "UT Martin Aerial Campus View",
+      "source": "University of Tennessee at Martin",
+      "credit": "Image source: University of Tennessee at Martin · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
       "search": "University of Tennessee at Martin Martin, TN softball field stadium",
@@ -1174,7 +1194,17 @@
       "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "University of Arkansas at Pine Bluff Pine Bluff, AR softball field stadium"
+      "search": "University of Arkansas at Pine Bluff Pine Bluff, AR softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fuapblionsroar.com%2Fimages%2F2024%2F3%2F30%2F_DSC8942.jpg",
+      "page": "https://uapblionsroar.com/news/2024/3/30/softball-uapb-falls-to-grambling-7-1.aspx",
+      "alt": "Softball game at the Torii Hunter Softball Complex",
+      "source": "UA Pine Bluff Athletics",
+      "credit": "Image source: UA Pine Bluff Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
       "search": "University of Arkansas at Pine Bluff official athletics logo",
@@ -1356,134 +1386,496 @@
   },
   "school-035": {
     "campus": {
-      "search": "Southern Arkansas University Magnolia, AR campus buildings"
+      "search": "Southern Arkansas University Magnolia, AR campus buildings",
+      "url": "https://www.saumag.edu/news/files/2023/11/Around-Campus213-scaled.jpg",
+      "page": "https://web.saumag.edu/news/2024/sau-board-of-trustees-to-meet-on-may-17-in-magnolia/",
+      "alt": "Overstreet Hall at Southern Arkansas University",
+      "source": "Southern Arkansas University",
+      "credit": "Image source: Southern Arkansas University · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Southern Arkansas University Magnolia, AR softball field stadium"
+      "search": "Southern Arkansas University Magnolia, AR softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fsaumag.sidearmsports.com%2Fimages%2F2025%2F8%2F21%2FSAU_Athletic_Facilities_2025_26.JPG",
+      "page": "https://muleriderathletics.com/facilities/dawson-field-at-the-dr-margaret-downing-softball-complex/6",
+      "alt": "Dawson Field Softball Complex",
+      "source": "Southern Arkansas University Athletics",
+      "credit": "Image source: Southern Arkansas University Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Southern Arkansas University official athletics logo"
+      "search": "Southern Arkansas University official athletics logo",
+      "url": "https://images.sidearmdev.com/fit?height=450&type=jpeg&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fsaumag.sidearmsports.com%2Fimages%2F2026%2F5%2F20%2FCoaches_Departure_10077320.png&width=800",
+      "page": "https://muleriderathletics.com/news/2026/5/21/general-mulerider-mens-basketball-head-coach-mark-rutledge-steps-down-to-pursue-other-opportunities.aspx",
+      "alt": "Southern Arkansas University Mulerider Athletics Logo",
+      "source": "Southern Arkansas University Athletics",
+      "credit": "Image source: Southern Arkansas University Athletics · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-036": {
     "campus": {
-      "search": "Arkansas Tech University Russellville, AR campus buildings"
+      "search": "Arkansas Tech University Russellville, AR campus buildings",
+      "url": "https://www.arkansastechnews.com/wp-content/uploads/2021/01/First-Day-of-Class-Spring-2021-ATU-1000.jpg",
+      "page": "https://www.arkansastechnews.com/atu-names-1959-students-to-fall-2020-deans-list/",
+      "alt": "Hindsman Bell Pavilion",
+      "source": "Arkansas Tech University",
+      "credit": "Image source: Arkansas Tech University · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Arkansas Tech University Russellville, AR softball field stadium"
+      "search": "Arkansas Tech University Russellville, AR softball field stadium",
+      "url": "https://images.sidearmdev.com/fit?height=450&type=jpeg&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fatu.sidearmsports.com%2Fimages%2F2024%2F3%2F4%2FIMG_8922.jpeg&width=800",
+      "page": "https://arkansastechsports.com/news/2024/3/4/softball-golden-suns-to-christen-newly-installed-turf-with-doubleheader-against-no-18-pittsburg-state.aspx",
+      "alt": "New Turf at Chartwells Women’s Sports Complex",
+      "source": "Arkansas Tech University Athletics",
+      "credit": "Image source: Arkansas Tech University Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Arkansas Tech University official athletics logo"
+      "search": "Arkansas Tech University official athletics logo",
+      "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/atu.sidearmsports.com/images/2023/1/31/ATU_New_Logo__Website_.jpg",
+      "page": "https://arkansastechsports.com/news/2023/2/1/general-arkansas-tech-athletics-unveils-new-visual-identity.aspx",
+      "alt": "Arkansas Tech Athletics logo",
+      "source": "Arkansas Tech University Athletics",
+      "credit": "Image source: Arkansas Tech University Athletics · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-037": {
     "campus": {
-      "search": "Oklahoma Christian University Edmond, OK campus buildings"
+      "search": "Oklahoma Christian University Edmond, OK campus buildings",
+      "url": "https://ddtjogezxr16i.cloudfront.net/eyJidWNrZXQiOiJvYy1lZHUtYXNzZXRzIiwia2V5IjoiaW1hZ2VzXC9PQy1DYW1wdXMuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxODAwLCJoZWlnaHQiOjEyMDAsImZpdCI6ImNvdmVyIiwicG9zaXRpb24iOiJhdHRlbnRpb24ifX19?component=true&pos=attention",
+      "page": "https://www.oc.edu/campus-safety",
+      "alt": "Oklahoma Christian University Campus Aerial View",
+      "source": "Oklahoma Christian University",
+      "credit": "Image source: Oklahoma Christian University · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Oklahoma Christian University Edmond, OK softball field stadium"
+      "search": "Oklahoma Christian University Edmond, OK softball field stadium",
+      "url": "https://images.squarespace-cdn.com/content/v1/5498cce2e4b044170dcb783b/1445375128783-K9OPDWJ9O125WN3XEV1U/Arial%2B1sm.JPG",
+      "page": "https://www.gsb-inc.com/oklahoma-christian-university-tom-heath-field-softball-complex-1",
+      "alt": "Tom Heath Field and Softball Complex",
+      "source": "GSB",
+      "credit": "Image source: GSB · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Oklahoma Christian University official athletics logo"
+      "search": "Oklahoma Christian University official athletics logo",
+      "url": "https://logowik.com/content/uploads/images/oklahoma-christian-eagles6663.jpg",
+      "page": "https://logowik.com/oklahoma-christian-eagles-vector-logo-7177.html",
+      "alt": "Oklahoma Christian Eagles Logo",
+      "source": "Logowik",
+      "credit": "Image source: Logowik · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-038": {
     "campus": {
-      "search": "Oklahoma Baptist University Shawnee, OK campus buildings"
+      "search": "Oklahoma Baptist University Shawnee, OK campus buildings",
+      "url": "https://www.okbu.edu/news/2019/03/images/bailey-business-center.jpg",
+      "page": "https://www.okbu.edu/news/2019/03/three-dickinson-college-alumni-to-speak-at-obu-business-forum-friday%2C-march-8.html",
+      "alt": "Bailey Business Center at OBU",
+      "source": "Oklahoma Baptist University",
+      "credit": "Image source: Oklahoma Baptist University · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Oklahoma Baptist University Shawnee, OK softball field stadium"
+      "search": "Oklahoma Baptist University Shawnee, OK softball field stadium",
+      "url": "https://images.sidearmdev.com/crop?gravity=smart&height=563&type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fokbu.sidearmsports.com%2Fimages%2F2020%2F9%2F11%2F9F34076E_6367_4E92_B20E_6FC84B2346A8.jpg&width=1000",
+      "page": "https://obubison.com/facilities/bison-softball-park/8",
+      "alt": "Bison Softball Park Field",
+      "source": "Oklahoma Baptist University Athletics",
+      "credit": "Image source: Oklahoma Baptist University Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Oklahoma Baptist University official athletics logo"
+      "search": "Oklahoma Baptist University official athletics logo",
+      "url": "https://a.espncdn.com/combiner/i?img=%2Fi%2Fteamlogos%2Fncaa%2F500%2F319.png",
+      "page": "https://www.espn.com/college-football/team/roster/_/id/319/oklahoma-baptist-bison",
+      "alt": "Oklahoma Baptist Bison Football Logo",
+      "source": "ESPN",
+      "credit": "Image source: ESPN · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-039": {
     "campus": {
-      "search": "Northeastern State University Tahlequah, OK campus buildings"
+      "search": "Northeastern State University Tahlequah, OK campus buildings",
+      "url": "https://www.nsuok.edu/Portals/0/images/future/FS-TQ-400px.jpg",
+      "page": "https://www.nsuok.edu/FutureStudents/default.aspx",
+      "alt": "Seminary Hall at Northeastern State University",
+      "source": "Northeastern State University",
+      "credit": "Image source: Northeastern State University · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Northeastern State University Tahlequah, OK softball field stadium"
+      "search": "Northeastern State University Tahlequah, OK softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fnsuok.sidearmsports.com%2Fimages%2F2019%2F7%2F25%2FDJI_0011.JPG",
+      "page": "https://goriverhawksgo.com/facilities/riverhawks-park/6",
+      "alt": "RiverHawks Park Softball Field",
+      "source": "Northeastern State University Athletics",
+      "credit": "Image source: Northeastern State University Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Northeastern State University official athletics logo"
+      "search": "Northeastern State University official athletics logo",
+      "url": "https://a.espncdn.com/combiner/i?img=%2Fi%2Fteamlogos%2Fncaa%2F500%2F196.png",
+      "page": "https://www.espn.com/college-football/team/_/id/196/northeastern-state-riverhawks",
+      "alt": "Northeastern State RiverHawks Logo",
+      "source": "ESPN",
+      "credit": "Image source: ESPN · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-040": {
     "campus": {
-      "search": "Northwest Missouri State University Maryville, MO campus buildings"
+      "search": "Northwest Missouri State University Maryville, MO campus buildings",
+      "url": "https://www.nwmissouri.edu/media/news/2025/11/images/251106first-day-of-class-fall2025-lc-311.jpg",
+      "page": "https://www.nwmissouri.edu/media/news/2025/11/06Administration-Buildingclosure.htm",
+      "alt": "Administration Building at Northwest Missouri State University",
+      "source": "Northwest Missouri State University",
+      "credit": "Image source: Northwest Missouri State University · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Northwest Missouri State University Maryville, MO softball field stadium"
+      "search": "Northwest Missouri State University Maryville, MO softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fnwmissouri.sidearmsports.com%2Fimages%2F2014%2F5%2F27%2FSoftball1.jpg",
+      "page": "https://bearcatsports.com/sports/2014/5/7/softball%20field.aspx?id=40",
+      "alt": "Bearcat Softball Field Overview",
+      "source": "Northwest Missouri State Athletics",
+      "credit": "Image source: Northwest Missouri State Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Northwest Missouri State University official athletics logo"
+      "search": "Northwest Missouri State University official athletics logo",
+      "url": "https://a.espncdn.com/combiner/i?img=%2Fi%2Fteamlogos%2Fncaa%2F500%2F138.png",
+      "page": "https://www.espn.com/mens-college-basketball/team/_/id/138/nw-missouri-state-bearcats",
+      "alt": "Northwest Missouri State Bearcats Logo",
+      "source": "ESPN",
+      "credit": "Image source: ESPN · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-041": {
     "campus": {
-      "search": "West Texas A&M University Canyon, TX campus buildings"
+      "search": "West Texas A&M University Canyon, TX campus buildings",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Canyon_Texas_-_WTAMU_-_Old_Main_Building.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File%3ACanyon_Texas_-_WTAMU_-_Old_Main_Building.jpg",
+      "alt": "Old Main at West Texas A&M University",
+      "source": "Wikimedia Commons",
+      "credit": "J. Nguyen · CC BY-SA 3.0 · cropped to fit",
+      "licenseName": "CC BY-SA 3.0",
+      "status": "licensed",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Reuse permitted under the linked license.",
+      "verification": "Image search displayed the image with matching source context.",
+      "author": "J. Nguyen",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     "field": {
-      "search": "West Texas A&M University Canyon, TX softball field stadium"
+      "search": "West Texas A&M University Canyon, TX softball field stadium",
+      "url": "https://www.2adays.com/blog/app/uploads/2023/08/Schaeffer_Park_2018-1024x563.jpeg.webp",
+      "page": "https://www.2adays.com/blog/top-8-diamonds-in-dii-softball/",
+      "alt": "Schaeffer Park Softball Diamond",
+      "source": "2aDays",
+      "credit": "Image source: 2aDays · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "West Texas A&M University official athletics logo"
+      "search": "West Texas A&M University official athletics logo",
+      "url": "https://www.wtamu.edu/webres/Image/Site%20Pictures/News/graphic_standards_2015fall/NewBuffalo.png",
+      "page": "https://www.wtamu.edu/news/identity-system/graphic-standards.html",
+      "alt": "WTAMU Buffalo Mark",
+      "source": "West Texas A&M University",
+      "credit": "Image source: West Texas A&M University · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-042": {
     "campus": {
-      "search": "Fort Hays State University Hays, KS campus buildings"
+      "search": "Fort Hays State University Hays, KS campus buildings",
+      "url": "https://www.fhsu.edu/_files/images/hex/fhsu-history-sq.jpg",
+      "page": "https://www.fhsu.edu/about/",
+      "alt": "Fort Hays State University Historic Building",
+      "source": "Fort Hays State University",
+      "credit": "Image source: Fort Hays State University · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Fort Hays State University Hays, KS softball field stadium"
+      "search": "Fort Hays State University Hays, KS softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ffhsu.sidearmsports.com%2Fimages%2F2025%2F4%2F15%2FFleharty_Family_Field_4399.jpg",
+      "page": "https://fhsuathletics.com/facilities/fleharty-family-field/4",
+      "alt": "Fleharty Family Field at Fort Hays State University",
+      "source": "Fort Hays State University Athletics",
+      "credit": "Image source: Fort Hays State University Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Fort Hays State University official athletics logo"
+      "search": "Fort Hays State University official athletics logo",
+      "url": "https://www.fhsu.edu/university-marketing/images/logos/2-color-fhsu-victor-e-tiger.png",
+      "page": "https://www.fhsu.edu/university-marketing/logos",
+      "alt": "FHSU Victor E. Tiger Two-Color Logo",
+      "source": "Fort Hays State University",
+      "credit": "Image source: Fort Hays State University · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-043": {
     "campus": {
-      "search": "Emporia State University Emporia, KS campus buildings"
+      "search": "Emporia State University Emporia, KS campus buildings",
+      "url": "https://localist-images.azureedge.net/photos/48985503099010/huge/3a44aaa3718bc5631c9a0d50c7554bb7992110e6.jpg",
+      "page": "https://calendar.emporia.edu/plumb-hall",
+      "alt": "Plumb Hall Entrance",
+      "source": "Emporia State University",
+      "credit": "Image source: Emporia State University · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Emporia State University Emporia, KS softball field stadium"
+      "search": "Emporia State University Emporia, KS softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Femporia.sidearmsports.com%2Fimages%2F2018%2F8%2F14%2F081018_TruslerSportsCmplx_DJIP4_024.png",
+      "page": "https://esuhornets.com/facilities/trusler-sports-complex/3",
+      "alt": "Trusler Sports Complex at Emporia State University",
+      "source": "Emporia State University Athletics",
+      "credit": "Image source: Emporia State University Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Emporia State University official athletics logo"
+      "search": "Emporia State University official athletics logo",
+      "url": "https://seeklogo.com/images/E/emporia-state-hornets-logo-38CF224AEC-seeklogo.com.png",
+      "page": "https://seeklogo.com/vector-logo/474718/emporia-state-hornets",
+      "alt": "Emporia State Hornets Logo",
+      "source": "Seeklogo",
+      "credit": "Image source: Seeklogo · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-044": {
     "campus": {
-      "search": "Washburn University Topeka, KS campus buildings"
+      "search": "Washburn University Topeka, KS campus buildings",
+      "url": "https://www.washburn.edu/_redesign2018/_files/images/interior/residential_living/RS7775_LLC-tower-dusk_thumb.webp",
+      "page": "https://www.washburn.edu/student-life/bookstore.html",
+      "alt": "Washburn University Memorial Union Tower",
+      "source": "Washburn University",
+      "credit": "Image source: Washburn University · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Washburn University Topeka, KS softball field stadium"
+      "search": "Washburn University Topeka, KS softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fwusports.com%2Fimages%2F2025%2F9%2F17%2FGahnstrom.png",
+      "page": "https://wusports.com/sports/2018/12/27/New%20Facilities%20Page.aspx",
+      "alt": "Gahnstrom Field at Washburn University",
+      "source": "Washburn University Athletics",
+      "credit": "Image source: Washburn University Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Washburn University official athletics logo"
+      "search": "Washburn University official athletics logo",
+      "url": "https://www.missouriwolverines.com/images/Section-1371172554.jpg",
+      "page": "https://storage.googleapis.com/dvxpionvzneute/washburn-university-parent-portal.html",
+      "alt": "Washburn Ichabods Logo",
+      "source": "Washburn University Parent Portal",
+      "credit": "Image source: Washburn University Parent Portal · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-045": {
     "campus": {
-      "search": "Cameron University Lawton, OK campus buildings"
+      "search": "Cameron University Lawton, OK campus buildings",
+      "url": "https://www.okhistory.org/images/enc/CA019y.jpg",
+      "page": "https://www.okhistory.org/publications/enc/entry?entry=CA019",
+      "alt": "Old Main at Cameron University",
+      "source": "Oklahoma Historical Society",
+      "credit": "Image source: Oklahoma Historical Society · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Cameron University Lawton, OK softball field stadium"
+      "search": "Cameron University Lawton, OK softball field stadium",
+      "url": "https://npr.brightspotcdn.com/dims4/default/4462c8b/2147483647/strip/true/crop/500x308%2B0%2B34/resize/880x542%21/quality/90/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fsites%2Fkccu%2Ffiles%2F201306%2FSB15.jpg",
+      "page": "https://www.kccu.org/kccu-news/2013-06-12/cameron-university-dedicates-mcmahon-field",
+      "alt": "McMahon Field Bleachers at Cameron University",
+      "source": "KCCU",
+      "credit": "Image source: KCCU · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Cameron University official athletics logo"
+      "search": "Cameron University official athletics logo",
+      "url": "https://campusguide.com/images/logos/cameron-university.webp",
+      "page": "https://campusguide.com/colleges/cameron-university/",
+      "alt": "Cameron University Logo",
+      "source": "CampusGuide",
+      "credit": "Image source: CampusGuide · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-046": {
     "campus": {
-      "search": "Angelo State University San Angelo, TX campus buildings"
+      "search": "Angelo State University San Angelo, TX campus buildings",
+      "url": "https://www.angelo.edu/live/image/gid/154/width/1200/height/620/crop/1/40830_Admin_Bldg_Panoramic.rev.1587652840.jpg",
+      "page": "https://www.angelo.edu/live/news/17854-angelo-state-named-a-texas-hidden-gem-univer",
+      "alt": "Sol Mayer Administration Building at Angelo State University",
+      "source": "Angelo State University",
+      "credit": "Image source: Angelo State University · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Angelo State University San Angelo, TX softball field stadium"
+      "search": "Angelo State University San Angelo, TX softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fangelosports.com%2Fimages%2F2025%2F10%2F28%2FMayerField-website.jpg",
+      "page": "https://angelosports.com/facilities/mayer-softball-field/16",
+      "alt": "Mayer Softball Field at Angelo State University",
+      "source": "Angelo State University Athletics",
+      "credit": "Image source: Angelo State University Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Angelo State University official athletics logo"
+      "search": "Angelo State University official athletics logo",
+      "url": "https://www.angelo.edu/live/image/gid/342/width/680/height/680/63486_ASU_Ram_c_13_copy_2.jpg",
+      "page": "https://www.angelo.edu/brand-guide/logos/secondary-mark.php",
+      "alt": "Angelo State University Secondary Ram Head Logo",
+      "source": "Angelo State University Brand Guide",
+      "credit": "Image source: Angelo State University Brand Guide · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-047": {
