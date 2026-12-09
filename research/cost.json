@@ -1,1 +1,26 @@
-{}
+{
+  "school-001": {
+    "score": 3,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "academicYear": "2026–27",
+    "residency": "Oklahoma resident",
+    "housing": "On campus",
+    "annualCost": 34590,
+    "components": {
+      "tuitionFees": 14740,
+      "housingFood": 12500,
+      "books": 1430,
+      "transportation": 2350,
+      "personal": 3570
+    },
+    "aidAssumption": 0,
+    "rationale": "No-aid baseline; $25,000–34,999 band, inverse score 3. Individual merit eligibility not assessed.",
+    "sources": [
+      {
+        "url": "https://go.okstate.edu/scholarships-financial-aid/cost-of-attendance/undergraduate-cost/in-state-cost/in-state-on-campus",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+}
