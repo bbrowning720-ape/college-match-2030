@@ -106,3 +106,34 @@ h1{font-size:23px;margin:3px 0}.eyebrow{font-size:10px;letter-spacing:1px}
 .school-header,.media-tabs,#fit-section,#cost-section,#notes-section,#overview-section{scroll-margin-top:130px}
 footer{margin:10px 0;font-size:11px}
 @media(max-width:380px){.inner{padding:10px}.vote-dock{margin-inline:-10px;margin-bottom:-10px;padding-inline:10px}}
+
+/* v1.6: school-first persistent header and bottom navigation */
+main{padding:8px 10px 20px}
+.frozen-top{margin-bottom:6px;background:#f5f3ef;z-index:20}
+.identity-row{display:flex;align-items:center;gap:10px;padding:6px 10px;min-height:56px}
+.identity-row .school-logo{width:40px;height:40px;flex-basis:40px;border-radius:8px}
+.identity-text{min-width:0;flex:1}
+.identity-text h1{font-size:clamp(16px,4.5vw,22px);line-height:1.13;margin:0;overflow-wrap:anywhere;letter-spacing:-.025em}
+.identity-text .muted{display:block;margin-top:2px;font-size:11px}
+.main-menu{position:relative;flex:none}
+.main-menu summary{list-style:none;display:grid;place-items:center;width:44px;height:44px;font-size:28px;line-height:1;cursor:pointer;border-radius:8px}
+.main-menu summary::-webkit-details-marker{display:none}
+.menu-items{position:absolute;top:46px;right:0;width:190px;padding:5px;background:white;border:1px solid #d9e0dc;border-radius:12px;box-shadow:0 8px 24px #233b3225;z-index:30}
+.menu-items button{display:block;text-align:left;width:100%;border:0;border-radius:7px;min-height:44px;padding:8px 12px;font-size:14px;overflow-wrap:anywhere}
+.menu-items button:hover{background:#edf2ee}
+.quick-votes{justify-content:flex-start;gap:6px;padding:3px 10px 5px}
+.quick-votes button{padding:5px 10px;background:transparent}
+.quick-votes #filter-toggle{display:flex;gap:5px;align-items:center;margin-left:auto;font-size:12px;border:0;padding-inline:5px}
+.quick-votes #filter-toggle svg{width:20px;height:20px}
+.quick-votes #filter-toggle[aria-expanded=true]{background:#e2e9e0}
+.filter-panel[hidden]{display:none}
+.filter-heading{display:flex;align-items:center;gap:8px;padding:3px 0}
+.filter-heading .muted{margin-left:auto}
+.review-progress{margin:4px 2px 7px}
+.review-progress #status{font-size:11px}
+.review-progress .progress{margin:3px 0;height:3px}
+body.reviewing main{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+body.reviewing .vote-dock{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,560px);margin:0;padding:5px 10px calc(5px + env(safe-area-inset-bottom,0px));border-radius:0!important;z-index:15;background:#fff;box-shadow:0 -3px 14px #233b3214}
+body.reviewing .vote-dock .nav button{min-height:44px}
+.media-tabs,#fit-section,#cost-section,#notes-section,#overview-section{scroll-margin-top:120px}
+@media(max-width:360px){.identity-row{gap:6px}.identity-row .school-logo{width:34px;height:34px;flex-basis:34px}.quick-votes{gap:4px}.quick-votes button{padding-inline:8px}}
