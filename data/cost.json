@@ -483,5 +483,125 @@
     "estimated": false,
     "summary": "About $23k/year for screening. Published out-of-state annual on-campus COA.",
     "asOf": "2026-12-08"
+  },
+  "school-051": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 17214.03,
+    "estimatedNetCost": 17214.03,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $17k/year, including living expenses, at Oklahoma resident tuition. Before scholarships.",
+    "asOf": "2026-12-08"
+  },
+  "school-052": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 21396,
+    "estimatedNetCost": 21396,
+    "academicYear": "2024–25",
+    "estimated": false,
+    "summary": "About $21k/year, including living expenses, at Oklahoma resident tuition. Before scholarships.",
+    "asOf": "2026-12-08"
+  },
+  "school-053": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 20815.46,
+    "estimatedNetCost": 20815.46,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $21k/year, including living expenses, at Oklahoma resident tuition. Before scholarships.",
+    "asOf": "2026-12-08"
+  },
+  "school-054": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 19950,
+    "estimatedNetCost": 19950,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $20k/year, including living expenses, at the Oklahoma discount rate. Before scholarships.",
+    "asOf": "2026-12-08"
+  },
+  "school-055": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 17425.88,
+    "estimatedNetCost": 17425.88,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $17k/year, including living expenses, at Oklahoma resident tuition. Before scholarships.",
+    "asOf": "2026-12-08"
+  },
+  "school-056": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 18638.5,
+    "estimatedNetCost": 18638.5,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $19k/year, including living expenses, at Oklahoma resident tuition. Before scholarships.",
+    "asOf": "2026-12-08"
+  },
+  "school-057": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 22386,
+    "estimatedNetCost": 22386,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $22k/year, including living expenses, at Texas nonresident tuition. Before scholarships.",
+    "asOf": "2026-12-08"
+  },
+  "school-058": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 19560,
+    "estimatedNetCost": 19560,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $20k/year, including living expenses, at Texas nonresident tuition. Before scholarships.",
+    "asOf": "2026-12-08"
+  },
+  "school-059": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 17884,
+    "estimatedNetCost": 17884,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $18k/year, including living expenses, at Texas nonresident tuition. Before scholarships.",
+    "asOf": "2026-12-08"
+  },
+  "school-060": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 24771,
+    "estimatedNetCost": 24771,
+    "academicYear": "2026–27",
+    "estimated": true,
+    "summary": "About $25k/year, including living expenses, at Texas nonresident tuition. Before scholarships.",
+    "asOf": "2026-12-08"
+  },
+  "school-061": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 24176,
+    "estimatedNetCost": 24176,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $24k/year, including living expenses, at Kansas nonresident tuition. Before scholarships.",
+    "asOf": "2026-12-08"
+  },
+  "school-062": {
+    "score": 4,
+    "confidence": "moderate",
+    "annualCost": 23859,
+    "estimatedNetCost": 23859,
+    "academicYear": "2026–27",
+    "estimated": false,
+    "summary": "About $24k/year, including living expenses, at Iowa nonresident tuition. Before scholarships.",
+    "asOf": "2026-12-08"
   }
 }
