@@ -797,7 +797,17 @@
       "verification": "Image search displayed the photograph with matching source context; direct endpoint and app rendering not independently tested."
     },
     "logo": {
-      "search": "Stephen F. Austin State University official athletics logo"
+      "search": "Stephen F. Austin State University official athletics logo",
+      "url": "https://payment.sfasu.edu/C20200_ustores/web/uploaded_images/guid/2/5/42b1d3-529f-4520-8d5e-845cd1663e0e.jpg",
+      "page": "https://payment.sfasu.edu/C20200_ustores/web/product_detail.jsp?PRODUCTID=1872",
+      "alt": "Stephen F. Austin purple SFA monogram over Texas",
+      "source": "Stephen F. Austin State University",
+      "credit": "Stephen F. Austin State University · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference; permission not established.",
+      "verification": "Image search displayed matching university-hosted mark; app rendering not tested."
     }
   },
   "school-021": {
