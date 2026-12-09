@@ -1880,178 +1880,620 @@
   },
   "school-047": {
     "campus": {
-      "search": "Seminole State College Seminole, OK campus buildings"
+      "search": "Seminole State College Seminole, OK campus buildings",
+      "url": "https://451.imgix.net/sscok/public/files/wR3PIrNfgCU9tyTC5cEX/aerial.png?auto=format%2Ccompress&h=450&q=80&rect=147%2C0%2C1322%2C900&w=660",
+      "page": "https://info.sscok.edu/",
+      "alt": "Seminole State College Campus Aerial View",
+      "source": "Seminole State College",
+      "credit": "Image source: Seminole State College · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
       "search": "Seminole State College Seminole, OK softball field stadium"
     },
     "logo": {
-      "search": "Seminole State College official athletics logo"
+      "search": "Seminole State College official athletics logo",
+      "url": "https://pbs.twimg.com/profile_images/378800000278113662/3b52b77a4423ede6c10063933bd7894a_400x400.jpeg",
+      "page": "https://x.com/SSC_Athletics",
+      "alt": "Seminole State College Athletic Logo",
+      "source": "Seminole State College Athletics",
+      "credit": "Image source: Seminole State College Athletics · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-048": {
     "campus": {
-      "search": "Grayson College Denison, TX campus buildings"
+      "search": "Grayson College Denison, TX campus buildings",
+      "url": "https://www.grayson.edu/_files/images/visit-banner-social.jpg",
+      "page": "https://www.grayson.edu/visit/index.html",
+      "alt": "Grayson College Denison Campus in Autumn",
+      "source": "Grayson College",
+      "credit": "Image source: Grayson College · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Grayson College Denison, TX softball field stadium"
+      "search": "Grayson College Denison, TX softball field stadium",
+      "url": "https://www.grayson.edu/webcams/images%20and%20docs/softball-webcam.png",
+      "page": "https://www.grayson.edu/webcams/softball-webcam.html",
+      "alt": "Grayson College Softball Field Webcam",
+      "source": "Grayson College",
+      "credit": "Image source: Grayson College · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Grayson College official athletics logo"
+      "search": "Grayson College official athletics logo",
+      "url": "https://images.squarespace-cdn.com/content/v1/670fd491b9e5150ff21990f1/fba5ea8d-69e9-4f92-9f3f-6049e544ce90/GC-VictorUpdates-Color.png",
+      "page": "https://gcmasterplan.com/",
+      "alt": "Grayson College Viking Master Plan",
+      "source": "Grayson College Master Plan",
+      "credit": "Image source: Grayson College Master Plan · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-049": {
     "campus": {
-      "search": "Paris Junior College Paris, TX campus buildings"
+      "search": "Paris Junior College Paris, TX campus buildings",
+      "url": "https://www.parisjc.edu/locations/imgs/Paris-Opt.jpg",
+      "page": "https://www.parisjc.edu/locations/paris.php",
+      "alt": "Paris Junior College Paris Campus",
+      "source": "Paris Junior College",
+      "credit": "Image source: Paris Junior College · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
       "search": "Paris Junior College Paris, TX softball field stadium"
     },
     "logo": {
-      "search": "Paris Junior College official athletics logo"
+      "search": "Paris Junior College official athletics logo",
+      "url": "https://products.advanced-online.com/PJC/Large/6-25-K89801.jpg",
+      "page": "https://shopdragonsathletics.merchorders.com/paris_junior_college_dragons__decals_magnets_and_auto",
+      "alt": "Paris Junior College Dragons Logo",
+      "source": "Paris Junior College Dragons Team Store",
+      "credit": "Image source: Paris Junior College Dragons Team Store · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-050": {
     "campus": {
-      "search": "Butler Community College El Dorado, KS campus buildings"
+      "search": "Butler Community College El Dorado, KS campus buildings",
+      "url": "https://www.butlercc.edu/sites/default/files/styles/coh_medium_landscape/public/2023-03/08.17.21%20-%20El%20Dorado%20Student%20Union%20Entrance_Extended.jpg?h=b044a8f9&itok=eVxwbQcW",
+      "page": "https://www.butlercc.edu/about/campus-locations",
+      "alt": "El Dorado Student Union Entrance",
+      "source": "Butler Community College",
+      "credit": "Image source: Butler Community College · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Butler Community College El Dorado, KS softball field stadium"
+      "search": "Butler Community College El Dorado, KS softball field stadium",
+      "url": "https://www.eldoks.gov/ImageRepository/Path?filePath=%2Fdocuments%5CIntranet%5C52%5C99%2FButler+Field_201410071009303739.jpg",
+      "page": "https://eldoks.gov/Facilities/Facility/Details/East-Park-Softball-Diamonds-46",
+      "alt": "East Park Softball Diamonds, home of Butler Grizzlies softball",
+      "source": "City of El Dorado",
+      "credit": "Image source: City of El Dorado · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Butler Community College official athletics logo"
+      "search": "Butler Community College official athletics logo",
+      "url": "https://static.hudl.com/users/temp/3963660_9989dc05ced44460880e015f9ebca76d.png",
+      "page": "https://fan.hudl.com/usa/ks/el-dorado/organization/6784/butler-cc",
+      "alt": "Butler Community College Bear Logo",
+      "source": "Hudl",
+      "credit": "Image source: Hudl · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-051": {
     "campus": {
-      "search": "Connors State College Warner, OK campus buildings"
+      "search": "Connors State College Warner, OK campus buildings",
+      "url": "https://connorsstate.edu/wp-content/uploads/2023/11/ClassroomBldg_072012-copy-1024x682.jpg",
+      "page": "https://connorsstate.edu/connors-state-college-continues-enrollment-growth/",
+      "alt": "Connors State College Classroom Building",
+      "source": "Connors State College",
+      "credit": "Image source: Connors State College · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Connors State College Warner, OK softball field stadium"
+      "search": "Connors State College Warner, OK softball field stadium",
+      "url": "https://images.squarespace-cdn.com/content/v1/57f40f953e00becf61a27beb/1492031253632-JSSA337OM678IDDIYX8R/ke17ZwdGBToddI8pDm48kPO1qH2bcF1Kr_6x8CgfCmF7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z4YTzHvnKhyp6Da-NYroOW3ZGjoBKy3azqku80C789l0hveExjbswnAj1UrRPScjfAeXU04AODiXBTV9huNJHLYWb4Zdre9KJgkl0xNa9aDhg/Connors-State-Softball",
+      "page": "https://connorsgiving.com/athletichalloffame",
+      "alt": "Connors State College Softball Field",
+      "source": "Connors State College Development Foundation",
+      "credit": "Image source: Connors State College Development Foundation · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Connors State College official athletics logo"
+      "search": "Connors State College official athletics logo",
+      "url": "https://static.hudl.com/users/prod/19611205_0a9ae5f31e90404a8492a81840224592.jpg",
+      "page": "https://fan.hudl.com/usa/ok/warner/organization/39175/connors-state/team/732448/connors-state-mens-soccer",
+      "alt": "Connors State College Logo",
+      "source": "Hudl",
+      "credit": "Image source: Hudl · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-052": {
     "campus": {
-      "search": "Northeastern Oklahoma A&M College Miami, OK campus buildings"
+      "search": "Northeastern Oklahoma A&M College Miami, OK campus buildings",
+      "url": "https://neoam.b-cdn.net/app/uploads/2024/07/img02.jpg",
+      "page": "https://neo.edu/scholars-for-excellence/",
+      "alt": "Northeastern Oklahoma A&M College Campus Entrance",
+      "source": "Northeastern Oklahoma A&M College",
+      "credit": "Image source: Northeastern Oklahoma A&M College · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Northeastern Oklahoma A&M College Miami, OK softball field stadium"
+      "search": "Northeastern Oklahoma A&M College Miami, OK softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fneo.sidearmsports.com%2Fimages%2F2016%2F6%2F14%2FIMG_5816_1_.JPG",
+      "page": "https://neoathletics.com/facilities/eric-iverson-field/9",
+      "alt": "Eric Iverson Field Softball Facility",
+      "source": "Northeastern Oklahoma A&M College Athletics",
+      "credit": "Image source: Northeastern Oklahoma A&M College Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Northeastern Oklahoma A&M College official athletics logo"
+      "search": "Northeastern Oklahoma A&M College official athletics logo",
+      "url": "https://pbs.twimg.com/profile_images/1730637482038095874/qBtSJw7f_400x400.jpg",
+      "page": "https://x.com/NEONorsemen",
+      "alt": "N.E.O. A.&M College Norsemen Logo",
+      "source": "NEO Athletics",
+      "credit": "Image source: NEO Athletics · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-053": {
     "campus": {
-      "search": "Murray State College Tishomingo, OK campus buildings"
+      "search": "Murray State College Tishomingo, OK campus buildings",
+      "url": "https://mscok.edu/_resources/images/ClockOnCampus.JPG",
+      "page": "https://mscok.edu/about/Tishomingo_Campus.html",
+      "alt": "Murray State College Campus Clock",
+      "source": "Murray State College",
+      "credit": "Image source: Murray State College · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Murray State College Tishomingo, OK softball field stadium"
+      "search": "Murray State College Tishomingo, OK softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fmscok.sidearmsports.com%2Fimages%2F2023%2F10%2F24%2FSoftball_Field_2.JPG",
+      "page": "https://mscaggies.com/sports/2023/10/12/softball-field.aspx",
+      "alt": "Murray State College Softball Field",
+      "source": "Murray State College Athletics",
+      "credit": "Image source: Murray State College Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Murray State College official athletics logo"
+      "search": "Murray State College official athletics logo",
+      "url": "https://images.sidearmdev.com/fit?height=450&type=jpeg&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fmscok.sidearmsports.com%2Fimages%2F2017%2F9%2F1%2FMSC_LOGO.png&width=800",
+      "page": "https://mscaggies.com/news/2017/8/27/general-kevin-o-connor-named-msc-mens-basketball-head-coach.aspx",
+      "alt": "Murray State College Athletics Logo",
+      "source": "Murray State College Athletics",
+      "credit": "Image source: Murray State College Athletics · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-054": {
     "campus": {
-      "search": "Cowley College Arkansas City, KS campus buildings"
+      "search": "Cowley College Arkansas City, KS campus buildings",
+      "url": "https://cowley.edu/_resources/assets/img/locations/image-list-galle-johnson-front.jpg",
+      "page": "https://cowley.edu/programs-and-degrees/science-computer-technology-engineering-and-math/veterinary-pre-transfer.html",
+      "alt": "Galle Johnson Hall Entrance",
+      "source": "Cowley College",
+      "credit": "Image source: Cowley College · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Cowley College Arkansas City, KS softball field stadium"
+      "search": "Cowley College Arkansas City, KS softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdbukjj6eu5tsf.cloudfront.net%2Fcloudtbirds.com%2Fimages%2F2025%2F5%2F1%2FDSC_0397.JPG",
+      "page": "https://cloudtbirds.com/news/2025/5/1/cloud-county-softball-ends-regular-season-with-two-losses-at-no-20-cowley-college.aspx",
+      "alt": "Softball game at Cowley College’s Lady Tiger Softball Field",
+      "source": "Cloud County Community College Athletics",
+      "credit": "Image source: Cloud County Community College Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Cowley College official athletics logo"
+      "search": "Cowley College official athletics logo",
+      "url": "https://app.streamlineathletes.com/assets/programs/1388/cowley-college_logo.png",
+      "page": "https://streamlineathletes.com/browse-teams/njcaa-d1/region-6",
+      "alt": "Cowley College Athletic Logo",
+      "source": "Streamline Athletes",
+      "credit": "Image source: Streamline Athletes · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-055": {
     "campus": {
-      "search": "Eastern Oklahoma State College Wilburton, OK campus buildings"
+      "search": "Eastern Oklahoma State College Wilburton, OK campus buildings",
+      "url": "https://www.eosc.edu/Content/Uploads/EOSC/Images/Content/Yield%20Giving%20Donation%20Web.jpg",
+      "page": "https://www.eosc.edu/news/eosc-receives-16-million-donation-from-philanthropist-mackenzie-scotts-yield-giving",
+      "alt": "Jeff H. Hall Library at Eastern Oklahoma State College",
+      "source": "Eastern Oklahoma State College",
+      "credit": "Image source: Eastern Oklahoma State College · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
       "search": "Eastern Oklahoma State College Wilburton, OK softball field stadium"
     },
     "logo": {
-      "search": "Eastern Oklahoma State College official athletics logo"
+      "search": "Eastern Oklahoma State College official athletics logo",
+      "url": "https://redshelf-images.s3-external-1.amazonaws.com/label_logo/EOSC_logo_2.jpg",
+      "page": "https://eoscbookstore.redshelf.com/",
+      "alt": "Eastern Oklahoma State College Bookstore Logo",
+      "source": "Eastern Oklahoma State College Bookstore",
+      "credit": "Image source: Eastern Oklahoma State College Bookstore · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-056": {
     "campus": {
-      "search": "Northern Oklahoma College–Tonkawa Tonkawa, OK campus buildings"
+      "search": "Northern Oklahoma College–Tonkawa Tonkawa, OK campus buildings",
+      "url": "https://cdn.stateuniversity.com/assets/logos/images/6738/large_art_Centre.jpg",
+      "page": "https://www.stateuniversity.com/universities/OK/Northern_Oklahoma_College.html",
+      "alt": "Northern Oklahoma College performing arts center in Tonkawa",
+      "source": "StateUniversity.com",
+      "credit": "Image source: StateUniversity.com · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
       "search": "Northern Oklahoma College–Tonkawa Tonkawa, OK softball field stadium"
     },
     "logo": {
-      "search": "Northern Oklahoma College–Tonkawa official athletics logo"
+      "search": "Northern Oklahoma College–Tonkawa official athletics logo",
+      "url": "https://pbs.twimg.com/profile_images/895860670360584192/Vcrn0CZj.jpg",
+      "page": "https://x.com/noctonkmavsath/status/2021598825723421112",
+      "alt": "NOC Tonkawa Mavericks Athletics Logo",
+      "source": "NOC Tonkawa Mavericks Athletics",
+      "credit": "Image source: NOC Tonkawa Mavericks Athletics · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-057": {
     "campus": {
-      "search": "McLennan Community College Waco, TX campus buildings"
+      "search": "McLennan Community College Waco, TX campus buildings",
+      "url": "https://mclennan.edu/cameron-hall/images/Cameron-Hall-Building.jpg",
+      "page": "https://www.mclennan.edu/foundation/cameron-hall.html",
+      "alt": "Cameron Hall at McLennan Community College",
+      "source": "McLennan Community College",
+      "credit": "Image source: McLennan Community College · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "McLennan Community College Waco, TX softball field stadium"
+      "search": "McLennan Community College Waco, TX softball field stadium",
+      "url": "https://pbs.twimg.com/media/GwuRsleXIAAftBv.jpg",
+      "page": "https://x.com/McLennan_SB",
+      "alt": "McLennan Softball Field Aerial View",
+      "source": "McLennan Softball",
+      "credit": "Image source: McLennan Softball · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "McLennan Community College official athletics logo"
+      "search": "McLennan Community College official athletics logo",
+      "url": "https://static.wixstatic.com/media/7383ad_5f721cd78d684379a67ffb8f83af7aaa~mv2.png/v1/fill/w_1200%2Ch_1200%2Cal_c/McLennan%20CC.png",
+      "page": "https://www.collegebaseballhub.com/school/mclennan-community-college",
+      "alt": "McLennan Community College Highlanders Logo",
+      "source": "College Baseball Hub",
+      "credit": "Image source: College Baseball Hub · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-058": {
     "campus": {
-      "search": "Temple College Temple, TX campus buildings"
+      "search": "Temple College Temple, TX campus buildings",
+      "url": "https://www.templecollege.edu/news/_images/2025-images/berry-hall-old.jpg",
+      "page": "https://templecollege.edu/",
+      "alt": "Berry Hall at Temple College",
+      "source": "Temple College",
+      "credit": "Image source: Temple College · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Temple College Temple, TX softball field stadium"
+      "search": "Temple College Temple, TX softball field stadium",
+      "url": "https://paragon-sports.com/wp-content/uploads/2023/11/Temple-SB_web-2.jpg",
+      "page": "https://paragon-sports.com/projects/danny-scott-sports-complex/",
+      "alt": "Temple College Softball Field Renovation",
+      "source": "Paragon Sports Constructors",
+      "credit": "Image source: Paragon Sports Constructors · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Temple College official athletics logo"
+      "search": "Temple College official athletics logo",
+      "url": "https://www.templecollege.edu/news/_images/2024-images/final-sport-logos-athletics.jpg",
+      "page": "https://www.templecollege.edu/news/2024/index.html",
+      "alt": "Temple College Leopards Athletics Logo",
+      "source": "Temple College",
+      "credit": "Image source: Temple College · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-059": {
     "campus": {
-      "search": "Trinity Valley Community College Athens, TX campus buildings"
+      "search": "Trinity Valley Community College Athens, TX campus buildings",
+      "url": "https://www.tvcc.edu/images/Athens-Campus.jpg",
+      "page": "https://www.tvcc.edu/meet-tvcc/campus-maps/index.html",
+      "alt": "TVCC Athens Campus Quad",
+      "source": "Trinity Valley Community College",
+      "credit": "Image source: Trinity Valley Community College · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Trinity Valley Community College Athens, TX softball field stadium"
+      "search": "Trinity Valley Community College Athens, TX softball field stadium",
+      "url": "https://pbs.twimg.com/media/HFzNic6W8AACnZi.jpg",
+      "page": "https://x.com/TVCCsports",
+      "alt": "Trinity Valley Community College Softball Field",
+      "source": "Trinity Valley Community College Athletics",
+      "credit": "Image source: Trinity Valley Community College Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Trinity Valley Community College official athletics logo"
+      "search": "Trinity Valley Community College official athletics logo",
+      "url": "https://cdn2-sr-application.sportsrecruits.com/images/soccerrecruits/2024/11/ab7c3c7df1b16473c0ed4d26661fbeb5.jpg",
+      "page": "https://sportsrecruits.com/organization/trinityvalleycc_womenssoccer",
+      "alt": "Trinity Valley Cardinals Logo",
+      "source": "SportsRecruits",
+      "credit": "Image source: SportsRecruits · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-060": {
     "campus": {
-      "search": "Weatherford College Weatherford, TX campus buildings"
+      "search": "Weatherford College Weatherford, TX campus buildings",
+      "url": "https://coursedog-images-public.s3.us-east-2.amazonaws.com/weatherford_college_colleague_ethos/GracepointMedia-A7-07546.jpg",
+      "page": "https://catalog.wc.edu/",
+      "alt": "Speaker Jim Wright Library Exterior",
+      "source": "Weatherford College",
+      "credit": "Image source: Weatherford College · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Weatherford College Weatherford, TX softball field stadium"
+      "search": "Weatherford College Weatherford, TX softball field stadium",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Weatherford_College_May_2017_29_%28Stuart_Field%29.jpg/960px-Weatherford_College_May_2017_29_%28Stuart_Field%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Weatherford_College_May_2017_29_(Stuart_Field).jpg",
+      "alt": "Stuart Field at Weatherford College",
+      "source": "Wikimedia Commons",
+      "credit": "Michael Barera · CC BY-SA 4.0 · cropped to fit",
+      "licenseName": "CC BY-SA 4.0",
+      "status": "licensed",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Reuse permitted under the linked license.",
+      "verification": "Image search displayed the image with matching source context.",
+      "author": "Michael Barera",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     "logo": {
-      "search": "Weatherford College official athletics logo"
+      "search": "Weatherford College official athletics logo",
+      "url": "https://static.wixstatic.com/media/7383ad_4bda448402eb4c7ba26d975caab7a8f2~mv2.png/v1/fill/w_500%2Ch_500%2Cal_c/Weatherford%20College.png",
+      "page": "https://www.collegebaseballhub.com/school/weatherford-college",
+      "alt": "Weatherford College Coyotes Logo",
+      "source": "College Baseball Hub",
+      "credit": "Image source: College Baseball Hub · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-061": {
     "campus": {
-      "search": "Johnson County Community College Overland Park, KS campus buildings"
+      "search": "Johnson County Community College Overland Park, KS campus buildings",
+      "url": "https://www.jccc.edu/conferences/consortium-for-computing-sciences-in-colleges/_files/campus-15-960x540.jpg",
+      "page": "https://www.jccc.edu/conferences/consortium-for-computing-sciences-in-colleges/",
+      "alt": "JCCC Campus View",
+      "source": "Johnson County Community College",
+      "credit": "Image source: Johnson County Community College · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Johnson County Community College Overland Park, KS softball field stadium"
+      "search": "Johnson County Community College Overland Park, KS softball field stadium",
+      "url": "https://static.wixstatic.com/media/c0963a_e6ab12afe6e14a6682a1ac853f9a1dd8~mv2.jpg/v1/fill/w_978%2Ch_527%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/Project%20Book%20-%20JCCC%20SB%20-%20Sized.jpg",
+      "page": "https://www.midwestsyntheticturf.com/johnson-county-community-college",
+      "alt": "JCCC Synthetic Turf Softball Field",
+      "source": "Midwest Synthetic Turf",
+      "credit": "Image source: Midwest Synthetic Turf · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Johnson County Community College official athletics logo"
+      "search": "Johnson County Community College official athletics logo",
+      "url": "https://marketplaces.opendorse.com/static/jccc-cavaliers/47574bd0-5b5f-4695-918a-58a80ae3baba.png",
+      "page": "https://opendorse.com/jccc-cavaliers",
+      "alt": "Johnson County CC Cavaliers Logo",
+      "source": "Opendorse",
+      "credit": "Image source: Opendorse · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-062": {
     "campus": {
-      "search": "Iowa Western Community College Council Bluffs, IA campus buildings"
+      "search": "Iowa Western Community College Council Bluffs, IA campus buildings",
+      "url": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/ibmig/cms/image/ketv/34021788-34021788.jpg?crop=1xw%3A0.99065533980582521xh%3Bcenter%2Ctop&resize=1200%3A%2A",
+      "page": "https://www.ketv.com/article/iwcc-unveils-new-engineering-building/7653754",
+      "alt": "Kinney Hall Engineering Building Entrance",
+      "source": "KETV",
+      "credit": "Image source: KETV · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Iowa Western Community College Council Bluffs, IA softball field stadium"
+      "search": "Iowa Western Community College Council Bluffs, IA softball field stadium",
+      "url": "https://nemahasports.com/wp-content/uploads/2024/03/Finished-IWCC-Ballfields.jpg",
+      "page": "https://nemahasports.com/project/iowa-western-community-college/",
+      "alt": "Iowa Western Community College Synthetic Turf Ballfields",
+      "source": "Nemaha Sports Construction",
+      "credit": "Image source: Nemaha Sports Construction · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Iowa Western Community College official athletics logo"
+      "search": "Iowa Western Community College official athletics logo",
+      "url": "https://static.wixstatic.com/media/7383ad_07a10bce02a5450eba5b434f4fb0ae93~mv2.png/v1/fill/w_1500%2Ch_1500%2Cal_c/Iowa%20Western%20CC.png",
+      "page": "https://www.collegebaseballhub.com/school/iowa-western-community-college",
+      "alt": "Iowa Western Community College Reivers Logo",
+      "source": "College Baseball Hub",
+      "credit": "Image source: College Baseball Hub · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   }
 }
