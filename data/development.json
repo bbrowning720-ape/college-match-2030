@@ -1,1 +1,436 @@
-{}
+{
+  "school-001": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Karli Godwin earned freshman All-America recognition at first base and added an NFCA All-Region honor as a sophomore. Second baseman Rosie Davis also made the 2024 Big 12 freshman team.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-002": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Ella McDowell started every game as a freshman, mostly at third base, and earned NFCA All-America honors. Brinli Bain started 59 games as a freshman across catcher, right field and designated player.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-003": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Two-way freshman Abby Carr started 56 games in 2026, including 19 in right field, and led Missouri in home runs and RBIs. She earned freshman All-America honors.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-004": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Freshman infielder Gabbie Garcia started 59 games and earned NFCA All-America honors in 2025. Ella Parker and Kasidi Pickering played on the 2024 title team and stayed through the move to the SEC.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-005": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "True freshman Ella Boyer started 55 games at catcher and utility in 2026, hit 19 home runs and was the Big 12’s unanimous Freshman of the Year.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-006": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Samantha Bland started 50 games as a freshman, mostly in the outfield, and made the Big Ten All-Freshman Team. Nebraska’s 2026 roster had 12 seniors and three true or redshirt freshmen.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-007": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Jessie Clemons led Iowa State in batting as a freshman while starting at several infield and outfield positions. Catcher Kasey Kane made 23 freshman starts.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-008": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Texas Tech started freshmen Bailey Lindemuth and Hailey Toney on the left side of the infield in 2025. In 2026, experienced Tennessee transfer Taylor Pannell started every game at third base.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-009": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Frankie Vrazel made 29 freshman starts, Kelsey Mathis finished her freshman season starting in right field, and KK Dement earned freshman All-America honors.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-010": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Baylor’s player profiles show young players earning starts. The 2026 roster also featured Brooklyn Carter, who had already earned Pac-12 freshman honors before joining Baylor.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-011": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Freshmen RyLee Gardner and Leilani Garcia started 42 and 29 games in 2026. Gardner played mostly in the outfield, and Garcia started at shortstop and second base.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-012": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Leighann Goode earned freshman All-America honors and set career highs with 10 homers and 43 RBIs as a junior. Reese Atwood earned NFCA All-America and a Gold Glove in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-013": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Outfielder Brynn Romine went from 34 freshman starts to 47 as a sophomore and raised her average from .232 to .278. Halle Studer started 51 games in the infield as a freshman.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-014": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Kinzey Woody earned freshman All-America honors in 2026 after turning around a slow start. Center fielder Jodie Epperson hit a career-best .333 while starting all 52 games.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-015": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Outfielder Annika Dill started all 54 games as a freshman and hit .270. She hit .271 in 44 games as a sophomore. Tulsa also used experienced transfers in its lineup.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-016": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Kaitlyn Graham started all 55 games as a freshman and raised her average from .308 to .331. Edmond infielder LJ Smith went from 46 to 57 starts and improved from .219 to .281.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-017": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Freshman infielder Ausha Moore made the American Conference All-Freshman and tournament teams in 2025. A new head coach took over for 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-018": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Jaelynn Duke raised her average from .295 to .321 and earned first-team All-WAC as a sophomore. Duke and infielder Casey Schultz each made more than 50 freshman starts.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-019": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Freshman center fielder Sophia Lundstrom earned first-team All-Conference USA in 2026. Peyton Helmly joined her on the freshman team, and transfer Veronica Harrison earned Newcomer of the Year.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-020": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Sophomore shortstop Jamie Varga started all 56 games in 2026 and drew 32 walks. Freshman infielder Morgan Wright also had nine multi-hit games.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-021": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Lilly Blagoue played in 38 games and started 13 as a freshman in 2026. Outfielder Kinley Wilkins made 24 starts in 2025 and 22 in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-022": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Brooklynn Danielson earned MVC Freshman of the Year, and Hayden Kurtz earned her first All-MVC honor after hitting .343 with six home runs in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-023": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Katy Huels started every game as a freshman in 2026, and Kenley Minor started 46 as a freshman in 2025. Minor later earned MVC Player of the Week.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-024": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "In 2026, freshman infielder Valeria Feeney started 43 games and hit .347. Freshman outfielder Kaylee Schweitzer started 38 and hit .360.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-025": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Outfielder Allie Furr moved from the CUSA All-Freshman Team to second-team All-CUSA. She started 54 games and hit .357 as a redshirt sophomore.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-026": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Julianna Martinez started 41 games mostly in the outfield as a freshman and 14 as a sophomore. Elizabeth Schaefer grew from a limited pitching role into a regular first baseman.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-027": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Second baseman Kat Zarate made all 58 starts in 2026 and hit 12 home runs. Her player bio documents career highs, with less evidence here on freshman starts.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-028": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Ava Rongisch went from 41 outfield starts as a freshman to 50 as a junior and raised her home runs from five as a sophomore to seven the next year. Marra Cramer earned league Defensive Player of the Year in the outfield.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-029": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Sophomore pitcher Natalie Kreuziger and junior outfielder Carly Ward made first-team All-OVC in 2026. The strongest early-career evidence here is in the circle.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-030": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Sophomore first baseman Kiya Jones made 29 starts, and sophomore catcher Alyssa Jones made 16. In the outfield, JUCO transfer Ryen Gaddis started 41 games.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-031": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Shortstop Emily Deramus was a two-year starter by her junior season and earned first-team All-MIAA and regional honors in back-to-back years.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-032": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Emily Davis earned MIAA Freshman of the Year in 2026. Kiki Pickens earned conference Pitcher of the Year honors, and the Lions also produced an All-American position player in Dillon.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-033": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Ava Laurent was the 2024 MIAA Freshman of the Year in the circle. At third base, JUCO transfer Kadyn Trochim went on to earn All-MIAA and a Gold Glove.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-034": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Sophomore catcher Saylor Brown and sophomore utility player Rylee Bush earned regular roles in 2026. Bush made 46 starts after joining the team from high school.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-035": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Sophomore third baseman Kinsley Birdwell made two appearances without a start in 2026. GAC Newcomer of the Year Sophia Luetticke starred that season, and Shelby Shelton took over as head coach for 2027.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-036": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Freshman outfielder Aubree Jones was the 2026 GAC Freshman of the Year. Arkansas Tech also earned coach and conference honors that season.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-037": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Catcher Marti Yaerger started all 59 games as a true freshman, hit .370 and made first-team All-Lone Star. Freshman outfielder Sydnee Seat earned 22 starts in the second half of the season.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-038": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Kaylee Davis played in 44 games as a freshman and made 33 starts at second base as a sophomore. She helped turn five double plays in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-039": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Charlea Cochran and Lauryn Heinle started 34 and 38 games as true freshmen. Both started fewer games in 2026, so the two seasons show how roles can change.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-040": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Second baseman Mackenzie Mlnarik started 47 games as a sophomore and earned All-MIAA recognition. Her record gives a clear example of an early role in the infield.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-041": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Freshman outfielder Bella Holland and two-way freshman Brooke Janning started all 64 games in 2026. First baseman Cadence Colborn went from second-team to first-team All-Lone Star.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-042": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Freshman outfielder Hannah Green hit .448 and stole 30 bases in 2026, earning second-team All-MIAA. Fellow outfielder Peyton Shepard also earned a league honor.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-043": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Sydney Wagner made 100 starts in her first two seasons. Brynley Smith recorded her first three-hit game as a sophomore in a win over ranked Rogers State.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-044": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Outfielder Makenzie Sais moved from second-team All-MIAA as a freshman to first team as a sophomore. She stole 67 bases and hit .419 by the 2026 awards announcement.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-045": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Haley Gardella started 103 games in two seasons at Cameron. She played catcher and third base, earned All-Region recognition, and moved up to Division I North Texas.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-046": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Zoey Sifuentes hit .408 in her rookie season, won Lone Star Freshman of the Year and made the NFCA All-Region team. Angelo State also recognized an experienced newcomer that season.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-047": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Center fielder Jentrie Gibson played 99 games in two seasons, earned first-team All-Region as a sophomore, and signed with Division I North Texas. Kenna Maker was Region II MVP in 2025.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-048": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Grayson infielder and catcher Sophia Jenkins moved on to Troy. Pitcher Riley Mays transferred to North Texas after moving from second-team to first-team conference honors at Grayson.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-049": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Two-way player Hadison Fults earned NFCA All-America as a freshman, helped Paris win its region as a sophomore, and announced a commitment to Division II Southern Arkansas.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-050": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Catcher Cady Dickey moved from Butler to Missouri Southern after playing 97 games and hitting .437 at Butler. That gives a concrete example of a catcher moving on to Division II.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-051": {
+    "score": null,
+    "confidence": "unrated",
+    "summary": "Connors State alum Tina Taylor went on to play at Oklahoma. The available records give limited evidence about current position-player starts and recent four-year placements.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-052": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Freshman Danica Tune earned starts in left field in 2026. Former NEO infielder Rylee Bayless later played at Oklahoma State, an example of the four-year path from an earlier era.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-053": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Bradi Harman advanced from NFCA second-team to first-team All-America at Murray State, then transferred to Division I North Texas. Aaron Mullens has led the program for more than a decade.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-054": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Outfielder Bre Curry moved to Division II Central Oklahoma, and catcher and infielder Maci Cole went to Division I Tulsa. Shayne Roberts moved from second-team to first-team all-conference at Cowley.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-055": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Catcher Keeley Johnson started 103 games at Eastern Oklahoma State and went from honorable mention to first-team All-Region before joining Oklahoma State.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-056": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Shortstop Faith Williams hit .374 across two seasons at Tonkawa and signed with Division II Missouri Southern. She gives a recent example of a position player moving on to a four-year team.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-057": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "McLennan sent Trinity Allen and outfielder Mickayla Tosch to Wichita State and pitcher Landrie Harris to Creighton. Allen started 41 games in her first Wichita State season.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-058": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Alyssa Budisalovich started all 66 games as a sophomore, made the NJCAA World Series all-tournament team and transferred to Division I Tarleton State.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-059": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Addison Wittram played all 64 games in her second season, hit .460 and moved on to Division I Tarleton State. Another former Cardinal earned all-region honors as a freshman before joining Northwestern State.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-060": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Outfielder Alexah Reyes stole a Weatherford-record 51 bases in 2024 and left with 95 career steals. She went on to make 48 starts at Division II Oklahoma Baptist.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-061": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Infielders Kate Ediger and Aspen Burgardt moved to Division II Washburn. Burgardt was the NJCAA Division II National Player of the Year as a freshman at Johnson County.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-062": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Infielder Kennedy Borud earned NJCAA All-America honors at Iowa Western, then moved on to Division I Florida Gulf Coast. That gives a documented path for an infielder.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  }
+}

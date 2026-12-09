@@ -5,81 +5,207 @@
     "summary": "Reached the NCAA tournament in all three recent seasons, including the 2024 College World Series and 2026 Super Regional.",
     "asOf": "2026-12-08"
   },
+  "school-002": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Arkansas reached the NCAA tournament three straight years, advancing from a regional in 2024 to a super regional in 2025 and the Women’s College World Series in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-003": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Missouri reached a super regional in 2024. It missed the NCAA tournament the next two years, improving from 25 wins in 2025 to 28 in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-004": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Oklahoma won the 2024 national championship and took the SEC regular-season title in each of its first two years in the conference.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-005": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Kansas went from six Big 12 wins in 2025 to a school-record 14 in 2026 and reached the NCAA tournament for the first time since 2015.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-006": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Nebraska followed a 2025 super regional with a 23–1 Big Ten record and a Women’s College World Series trip in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-007": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Iowa State won at least 30 games in both 2025 and 2026. Its league record slipped to 9–15 in 2026 even as the team set several hitting records.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-008": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Texas Tech won back-to-back Big 12 regular-season titles and reached the national championship series in both 2025 and 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-009": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Texas A&M reached a super regional in 2024 and hosted a regional in 2026. It posted a winning SEC record in all three recent seasons.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-010": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Baylor reached a super regional in 2024 and returned to an NCAA regional in 2026 after a .500 season in 2025.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-011": {
+    "score": 1,
+    "confidence": "moderate",
+    "summary": "Houston won four Big 12 games in 2025 and three in 2026. The Cougars finished 20–31 in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-012": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Texas followed a runner-up finish in 2024 with its first national title in 2025, then won the title again in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
   "school-013": {
     "score": 2,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "22–28 overall and 10–17 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Missouri State improved from 20 wins in 2025 to 22 in 2026 after moving to Conference USA.",
     "asOf": "2026-12-08"
+  },
+  "school-014": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Wichita State reached the American tournament final in 2024 and shared the league’s best regular-season record at 21–6 in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-015": {
+    "score": 2,
+    "confidence": "moderate",
+    "summary": "Tulsa won 30 games in 2024, then finished below .400 overall in both 2025 and 2026. Its conference record improved from eight wins to 10 in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-016": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Central Arkansas finished with winning ASUN records in all three years and improved to 36–20–1 overall in 2026, when it earned the conference tournament’s top seed.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-017": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "North Texas won 36 games in 2025 and reached the conference tournament after finishing 16–11 in the American. It finished 28–28 overall in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-018": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Tarleton improved from 36 wins in 2025 to a Division I program record of 38 in 2026 and reached the WAC tournament final.",
+    "asOf": "2026-12-08",
+    "provisional": true
   },
   "school-019": {
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "29–27 overall and 13–14 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Sam Houston improved from 20 wins in 2024 to 29 in 2026 and hovered near .500 in Conference USA the last two years.",
     "asOf": "2026-12-08"
   },
   "school-020": {
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "31–28 overall and 13–14 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Stephen F. Austin improved from 16 wins in 2024 to 31 in 2026, with near-.500 Southland records the last two seasons.",
     "asOf": "2026-12-08"
   },
   "school-021": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "23–30 overall and 16–10 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "SEMO posted three straight winning OVC records. Its overall record fell from 27–19 in 2025 to 23–30 in 2026.",
     "asOf": "2026-12-08"
   },
   "school-022": {
     "score": 4,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "34–17 overall and 21–6 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Southern Illinois won back-to-back MVC regular-season titles in 2024 and 2025 and reached its first NCAA regional final in 2024.",
     "asOf": "2026-12-08"
   },
   "school-023": {
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "29–23 overall and 17–9 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Murray State rebounded from 21 wins in 2025 to 29 in 2026 and reached the Missouri Valley tournament final.",
     "asOf": "2026-12-08"
+  },
+  "school-024": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "UT Arlington improved from 10–14 in the WAC in 2025 to 12–6 in 2026. It finished one game over .500 overall in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
   },
   "school-025": {
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "31–25 overall and 15–12 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Louisiana Tech won 31 or 32 games in each of the last three seasons and finished above .500 in Conference USA each year.",
     "asOf": "2026-12-08"
   },
+  "school-026": {
+    "score": 1,
+    "confidence": "moderate",
+    "summary": "Abilene Christian went 15–38 in 2025 and slipped to 7–41 in 2026. It won four WAC games in 2026 after winning 11 the prior year.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
   "school-027": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "39–22 overall and 16–8 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Texas State won 47 games and reached a regional final in 2024, then returned to the NCAA tournament in 2026.",
     "asOf": "2026-12-08"
   },
   "school-028": {
     "score": 4,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "37–12 overall and 15–2 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Omaha won the Summit tournament in 2024 and 2025 and went 15–2 in conference play in 2026.",
     "asOf": "2026-12-08"
   },
   "school-029": {
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "33–21 overall and 20–6 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "UT Martin rebounded from eight OVC wins in 2025 to 20 in 2026, finishing with 33 wins overall.",
     "asOf": "2026-12-08"
   },
   "school-030": {
     "score": 2,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "14–31 overall and 7–15 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Arkansas–Pine Bluff finished below .500 in all three recent seasons and won seven SWAC games in 2026.",
     "asOf": "2026-12-08"
   },
   "school-031": {
@@ -128,7 +254,7 @@
     "score": 4,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "43–16 overall and 30–10 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Oklahoma Christian improved from 38 wins in 2025 to 43 in 2026, with at least 29 Lone Star wins each year.",
     "asOf": "2026-12-08"
   },
   "school-038": {
@@ -142,56 +268,168 @@
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "29–23 overall and 12–12 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Northeastern State improved from 10 wins in 2024 to 29 in 2026, when it went .500 in the MIAA.",
     "asOf": "2026-12-08"
   },
   "school-040": {
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "31–21 overall and 10–14 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Northwest Missouri State rebounded from 22 wins in 2025 to 31 in 2026, though it went 10–14 in the MIAA that year.",
     "asOf": "2026-12-08"
   },
   "school-041": {
     "score": 5,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "54–10 overall and 36–4 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "West Texas A&M reached the NCAA tournament in 2024 and 2025 and followed with 54 wins and a 36–4 Lone Star record in 2026.",
     "asOf": "2026-12-08"
   },
   "school-042": {
     "score": 2,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "19–30 overall and 5–19 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Fort Hays State reached the MIAA quarterfinals in 2024 and 2025. Its league record slipped to 5–19 in 2026.",
     "asOf": "2026-12-08"
   },
   "school-043": {
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "29–18 overall and 14–10 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Emporia State won about 30 games in each of the three recent seasons and returned to a winning MIAA record in 2026.",
     "asOf": "2026-12-08"
   },
   "school-044": {
     "score": 4,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "36–19 overall and 12–12 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Washburn won at least 31 games in each of the three recent seasons and went 36–19 in 2026.",
     "asOf": "2026-12-08"
   },
   "school-045": {
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "28–25 overall and 20–20 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Cameron finished around .500 in Lone Star play in both 2025 and 2026 and won 29 and 28 games overall.",
     "asOf": "2026-12-08"
   },
   "school-046": {
     "score": 4,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "47–14 overall and 32–8 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Angelo State went from 37 wins in 2024 to 46 in 2025 and 47 in 2026, finishing 32–8 in Lone Star play that year.",
     "asOf": "2026-12-08"
+  },
+  "school-047": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Seminole State won 37 games in 2025, went 23–1 in its region schedule in 2026, and advanced to the NJCAA Division I World Series.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-048": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Grayson reached the 2025 NJCAA Division I World Series and started 2026 ranked near the top nationally. It posted a 24–8 Region 5 North record in the broadcaster’s standings.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-049": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Paris won the Region 14 tournament in 2026 and advanced to the final four of the NJCAA Division I World Series.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-050": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Butler won its league and district in 2025 to reach the NJCAA Division I World Series. It followed with a 26–6 league record in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-051": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Connors State entered the 2026 region tournament as the fifth seed and beat both Northeastern Oklahoma A&M and Rose State there.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-052": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "NEO won a game at the 2025 Region II tournament. Its college recap reports a district runner-up finish in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-053": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Murray State won 62 games in 2025 and 66 in 2026. The Aggies won their sixth straight regional tournament in 2026 and went to the NJCAA Division II World Series again.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-054": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Cowley won the Jayhawk Division II regular-season title at 20–2 in 2025 and finished second in its league and region tournament in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-055": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Eastern Oklahoma State earned the No. 2 seed in the 2026 district tournament. The Mountaineers also swept Labette and NEO earlier that spring.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-056": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Northern Oklahoma–Tonkawa improved from 24–31 to 30–27 between spring 2024 and spring 2025 and entered the 2026 district tournament as the No. 6 seed.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-057": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "McLennan entered the 2024 NJCAA World Series as the top seed. The Highlanders finished second in Region 5 North in 2026 and reached the regional quarterfinals.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-058": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Temple followed a 41-win 2025 season with a 30–2 Region 5 North mark and a trip to the 2026 NJCAA Division I World Series.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-059": {
+    "score": 5,
+    "confidence": "moderate",
+    "summary": "Trinity Valley went 22–2 in Region 14 North, was ranked fifth late in the regular season, and won a game at the 2026 NJCAA Division I World Series.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-060": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Weatherford won 40 games and went 22–10 in Region 5 North in 2026. It was ranked No. 23 late in the regular season and advanced to regionals.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-061": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Johnson County reached the NJCAA Division II World Series in 2024 and 2025 and won the conference regular-season title in 2026.",
+    "asOf": "2026-12-08",
+    "provisional": true
+  },
+  "school-062": {
+    "score": 4,
+    "confidence": "moderate",
+    "summary": "Iowa Western reached the NJCAA Division I World Series in 2024 and went back in 2026 after finishing 14–2 in its conference.",
+    "asOf": "2026-12-08",
+    "provisional": true
   }
 }

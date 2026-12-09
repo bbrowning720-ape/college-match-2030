@@ -73,13 +73,873 @@
       }
     ]
   },
+  "school-002": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "overall": 4,
+      "conference": 4,
+      "postseason": 4,
+      "rankings": 4,
+      "trajectory": 5
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 1,
+    "weightedScore": 4.1,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Arkansas reached the NCAA tournament three straight years, advancing from a regional in 2024 to a super regional in 2025 and the Women’s College World Series in 2026.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 37,
+        "losses": 18,
+        "conferenceWins": 14,
+        "conferenceLosses": 10,
+        "postseason": "NCAA Regional"
+      },
+      {
+        "year": 2025,
+        "wins": 44,
+        "losses": 14,
+        "conferenceWins": 14,
+        "conferenceLosses": 10,
+        "postseason": "NCAA Super Regional"
+      },
+      {
+        "year": 2026,
+        "wins": 47,
+        "losses": 13,
+        "conferenceWins": 15,
+        "conferenceLosses": 9,
+        "postseason": "WCWS",
+        "finalNFCARank": 7
+      }
+    ],
+    "rationale": "Arkansas reached the NCAA tournament three straight years, advancing from a regional in 2024 to a super regional in 2025 and the Women’s College World Series in 2026.",
+    "missing": "Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://arkansasrazorbacks.com/sport/w-softbl/stats/",
+        "title": "Stats | Arkansas Razorbacks",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://arkansasrazorbacks.com/wp-content/uploads/2026/05/SEC-Tourney-55-TBD.pdf#page=17",
+        "title": "COURTNEY DEIFEL",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://arkansasrazorbacks.com/wp-content/uploads/2026/02/RI-3.pdf#page=3",
+        "title": "2026 TEAM QUICK FACTS",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://d1sportsnet.com/softball/rankings/coaches.php",
+        "title": "NFCA",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://arkansasrazorbacks.com/no-5-arkansas-razorbacks-historic-season-comes-to-an-end-at-wcws/",
+        "title": "No. 5 Arkansas Razorbacks’ Historic Season Comes to an End at WCWS | Arkansas Razorbacks",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.collegepollarchive.com/softball/nfca/seasons.cfm?seasonid=2026",
+        "title": "2026 Final NFCA Softball Poll | College Poll Archive",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-003": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "overall": 3,
+      "conference": 2,
+      "postseason": 3,
+      "rankings": 3,
+      "trajectory": 2
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 1,
+    "weightedScore": 2.7,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Missouri reached a super regional in 2024. It missed the NCAA tournament the next two years, improving from 25 wins in 2025 to 28 in 2026.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 48,
+        "losses": 18,
+        "conferenceWins": 13,
+        "conferenceLosses": 11,
+        "postseason": "NCAA Super Regional",
+        "finalNFCARank": 11
+      },
+      {
+        "year": 2025,
+        "wins": 25,
+        "losses": 31,
+        "conferenceWins": 6,
+        "conferenceLosses": 18,
+        "postseason": "No NCAA berth"
+      },
+      {
+        "year": 2026,
+        "wins": 28,
+        "losses": 29,
+        "conferenceWins": 9,
+        "conferenceLosses": 15,
+        "postseason": "No NCAA berth"
+      }
+    ],
+    "rationale": "Missouri reached a super regional in 2024. It missed the NCAA tournament the next two years, improving from 25 wins in 2025 to 28 in 2026.",
+    "missing": "Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://mutigers.com/mizzou-softball-archives",
+        "title": "Mizzou Softball Archives - University of Missouri Athletics Official Website",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-004": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "overall": 5,
+      "conference": 5,
+      "postseason": 5,
+      "rankings": 5,
+      "trajectory": 5
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 1,
+    "weightedScore": 5,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Oklahoma won the 2024 national championship and took the SEC regular-season title in each of its first two years in the conference.",
+    "seasons": [
+      {
+        "year": 2024,
+        "postseason": "WCWS champion"
+      },
+      {
+        "year": 2025,
+        "wins": 52,
+        "losses": 9,
+        "conferenceWins": 17,
+        "conferenceLosses": 7,
+        "postseason": "WCWS"
+      },
+      {
+        "year": 2026,
+        "wins": 52,
+        "losses": 10,
+        "conferenceWins": 20,
+        "conferenceLosses": 4,
+        "postseason": "NCAA Super Regional",
+        "finalNFCARank": 8
+      }
+    ],
+    "rationale": "Oklahoma won the 2024 national championship and took the SEC regular-season title in each of its first two years in the conference.",
+    "missing": "Overall or league record incomplete for 2024. Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://soonersports.com/sports/2020/7/14/sb-conference-titles",
+        "title": "Conference Titles - University of Oklahoma",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://soonersports.com/news/2026/2/4/softball-sooners-start-2026-season-in-arizona",
+        "title": "Softball Starts 2026 Season in Arizona - University of Oklahoma",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.secsports.com/sport/softball",
+        "title": "Softball - Southeastern Conference",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://collegepollarchive.com/softball/nfca/seasons.cfm?seasonid=2026",
+        "title": "2026 Final NFCA Softball Poll | College Poll Archive",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.ncaa.com/news/softball/article/2026-06-04/texas-wins-2026-ncaa-di-softball-championship",
+        "title": "Texas wins the 2026 NCAA DI softball championship | NCAA.com",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-005": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "overall": 3,
+      "conference": 3,
+      "postseason": 3,
+      "rankings": null,
+      "trajectory": 4
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.85,
+    "weightedScore": 3.1176470588235294,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Kansas went from six Big 12 wins in 2025 to a school-record 14 in 2026 and reached the NCAA tournament for the first time since 2015.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 28,
+        "losses": 25,
+        "ties": 1,
+        "conferenceWins": 11,
+        "conferenceLosses": 16
+      },
+      {
+        "year": 2025,
+        "wins": 22,
+        "losses": 28,
+        "conferenceWins": 6,
+        "conferenceLosses": 18
+      },
+      {
+        "year": 2026,
+        "wins": 36,
+        "losses": 21,
+        "conferenceWins": 14,
+        "conferenceLosses": 10,
+        "postseason": "NCAA Regional"
+      }
+    ],
+    "rationale": "Kansas went from six Big 12 wins in 2025 to a school-record 14 in 2026 and reached the NCAA tournament for the first time since 2015. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025.",
+    "sources": [
+      {
+        "url": "https://big12sports.com/standings.aspx?standings=199",
+        "title": "2024 Softball Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://static.big12sports.com/custompages/pdfs/softball/2025Big12SoftballWeeklyRelease.pdf?path=softball#page=1",
+        "title": "BIG 12 CONFERENCE",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://big12sports.com/standings.aspx?path=softball",
+        "title": "2026 Softball Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://kuathletics.com/news/2026/5/17/record-breaking-season-concludes-in-norman-regional-for-kansas-softball",
+        "title": "Record-Breaking Season Concludes in Norman Regional for Kansas Softball - University of Kansas",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://kuathletics.com/documents/download/2025/4/22/2025_KUSB_GAME_NOTES_KC_2_.pdf#page=2",
+        "title": "@KUSoftball",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-006": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "overall": 5,
+      "conference": 4,
+      "postseason": 4,
+      "rankings": 4,
+      "trajectory": 5
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 1,
+    "weightedScore": 4.4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Nebraska followed a 2025 super regional with a 23–1 Big Ten record and a Women’s College World Series trip in 2026.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 30,
+        "losses": 23,
+        "conferenceWins": 12,
+        "conferenceLosses": 9
+      },
+      {
+        "year": 2025,
+        "wins": 43,
+        "losses": 15,
+        "postseason": "NCAA Super Regional"
+      },
+      {
+        "year": 2026,
+        "wins": 52,
+        "losses": 8,
+        "conferenceWins": 23,
+        "conferenceLosses": 1,
+        "postseason": "WCWS",
+        "finalNFCARank": 5
+      }
+    ],
+    "rationale": "Nebraska followed a 2025 super regional with a 23–1 Big Ten record and a Women’s College World Series trip in 2026.",
+    "missing": "Overall or league record incomplete for 2025. Postseason detail incomplete for 2024. Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://huskers.com/news/2026/05/3/huskers-wrap-up-regular-season-with-sweep-of-penn-state",
+        "title": "Huskers Wrap Up Regular Season with Sweep of Penn State - University of Nebraska - Official Athletics Website",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://storage.googleapis.com/huskers-com-prod/2026/03/30/gxvadImUiJ0eTw5tzSkmfW7RaH7kho2ybBVRWwG5.pdf#page=2",
+        "title": "NEBRASKA SOFTBALL",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://huskers.com/news/2026/05/31/huskers-season-ends-at-womens-college-world-series",
+        "title": "Huskers’ Season Ends at Women’s College World Series - University of Nebraska - Official Athletics Website",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://bigten.org/standings.aspx?path=softball",
+        "title": "2026 Softball Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://collegepollarchive.com/softball/nfca/seasons.cfm?seasonid=2026",
+        "title": "2026 Final NFCA Softball Poll | College Poll Archive",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://storage.googleapis.com/huskers-com-prod/2026/01/30/9Nc7oeDqh19VWGdwS4slGXSzntrjQOpPe3vbWwWz.pdf#page=90",
+        "title": "2026 Nebraska Softball — Yearly Coaching Records",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://d1sportsnet.com/softball/rankings/coaches.php",
+        "title": "NFCA",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-007": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "overall": 3,
+      "conference": 3,
+      "postseason": 2,
+      "rankings": null,
+      "trajectory": 3
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.85,
+    "weightedScore": 2.7058823529411766,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Iowa State won at least 30 games in both 2025 and 2026. Its league record slipped to 9–15 in 2026 even as the team set several hitting records.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 20,
+        "losses": 31,
+        "conferenceWins": 6,
+        "conferenceLosses": 18
+      },
+      {
+        "year": 2025,
+        "wins": 31,
+        "losses": 23,
+        "conferenceWins": 15,
+        "conferenceLosses": 9
+      },
+      {
+        "year": 2026,
+        "wins": 32,
+        "losses": 23,
+        "conferenceWins": 9,
+        "conferenceLosses": 15
+      }
+    ],
+    "rationale": "Iowa State won at least 30 games in both 2025 and 2026. Its league record slipped to 9–15 in 2026 even as the team set several hitting records. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025, 2026.",
+    "sources": [
+      {
+        "url": "https://static.big12sports.com/custompages/pdfs/softball/2025Big12SoftballWeeklyRelease.pdf?path=softball#page=1",
+        "title": "BIG 12 CONFERENCE",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://big12sports.com/standings.aspx?path=softball",
+        "title": "2026 Softball Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cyclones.com/news/2026/6/11/2026-season-recap-softball",
+        "title": "2026 Season Recap: Softball - Iowa State Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://big12sports.com/standings.aspx?standings=199",
+        "title": "2024 Softball Standings",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-008": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "overall": 5,
+      "conference": 5,
+      "postseason": 5,
+      "rankings": 5,
+      "trajectory": 5
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 1,
+    "weightedScore": 5,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Texas Tech won back-to-back Big 12 regular-season titles and reached the national championship series in both 2025 and 2026.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 29,
+        "losses": 21,
+        "conferenceWins": 8,
+        "conferenceLosses": 16
+      },
+      {
+        "year": 2025,
+        "wins": 54,
+        "losses": 14,
+        "conferenceWins": 20,
+        "conferenceLosses": 4,
+        "postseason": "WCWS runner-up"
+      },
+      {
+        "year": 2026,
+        "wins": 61,
+        "losses": 10,
+        "conferenceWins": 21,
+        "conferenceLosses": 3,
+        "postseason": "WCWS runner-up",
+        "finalNFCARank": 2
+      }
+    ],
+    "rationale": "Texas Tech won back-to-back Big 12 regular-season titles and reached the national championship series in both 2025 and 2026.",
+    "missing": "Postseason detail incomplete for 2024. Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://static.big12sports.com/custompages/pdfs/softball/2025Big12SoftballWeeklyRelease.pdf?path=softball#page=1",
+        "title": "BIG 12 CONFERENCE",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://big12sports.com/standings.aspx?path=softball",
+        "title": "2026 Softball Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/texastech.com/documents/2026/6/3/Game_Notes_-_Champ_Series.pdf?timestamp=20260603030002#page=1",
+        "title": "8 NCAA Tournament Appearances · 5 All-Americans · 79 All-Big 12 Selections",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://collegesportsschedules.com/texas/softball/2026/",
+        "title": "Texas Longhorns Softball Schedule 2026",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://d1sportsnet.com/softball/rankings/coaches.php",
+        "title": "NFCA",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://big12sports.com/standings.aspx?standings=199",
+        "title": "2024 Softball Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.ncaa.com/news/softball/article/2026-06-04/texas-wins-2026-ncaa-di-softball-championship",
+        "title": "Texas wins the 2026 NCAA DI softball championship | NCAA.com",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-009": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "overall": 4,
+      "conference": 4,
+      "postseason": 4,
+      "rankings": 4,
+      "trajectory": 3
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 1,
+    "weightedScore": 3.9,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Texas A&M reached a super regional in 2024 and hosted a regional in 2026. It posted a winning SEC record in all three recent seasons.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 44,
+        "losses": 15,
+        "conferenceWins": 15,
+        "conferenceLosses": 9,
+        "postseason": "NCAA Super Regional"
+      },
+      {
+        "year": 2025,
+        "wins": 48,
+        "losses": 11,
+        "conferenceWins": 16,
+        "conferenceLosses": 7,
+        "postseason": "NCAA Regional"
+      },
+      {
+        "year": 2026,
+        "wins": 38,
+        "losses": 19,
+        "conferenceWins": 16,
+        "conferenceLosses": 8,
+        "postseason": "NCAA Regional final"
+      }
+    ],
+    "rationale": "Texas A&M reached a super regional in 2024 and hosted a regional in 2026. It posted a winning SEC record in all three recent seasons.",
+    "missing": "Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://storage.googleapis.com/auburn-prod/2026/02/02/1TdDj4eMcs4O8jIO8vmxPEO0kOVLwgTdX7UNgW4K.pdf#page=182",
+        "title": "AUBURN SOFTBALL — ALL-TIME SEC STANDINGS",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.secsports.com/sport/softball",
+        "title": "Softball - Southeastern Conference",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://12thman.com/texas-am-softball-stats-archive",
+        "title": "Texas A&M Softball Stats Archive - Texas A&M Aggies - Official Athletics Website",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://d1e6xbptvrg0sy.cloudfront.net/news/2026/05/17/texas-am-concludes-2026-season-in-ncaa-regional-final",
+        "title": "Texas A&M Concludes 2026 Season in NCAA Regional Final - Texas A&M Aggies - Official Athletics Website",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://d1softball.com/rankings/",
+        "title": "Rankings",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-010": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "overall": 3,
+      "conference": 3,
+      "postseason": 4,
+      "rankings": null,
+      "trajectory": 3
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.85,
+    "weightedScore": 3.2941176470588234,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Baylor reached a super regional in 2024 and returned to an NCAA regional in 2026 after a .500 season in 2025.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 36,
+        "losses": 23,
+        "conferenceWins": 14,
+        "conferenceLosses": 13,
+        "postseason": "NCAA Super Regional"
+      },
+      {
+        "year": 2025,
+        "wins": 27,
+        "losses": 27,
+        "conferenceWins": 11,
+        "conferenceLosses": 13,
+        "postseason": "No NCAA berth"
+      },
+      {
+        "year": 2026,
+        "wins": 30,
+        "losses": 28,
+        "conferenceWins": 10,
+        "conferenceLosses": 14,
+        "postseason": "NCAA Regional"
+      }
+    ],
+    "rationale": "Baylor reached a super regional in 2024 and returned to an NCAA regional in 2026 after a .500 season in 2025. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: national rankings and strength of schedule.",
+    "sources": [
+      {
+        "url": "https://baylorbears.com/sports/2018/11/28/softball-statistical-archive",
+        "title": "Softball Statistical Archive - Baylor",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://baylorbears.com/documents/download/2026/5/14/BU_SB_Game_Notes_2026_NCAA_Regional.pdf#page=8",
+        "title": "NCAA AUSTIN REGIONAL",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://big12sports.com/standings.aspx?path=softball",
+        "title": "2026 Softball Standings",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-011": {
+    "score": 1,
+    "confidence": "moderate",
+    "components": {
+      "overall": 2,
+      "conference": 1,
+      "postseason": 1,
+      "rankings": null,
+      "trajectory": 1
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.85,
+    "weightedScore": 1.3529411764705883,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Houston won four Big 12 games in 2025 and three in 2026. The Cougars finished 20–31 in 2026.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 25,
+        "losses": 30,
+        "conferenceWins": 4,
+        "conferenceLosses": 23
+      },
+      {
+        "year": 2025,
+        "wins": 22,
+        "losses": 25,
+        "conferenceWins": 4,
+        "conferenceLosses": 18
+      },
+      {
+        "year": 2026,
+        "wins": 20,
+        "losses": 31,
+        "conferenceWins": 3,
+        "conferenceLosses": 21,
+        "postseason": "No NCAA berth"
+      }
+    ],
+    "rationale": "Houston won four Big 12 games in 2025 and three in 2026. The Cougars finished 20–31 in 2026. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025.",
+    "sources": [
+      {
+        "url": "https://static.big12sports.com/custompages/pdfs/softball/2025Big12SoftballWeeklyRelease.pdf?path=softball#page=1",
+        "title": "BIG 12 CONFERENCE",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://big12sports.com/standings.aspx?path=softball",
+        "title": "2026 Softball Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://uhcougars.com/sports/softball/schedule/2026",
+        "title": "2026 Softball Schedule - University of Houston Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://thedailycougar.com/2026/06/09/houston-softball-ends-2026-season-with-progress-power/",
+        "title": "Houston softball ends 2026 season with progress, power - The Cougar",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://big12sports.com/standings.aspx?standings=199",
+        "title": "2024 Softball Standings",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-012": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "overall": 5,
+      "conference": 5,
+      "postseason": 5,
+      "rankings": 5,
+      "trajectory": 5
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 1,
+    "weightedScore": 5,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Texas followed a runner-up finish in 2024 with its first national title in 2025, then won the title again in 2026.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 55,
+        "losses": 10,
+        "conferenceWins": 23,
+        "conferenceLosses": 4,
+        "postseason": "WCWS runner-up"
+      },
+      {
+        "year": 2025,
+        "wins": 56,
+        "losses": 12,
+        "conferenceWins": 16,
+        "conferenceLosses": 8,
+        "postseason": "WCWS champion"
+      },
+      {
+        "year": 2026,
+        "wins": 53,
+        "losses": 12,
+        "conferenceWins": 16,
+        "conferenceLosses": 8,
+        "postseason": "WCWS champion",
+        "finalNFCARank": 1
+      }
+    ],
+    "rationale": "Texas followed a runner-up finish in 2024 with its first national title in 2025, then won the title again in 2026.",
+    "missing": "Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://big12sports.com/standings.aspx?standings=199",
+        "title": "2024 Softball Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://storage.googleapis.com/auburn-prod/2026/02/02/1TdDj4eMcs4O8jIO8vmxPEO0kOVLwgTdX7UNgW4K.pdf#page=182",
+        "title": "AUBURN SOFTBALL — ALL-TIME SEC STANDINGS",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.secsports.com/sport/softball",
+        "title": "Softball - Southeastern Conference",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://texaslonghorns.com/news/2026/2/5/softball-preview-opening-weekend-at-utsa-invitational",
+        "title": "Softball preview: Opening weekend at UTSA Invitational - University of Texas Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://collegesportsschedules.com/texas/softball/2026/",
+        "title": "Texas Longhorns Softball Schedule 2026",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://d1sportsnet.com/softball/rankings/coaches.php",
+        "title": "NFCA",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.ncaa.com/news/softball/article/2026-06-04/texas-wins-2026-ncaa-di-softball-championship",
+        "title": "Texas wins the 2026 NCAA DI softball championship | NCAA.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.ncaa.com/history/softball/d1",
+        "title": "DI Softball Championship History | NCAA.com",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
   "school-013": {
     "score": 2,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "22–28 overall and 10–17 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Missouri State improved from 20 wins in 2025 to 22 in 2026 after moving to Conference USA.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2025,
+        "wins": 20,
+        "losses": 33
+      },
       {
         "year": 2026,
         "wins": 22,
@@ -93,25 +953,405 @@
       "conference": 2,
       "postseason": null,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 3
     },
-    "weightCoverage": 0.5,
-    "weightedScore": 2,
+    "weightCoverage": 0.6,
+    "weightedScore": 2.1666666666666665,
     "sources": [
       {
         "url": "https://conferenceusa.com/standings.aspx?path=softball",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/missouristatebears.com/documents/2026/4/14/12_-_Tulsa_-_Jax_State.pdf#page=3",
+        "title": "MISSOURI STATE GAME NOTES",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: postseason results, national rankings and strength of schedule. No verified season record for 2024. Overall or league record incomplete for 2025. Postseason detail incomplete for 2025, 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Missouri State improved from 20 wins in 2025 to 22 in 2026 after moving to Conference USA. Score uses the weights of the documented components, normalized to their combined weight."
+  },
+  "school-014": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "overall": 4,
+      "conference": 4,
+      "postseason": 3,
+      "rankings": null,
+      "trajectory": 4
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.85,
+    "weightedScore": 3.7058823529411766,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Wichita State reached the American tournament final in 2024 and shared the league’s best regular-season record at 21–6 in 2026.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 28,
+        "losses": 22,
+        "postseason": "American tournament runner-up"
+      },
+      {
+        "year": 2025,
+        "wins": 29,
+        "losses": 25,
+        "ties": 1,
+        "conferenceWins": 15,
+        "conferenceLosses": 11,
+        "conferenceTies": 1
+      },
+      {
+        "year": 2026,
+        "wins": 35,
+        "losses": 17,
+        "conferenceWins": 21,
+        "conferenceLosses": 6
+      }
+    ],
+    "rationale": "Wichita State reached the American tournament final in 2024 and shared the league’s best regular-season record at 21–6 in 2026. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: national rankings and strength of schedule. Overall or league record incomplete for 2024. Postseason detail incomplete for 2025, 2026.",
+    "sources": [
+      {
+        "url": "https://theamerican.org/allstandings.aspx",
+        "title": "Conference Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://theamerican.org/standings.aspx?standings=119",
+        "title": "2025 Softball Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2026/4/1/35-37_Tulsa.pdf#page=7",
+        "title": "Wichita State Softball — Kristi Bredbenner",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-015": {
+    "score": 2,
+    "confidence": "moderate",
+    "components": {
+      "overall": 2,
+      "conference": 2,
+      "postseason": null,
+      "rankings": null,
+      "trajectory": 2
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.6,
+    "weightedScore": 2,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Tulsa won 30 games in 2024, then finished below .400 overall in both 2025 and 2026. Its conference record improved from eight wins to 10 in 2026.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 30,
+        "losses": 23,
+        "conferenceWins": 14,
+        "conferenceLosses": 13
+      },
+      {
+        "year": 2025,
+        "wins": 21,
+        "losses": 33,
+        "conferenceWins": 8,
+        "conferenceLosses": 19
+      },
+      {
+        "year": 2026,
+        "wins": 20,
+        "losses": 32,
+        "conferenceWins": 10,
+        "conferenceLosses": 17
+      }
+    ],
+    "rationale": "Tulsa won 30 games in 2024, then finished below .400 overall in both 2025 and 2026. Its conference record improved from eight wins to 10 in 2026. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: postseason results, national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025, 2026.",
+    "sources": [
+      {
+        "url": "https://tulsahurricane.com/documents/download/2026/3/3/2026_Game_Notes_-_Central_Arkansas.pdf#page=3",
+        "title": "2026 GOLDEN HURRICANE SOFTBALL",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://theamerican.org/allstandings.aspx",
+        "title": "Conference Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://theamerican.org/standings.aspx?standings=119",
+        "title": "2025 Softball Standings",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-016": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "overall": 4,
+      "conference": 4,
+      "postseason": 3,
+      "rankings": null,
+      "trajectory": 4
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.85,
+    "weightedScore": 3.7058823529411766,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Central Arkansas finished with winning ASUN records in all three years and improved to 36–20–1 overall in 2026, when it earned the conference tournament’s top seed.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 26,
+        "losses": 27,
+        "ties": 1,
+        "conferenceWins": 15,
+        "conferenceLosses": 7,
+        "conferenceTies": 1
+      },
+      {
+        "year": 2025,
+        "wins": 28,
+        "losses": 27,
+        "conferenceWins": 16,
+        "conferenceLosses": 7
+      },
+      {
+        "year": 2026,
+        "wins": 36,
+        "losses": 20,
+        "ties": 1,
+        "conferenceWins": 16,
+        "conferenceLosses": 6,
+        "conferenceTies": 1,
+        "postseason": "ASUN tournament No. 1 seed"
+      }
+    ],
+    "rationale": "Central Arkansas finished with winning ASUN records in all three years and improved to 36–20–1 overall in 2026, when it earned the conference tournament’s top seed. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025.",
+    "sources": [
+      {
+        "url": "https://asunsports.org/standings.aspx?standings=259",
+        "title": "2026 Softball Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://asunsports.org/standings.aspx?standings=235",
+        "title": "2024 Softball Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://asunsports.org/standings.aspx?standings=246",
+        "title": "2025 Softball Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://ucasports.com/sports/softball/roster/kaitlyn-graham/11270",
+        "title": "Kaitlyn Graham - 2027 - Softball - University of Central Arkansas Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-017": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "overall": 3,
+      "conference": 3,
+      "postseason": 3,
+      "rankings": null,
+      "trajectory": 3
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.85,
+    "weightedScore": 3,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "North Texas won 36 games in 2025 and reached the conference tournament after finishing 16–11 in the American. It finished 28–28 overall in 2026.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 32,
+        "losses": 24,
+        "conferenceWins": 17,
+        "conferenceLosses": 10
+      },
+      {
+        "year": 2025,
+        "wins": 36,
+        "losses": 21,
+        "conferenceWins": 16,
+        "conferenceLosses": 11,
+        "postseason": "American tournament quarterfinal win"
+      },
+      {
+        "year": 2026,
+        "wins": 28,
+        "losses": 28,
+        "conferenceWins": 14,
+        "conferenceLosses": 13
+      }
+    ],
+    "rationale": "North Texas won 36 games in 2025 and reached the conference tournament after finishing 16–11 in the American. It finished 28–28 overall in 2026. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: national rankings and strength of schedule. Postseason detail incomplete for 2024, 2026.",
+    "sources": [
+      {
+        "url": "https://theamerican.org/allstandings.aspx",
+        "title": "Conference Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ecupirates.com/documents/2025/2/3/SB_2025_Gamecock_Invitational_Notes.pdf#page=6",
+        "title": "2024 Final American Athletic Conference Softball Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/meangreensports.com/documents/2026/2/19/26-0219_UNT_SB_Game_Notes_Lion_Classic.pdf?timestamp=20260219082142#page=2",
+        "title": "2026 ROSTER",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://theamerican.org/schedule.aspx?schedule=1322",
+        "title": "2025 North Texas Softball Schedule - American Conference",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://meangreensports.com/sports/softball/roster/moore-ausha/7012",
+        "title": "Ausha Moore - Softball - University of North Texas Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-018": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "overall": 4,
+      "conference": 4,
+      "postseason": 4,
+      "rankings": null,
+      "trajectory": 4
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.85,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Tarleton improved from 36 wins in 2025 to a Division I program record of 38 in 2026 and reached the WAC tournament final.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 23,
+        "losses": 32,
+        "conferenceWins": 9,
+        "conferenceLosses": 16
+      },
+      {
+        "year": 2025,
+        "wins": 36,
+        "losses": 22,
+        "conferenceWins": 16,
+        "conferenceLosses": 8
+      },
+      {
+        "year": 2026,
+        "wins": 38,
+        "losses": 23,
+        "conferenceWins": 13,
+        "conferenceLosses": 5,
+        "postseason": "WAC tournament runner-up"
+      }
+    ],
+    "rationale": "Tarleton improved from 36 wins in 2025 to a Division I program record of 38 in 2026 and reached the WAC tournament final. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025.",
+    "sources": [
+      {
+        "url": "https://tarletonsports.com/news/2026/9/2/tarleton-state-softball-announces-2026-fall-schedule.aspx",
+        "title": "Tarleton State Softball announces 2026 fall schedule - Tarleton State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://tarletonsports.com/news/2026/5/9/softball-tarleton-state-closes-historic-season-as-wac-tournament-runner-up.aspx",
+        "title": "Tarleton State closes historic season as WAC Tournament Runner-Up - Tarleton State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/uvu.sidearmsports.com/documents/2026/2/4/Week1NotesUVU.pdf#page=6",
+        "title": "Western Athletic Conference",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.amazonaws.com/wacsports.com/documents/2025/9/4/Softball_Records_26.pdf#page=38",
+        "title": "WAC All-Time Standings",
+        "accessed": "2026-12-08"
+      }
+    ]
   },
   "school-019": {
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "29–27 overall and 13–14 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Sam Houston improved from 20 wins in 2024 to 29 in 2026 and hovered near .500 in Conference USA the last two years.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2024,
+        "wins": 20,
+        "losses": 30,
+        "conferenceWins": 8,
+        "conferenceLosses": 15
+      },
+      {
+        "year": 2025,
+        "wins": 28,
+        "losses": 29,
+        "conferenceWins": 14,
+        "conferenceLosses": 13
+      },
       {
         "year": 2026,
         "wins": 29,
@@ -125,25 +1365,52 @@
       "conference": 2,
       "postseason": null,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 4
     },
-    "weightCoverage": 0.5,
-    "weightedScore": 2.5999999999999996,
+    "weightCoverage": 0.6,
+    "weightedScore": 2.8333333333333335,
     "sources": [
       {
         "url": "https://conferenceusa.com/standings.aspx?path=softball",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://gobearkats.com/sports/2007/10/7/1258483",
+        "title": "Softball Stat Archive & History - Sam Houston",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: postseason results, national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025, 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Sam Houston improved from 20 wins in 2024 to 29 in 2026 and hovered near .500 in Conference USA the last two years. Score uses the weights of the documented components, normalized to their combined weight."
   },
   "school-020": {
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "31–28 overall and 13–14 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Stephen F. Austin improved from 16 wins in 2024 to 31 in 2026, with near-.500 Southland records the last two seasons.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2024,
+        "wins": 16,
+        "losses": 39,
+        "conferenceWins": 9,
+        "conferenceLosses": 17
+      },
+      {
+        "year": 2025,
+        "wins": 27,
+        "losses": 29,
+        "conferenceWins": 14,
+        "conferenceLosses": 13
+      },
       {
         "year": 2026,
         "wins": 31,
@@ -154,28 +1421,60 @@
     ],
     "components": {
       "overall": 3,
-      "conference": 2,
+      "conference": 3,
       "postseason": null,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 4
     },
-    "weightCoverage": 0.5,
-    "weightedScore": 2.5999999999999996,
+    "weightCoverage": 0.6,
+    "weightedScore": 3.1666666666666665,
     "sources": [
       {
         "url": "https://www.southland.org/allstandings.aspx",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.warrennolan.com/softball/2025/conference/Southland",
+        "title": "Conference Standings - 2025 Southland Softball | WarrenNolan.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.amazonaws.com/wacsports.com/documents/2025/1/28/Softball_Records_25.pdf#page=35",
+        "title": "WAC All-Time Standings",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: postseason results, national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025, 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Stephen F. Austin improved from 16 wins in 2024 to 31 in 2026, with near-.500 Southland records the last two seasons. Score uses the weights of the documented components, normalized to their combined weight."
   },
   "school-021": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "23–30 overall and 16–10 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "SEMO posted three straight winning OVC records. Its overall record fell from 27–19 in 2025 to 23–30 in 2026.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2024,
+        "wins": 28,
+        "losses": 26,
+        "conferenceWins": 19,
+        "conferenceLosses": 8
+      },
+      {
+        "year": 2025,
+        "wins": 27,
+        "losses": 19,
+        "conferenceWins": 17,
+        "conferenceLosses": 9
+      },
       {
         "year": 2026,
         "wins": 23,
@@ -185,29 +1484,63 @@
       }
     ],
     "components": {
-      "overall": 2,
-      "conference": 3,
+      "overall": 3,
+      "conference": 4,
       "postseason": null,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 2
     },
-    "weightCoverage": 0.5,
-    "weightedScore": 2.4000000000000004,
+    "weightCoverage": 0.6,
+    "weightedScore": 3.1666666666666665,
     "sources": [
       {
         "url": "https://ovcsports.com/standings.aspx?standings=133",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://ovcsports.com/standings.aspx?standings=124",
+        "title": "2025 Softball Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://ovcsports.com/standings.aspx?standings=113",
+        "title": "2024 Softball Standings",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: postseason results, national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025, 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "SEMO posted three straight winning OVC records. Its overall record fell from 27–19 in 2025 to 23–30 in 2026. Score uses the weights of the documented components, normalized to their combined weight."
   },
   "school-022": {
     "score": 4,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "34–17 overall and 21–6 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Southern Illinois won back-to-back MVC regular-season titles in 2024 and 2025 and reached its first NCAA regional final in 2024.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2024,
+        "wins": 44,
+        "losses": 12,
+        "conferenceWins": 23,
+        "conferenceLosses": 4,
+        "postseason": "NCAA Regional final"
+      },
+      {
+        "year": 2025,
+        "wins": 33,
+        "losses": 20,
+        "conferenceWins": 21,
+        "conferenceLosses": 5,
+        "postseason": "MVC regular-season champion"
+      },
       {
         "year": 2026,
         "wins": 34,
@@ -218,60 +1551,199 @@
     ],
     "components": {
       "overall": 4,
-      "conference": 4,
-      "postseason": null,
+      "conference": 5,
+      "postseason": 4,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 3
     },
-    "weightCoverage": 0.5,
-    "weightedScore": 4,
+    "weightCoverage": 0.85,
+    "weightedScore": 4.117647058823529,
     "sources": [
       {
         "url": "https://mvc-sports.com/standings.aspx?path=softball",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mvc-sports.com/news/2024/5/19/recap-magical-season-comes-to-an-end-for-saluki-softball-at-ncaa-regional.aspx",
+        "title": "Recap | Magical season comes to an end for Saluki Softball at NCAA Regional",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/siusalukis.com/documents/2026/5/26/Updated_Softball_Record_Book_after_2026.pdf?timestamp=20260526065450#page=4",
+        "title": "SOUTHERN ILLINOIS",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mvc-sports.com/standings.aspx?standings=61",
+        "title": "2025 Softball Standings",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: national rankings and strength of schedule. Postseason detail incomplete for 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Southern Illinois won back-to-back MVC regular-season titles in 2024 and 2025 and reached its first NCAA regional final in 2024. Score uses the weights of the documented components, normalized to their combined weight."
   },
   "school-023": {
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "29–23 overall and 17–9 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Murray State rebounded from 21 wins in 2025 to 29 in 2026 and reached the Missouri Valley tournament final.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2025,
+        "wins": 21,
+        "losses": 28,
+        "conferenceWins": 11,
+        "conferenceLosses": 16
+      },
       {
         "year": 2026,
         "wins": 29,
         "losses": 23,
         "conferenceWins": 17,
-        "conferenceLosses": 9
+        "conferenceLosses": 9,
+        "postseason": "MVC tournament runner-up"
       }
     ],
     "components": {
       "overall": 3,
-      "conference": 4,
-      "postseason": null,
+      "conference": 3,
+      "postseason": 3,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 4
     },
-    "weightCoverage": 0.5,
-    "weightedScore": 3.4,
+    "weightCoverage": 0.85,
+    "weightedScore": 3.1176470588235294,
     "sources": [
       {
         "url": "https://mvc-sports.com/standings.aspx?path=softball",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://goracers.com/news/2025/5/7/softball-racers-end-2025-season-at-mvc-championship",
+        "title": "Racers End 2025 Season at MVC Championship - Murray State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://goracers.com/news/2026/5/9/softball-season-comes-to-an-end-in-mvc-finals",
+        "title": "Softball Season Comes to an End in MVC Finals - Murray State University Athletics",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: national rankings and strength of schedule. No verified season record for 2024. Postseason detail incomplete for 2025.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Murray State rebounded from 21 wins in 2025 to 29 in 2026 and reached the Missouri Valley tournament final. Score uses the weights of the documented components, normalized to their combined weight."
+  },
+  "school-024": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "overall": 3,
+      "conference": 3,
+      "postseason": 2,
+      "rankings": null,
+      "trajectory": 4
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.85,
+    "weightedScore": 2.823529411764706,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "UT Arlington improved from 10–14 in the WAC in 2025 to 12–6 in 2026. It finished one game over .500 overall in 2026.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 23,
+        "losses": 34,
+        "conferenceWins": 11,
+        "conferenceLosses": 14
+      },
+      {
+        "year": 2025,
+        "wins": 24,
+        "losses": 25,
+        "conferenceWins": 10,
+        "conferenceLosses": 14
+      },
+      {
+        "year": 2026,
+        "wins": 24,
+        "losses": 23,
+        "conferenceWins": 12,
+        "conferenceLosses": 6,
+        "postseason": "WAC tournament"
+      }
+    ],
+    "rationale": "UT Arlington improved from 10–14 in the WAC in 2025 to 12–6 in 2026. It finished one game over .500 overall in 2026. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025.",
+    "sources": [
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utamavs.com/stats/softball/2026/pdf/cume.pdf#page=1",
+        "title": "2026 University of Texas Arlington Softball",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://utamavs.com/sports/softball/schedule/2025",
+        "title": "2025 Softball Schedule - University of Texas Arlington Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/uvu.sidearmsports.com/documents/2026/2/4/Week1NotesUVU.pdf#page=6",
+        "title": "Western Athletic Conference",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://d1softball.com/conference/western-athletic-conference/2026/",
+        "title": "Western Athletic",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.amazonaws.com/wacsports.com/documents/2025/9/4/Softball_Records_26.pdf#page=38",
+        "title": "WAC All-Time Standings",
+        "accessed": "2026-12-08"
+      }
+    ]
   },
   "school-025": {
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "31–25 overall and 15–12 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Louisiana Tech won 31 or 32 games in each of the last three seasons and finished above .500 in Conference USA each year.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2024,
+        "wins": 32,
+        "losses": 22,
+        "conferenceWins": 13,
+        "conferenceLosses": 11
+      },
+      {
+        "year": 2025,
+        "wins": 32,
+        "losses": 25,
+        "conferenceWins": 15,
+        "conferenceLosses": 12
+      },
       {
         "year": 2026,
         "wins": 31,
@@ -285,57 +1757,196 @@
       "conference": 3,
       "postseason": null,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 3
     },
-    "weightCoverage": 0.5,
+    "weightCoverage": 0.6,
     "weightedScore": 3,
     "sources": [
       {
         "url": "https://conferenceusa.com/standings.aspx?path=softball",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wkusports.com/documents/2025/5/7/LA_Tech_SB_Notes_at_CUSA_Tournament.pdf?timestamp=20250507021920#page=3",
+        "title": "2025 QUICK FACTS",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://admin.conferenceusa.com/standings.aspx?standings=1147",
+        "title": "2025 Softball Standings",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: postseason results, national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025, 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Louisiana Tech won 31 or 32 games in each of the last three seasons and finished above .500 in Conference USA each year. Score uses the weights of the documented components, normalized to their combined weight."
+  },
+  "school-026": {
+    "score": 1,
+    "confidence": "moderate",
+    "components": {
+      "overall": 1,
+      "conference": 2,
+      "postseason": 1,
+      "rankings": null,
+      "trajectory": 1
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.85,
+    "weightedScore": 1.2352941176470589,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Abilene Christian went 15–38 in 2025 and slipped to 7–41 in 2026. It won four WAC games in 2026 after winning 11 the prior year.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 16,
+        "losses": 32,
+        "conferenceWins": 8,
+        "conferenceLosses": 18
+      },
+      {
+        "year": 2025,
+        "wins": 15,
+        "losses": 38,
+        "conferenceWins": 11,
+        "conferenceLosses": 13
+      },
+      {
+        "year": 2026,
+        "wins": 7,
+        "losses": 41,
+        "conferenceWins": 4,
+        "conferenceLosses": 14
+      }
+    ],
+    "rationale": "Abilene Christian went 15–38 in 2025 and slipped to 7–41 in 2026. It won four WAC games in 2026 after winning 11 the prior year. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025, 2026.",
+    "sources": [
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/acu.sidearmsports.com/stats/softball/2026/pdf/cume.pdf#page=1",
+        "title": "2026 Abilene Christian Softball",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/uvu.sidearmsports.com/documents/2026/2/4/Week1NotesUVU.pdf#page=6",
+        "title": "Western Athletic Conference",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://d1softball.com/conference/western-athletic-conference/2026/",
+        "title": "Western Athletic",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.amazonaws.com/wacsports.com/documents/2025/9/4/Softball_Records_26.pdf#page=38",
+        "title": "WAC All-Time Standings",
+        "accessed": "2026-12-08"
+      }
+    ]
   },
   "school-027": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "39–22 overall and 16–8 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Texas State won 47 games and reached a regional final in 2024, then returned to the NCAA tournament in 2026.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2024,
+        "wins": 47,
+        "losses": 15,
+        "postseason": "NCAA Regional final"
+      },
+      {
+        "year": 2025,
+        "wins": 34,
+        "losses": 19,
+        "conferenceWins": 16,
+        "conferenceLosses": 8
+      },
       {
         "year": 2026,
         "wins": 39,
         "losses": 22,
         "conferenceWins": 16,
-        "conferenceLosses": 8
+        "conferenceLosses": 8,
+        "postseason": "NCAA Regional"
       }
     ],
     "components": {
-      "overall": 3,
+      "overall": 4,
       "conference": 4,
-      "postseason": null,
+      "postseason": 4,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 3
     },
-    "weightCoverage": 0.5,
-    "weightedScore": 3.4,
+    "weightCoverage": 0.85,
+    "weightedScore": 3.8823529411764706,
     "sources": [
       {
         "url": "https://sunbeltsports.org/standings.aspx?path=softball",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://sunbeltsports.org/news/2024/5/20/sun-belt-softball-bows-out-of-ncaa-tournament.aspx",
+        "title": "Sun Belt Softball Bows Out of NCAA Tournament",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/troytrojans.com/documents/2026/2/5/2026_SB_Media_Guide.pdf?timestamp=20260207125310#page=19",
+        "title": "2025 Sun Belt REVIEW",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://txst.com/sports/softball/stats/2026/georgia-tech/boxscore/11219",
+        "title": "Softball vs Georgia Tech on 5/16/2026 - Box Score - Texas State Athletics",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: national rankings and strength of schedule. Overall or league record incomplete for 2024. Postseason detail incomplete for 2025.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Texas State won 47 games and reached a regional final in 2024, then returned to the NCAA tournament in 2026. Score uses the weights of the documented components, normalized to their combined weight."
   },
   "school-028": {
     "score": 4,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "37–12 overall and 15–2 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Omaha won the Summit tournament in 2024 and 2025 and went 15–2 in conference play in 2026.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2024,
+        "wins": 41,
+        "losses": 13,
+        "conferenceWins": 14,
+        "conferenceLosses": 4,
+        "postseason": "Summit tournament champion and NCAA Regional"
+      },
+      {
+        "year": 2025,
+        "wins": 40,
+        "losses": 13,
+        "postseason": "Summit tournament champion and NCAA Regional"
+      },
       {
         "year": 2026,
         "wins": 37,
@@ -347,27 +1958,59 @@
     "components": {
       "overall": 4,
       "conference": 5,
-      "postseason": null,
+      "postseason": 4,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 4
     },
-    "weightCoverage": 0.5,
-    "weightedScore": 4.4,
+    "weightCoverage": 0.85,
+    "weightedScore": 4.235294117647059,
     "sources": [
       {
         "url": "https://thesummitleague.org/standings.aspx?standings=190",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://thesummitleague.org/news/2025/5/19/softball-3-omahas-season-comes-to-a-close-in-ncaa-championship.aspx",
+        "title": "(3) Omaha's season comes to a close in NCAA Championship",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.amazonaws.com/thesummitleague.org/documents/2025/7/25/2025_Softball_Record_Book.pdf#page=28",
+        "title": "THE SUMMIT LEAGUE — SOFTBALL",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: national rankings and strength of schedule. Overall or league record incomplete for 2025. Postseason detail incomplete for 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Omaha won the Summit tournament in 2024 and 2025 and went 15–2 in conference play in 2026. Score uses the weights of the documented components, normalized to their combined weight."
   },
   "school-029": {
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "33–21 overall and 20–6 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "UT Martin rebounded from eight OVC wins in 2025 to 20 in 2026, finishing with 33 wins overall.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2024,
+        "wins": 30,
+        "losses": 22,
+        "conferenceWins": 15,
+        "conferenceLosses": 12
+      },
+      {
+        "year": 2025,
+        "wins": 16,
+        "losses": 31,
+        "conferenceWins": 8,
+        "conferenceLosses": 17
+      },
       {
         "year": 2026,
         "wins": 33,
@@ -378,28 +2021,60 @@
     ],
     "components": {
       "overall": 3,
-      "conference": 4,
+      "conference": 3,
       "postseason": null,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 4
     },
-    "weightCoverage": 0.5,
-    "weightedScore": 3.4,
+    "weightCoverage": 0.6,
+    "weightedScore": 3.1666666666666665,
     "sources": [
       {
         "url": "https://ovcsports.com/standings.aspx?standings=133",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://ovcsports.com/standings.aspx?standings=124",
+        "title": "2025 Softball Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://ovcsports.com/standings.aspx?standings=113",
+        "title": "2024 Softball Standings",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: postseason results, national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025, 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "UT Martin rebounded from eight OVC wins in 2025 to 20 in 2026, finishing with 33 wins overall. Score uses the weights of the documented components, normalized to their combined weight."
   },
   "school-030": {
     "score": 2,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "14–31 overall and 7–15 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Arkansas–Pine Bluff finished below .500 in all three recent seasons and won seven SWAC games in 2026.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2024,
+        "wins": 19,
+        "losses": 29,
+        "conferenceWins": 8,
+        "conferenceLosses": 15
+      },
+      {
+        "year": 2025,
+        "wins": 14,
+        "losses": 28,
+        "conferenceWins": 9,
+        "conferenceLosses": 15
+      },
       {
         "year": 2026,
         "wins": 14,
@@ -413,17 +2088,35 @@
       "conference": 2,
       "postseason": null,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 2
     },
-    "weightCoverage": 0.5,
+    "weightCoverage": 0.6,
     "weightedScore": 2,
     "sources": [
       {
         "url": "https://swac.org/standings.aspx?path=softball",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://swac.org/standings.aspx?standings=77",
+        "title": "2025 Softball Standings",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://swac.org/standings.aspx?standings=61",
+        "title": "2024 Softball Standings",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: postseason results, national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025, 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Arkansas–Pine Bluff finished below .500 in all three recent seasons and won seven SWAC games in 2026. Score uses the weights of the documented components, normalized to their combined weight."
   },
   "school-031": {
     "score": 4,
@@ -729,9 +2422,16 @@
     "score": 4,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "43–16 overall and 30–10 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Oklahoma Christian improved from 38 wins in 2025 to 43 in 2026, with at least 29 Lone Star wins each year.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2025,
+        "wins": 38,
+        "losses": 21,
+        "conferenceWins": 29,
+        "conferenceLosses": 15
+      },
       {
         "year": 2026,
         "wins": 43,
@@ -745,17 +2445,35 @@
       "conference": 4,
       "postseason": null,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 4
     },
-    "weightCoverage": 0.5,
+    "weightCoverage": 0.6,
     "weightedScore": 4,
     "sources": [
       {
         "url": "https://lonestarconference.org/standings.aspx?path=softball",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://lonestarconference.org/standings.aspx?standings=188",
+        "title": "2025 Softball Standings (Based on Division Pct.)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://lonestarconference.org/stats.aspx?path=softball&year=2025",
+        "title": "2025 Softball - Overall Statistics",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: postseason results, national rankings and strength of schedule. No verified season record for 2024. Postseason detail incomplete for 2025, 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Oklahoma Christian improved from 38 wins in 2025 to 43 in 2026, with at least 29 Lone Star wins each year. Score uses the weights of the documented components, normalized to their combined weight."
   },
   "school-038": {
     "score": 4,
@@ -811,9 +2529,23 @@
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "29–23 overall and 12–12 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Northeastern State improved from 10 wins in 2024 to 29 in 2026, when it went .500 in the MIAA.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2024,
+        "wins": 10,
+        "losses": 35,
+        "conferenceWins": 5,
+        "conferenceLosses": 21
+      },
+      {
+        "year": 2025,
+        "wins": 15,
+        "losses": 33,
+        "conferenceWins": 8,
+        "conferenceLosses": 16
+      },
       {
         "year": 2026,
         "wins": 29,
@@ -823,29 +2555,52 @@
       }
     ],
     "components": {
-      "overall": 3,
-      "conference": 3,
+      "overall": 2,
+      "conference": 2,
       "postseason": null,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 5
     },
-    "weightCoverage": 0.5,
-    "weightedScore": 3,
+    "weightCoverage": 0.6,
+    "weightedScore": 2.5,
     "sources": [
       {
         "url": "https://themiaa.com/standings.aspx?standings=167",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://goriverhawksgo.com/sports/2012/12/31/SB_1231121710.aspx",
+        "title": "Softball Statistics - Northeastern State University Athletics",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: postseason results, national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025, 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Northeastern State improved from 10 wins in 2024 to 29 in 2026, when it went .500 in the MIAA. Score uses the weights of the documented components, normalized to their combined weight."
   },
   "school-040": {
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "31–21 overall and 10–14 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Northwest Missouri State rebounded from 22 wins in 2025 to 31 in 2026, though it went 10–14 in the MIAA that year.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2024,
+        "wins": 28,
+        "losses": 25
+      },
+      {
+        "year": 2025,
+        "wins": 22,
+        "losses": 27
+      },
       {
         "year": 2026,
         "wins": 31,
@@ -859,25 +2614,46 @@
       "conference": 2,
       "postseason": null,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 4
     },
-    "weightCoverage": 0.5,
-    "weightedScore": 2.5999999999999996,
+    "weightCoverage": 0.6,
+    "weightedScore": 2.8333333333333335,
     "sources": [
       {
         "url": "https://themiaa.com/standings.aspx?standings=167",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://bearcatsports.com/sports/2014/6/2/sb%20year%20by%20year%20records.aspx?id=150",
+        "title": "Softball Year-by-Year Records - Northwest Missouri State Athletics",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: postseason results, national rankings and strength of schedule. Overall or league record incomplete for 2024, 2025. Postseason detail incomplete for 2024, 2025, 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Northwest Missouri State rebounded from 22 wins in 2025 to 31 in 2026, though it went 10–14 in the MIAA that year. Score uses the weights of the documented components, normalized to their combined weight."
   },
   "school-041": {
     "score": 5,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "54–10 overall and 36–4 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "West Texas A&M reached the NCAA tournament in 2024 and 2025 and followed with 54 wins and a 36–4 Lone Star record in 2026.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2024,
+        "postseason": "NCAA tournament"
+      },
+      {
+        "year": 2025,
+        "postseason": "NCAA tournament"
+      },
       {
         "year": 2026,
         "wins": 54,
@@ -889,27 +2665,61 @@
     "components": {
       "overall": 5,
       "conference": 5,
-      "postseason": null,
+      "postseason": 4,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 4
     },
-    "weightCoverage": 0.5,
-    "weightedScore": 5,
+    "weightCoverage": 0.85,
+    "weightedScore": 4.588235294117647,
     "sources": [
       {
         "url": "https://lonestarconference.org/standings.aspx?path=softball",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wtamu.internetconsult.com/documents/2026/3/31/SB_Notes__UTT-TWU_.pdf#page=1",
+        "title": "WEST TEXAS A&M SOFTBALL",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://lonestarconference.org/allstandings.aspx",
+        "title": "Conference Standings",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: national rankings and strength of schedule. Overall or league record incomplete for 2024, 2025. Postseason detail incomplete for 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "West Texas A&M reached the NCAA tournament in 2024 and 2025 and followed with 54 wins and a 36–4 Lone Star record in 2026. Score uses the weights of the documented components, normalized to their combined weight."
   },
   "school-042": {
     "score": 2,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "19–30 overall and 5–19 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Fort Hays State reached the MIAA quarterfinals in 2024 and 2025. Its league record slipped to 5–19 in 2026.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2024,
+        "wins": 27,
+        "losses": 25,
+        "conferenceWins": 10,
+        "conferenceLosses": 16,
+        "postseason": "MIAA tournament quarterfinal"
+      },
+      {
+        "year": 2025,
+        "wins": 24,
+        "losses": 21,
+        "conferenceWins": 9,
+        "conferenceLosses": 15,
+        "postseason": "MIAA tournament quarterfinal"
+      },
       {
         "year": 2026,
         "wins": 19,
@@ -920,28 +2730,55 @@
     ],
     "components": {
       "overall": 2,
-      "conference": 1,
-      "postseason": null,
+      "conference": 2,
+      "postseason": 2,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 2
     },
-    "weightCoverage": 0.5,
-    "weightedScore": 1.6,
+    "weightCoverage": 0.85,
+    "weightedScore": 2,
     "sources": [
       {
         "url": "https://themiaa.com/standings.aspx?standings=167",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://fhsuathletics.com/sports/2010/7/13/WBB_0713102646.aspx",
+        "title": "FHSU Softball Statistics - FHSU Athletics",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: national rankings and strength of schedule. Postseason detail incomplete for 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Fort Hays State reached the MIAA quarterfinals in 2024 and 2025. Its league record slipped to 5–19 in 2026. Score uses the weights of the documented components, normalized to their combined weight."
   },
   "school-043": {
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "29–18 overall and 14–10 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Emporia State won about 30 games in each of the three recent seasons and returned to a winning MIAA record in 2026.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2024,
+        "wins": 31,
+        "losses": 20,
+        "conferenceWins": 14,
+        "conferenceLosses": 12
+      },
+      {
+        "year": 2025,
+        "wins": 31,
+        "losses": 23,
+        "conferenceWins": 10,
+        "conferenceLosses": 14
+      },
       {
         "year": 2026,
         "wins": 29,
@@ -955,25 +2792,53 @@
       "conference": 3,
       "postseason": null,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 3
     },
-    "weightCoverage": 0.5,
+    "weightCoverage": 0.6,
     "weightedScore": 3,
     "sources": [
       {
         "url": "https://themiaa.com/standings.aspx?standings=167",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/bronchosports.com/documents/2025/3/29/25SBmediaguide.pdf#page=24",
+        "title": "2025 UCO Softball Media Guide",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/bronchosports.com/documents/2026/1/29/26SBMediaGuide.pdf#page=24",
+        "title": "2026 UCO Softball Media Guide",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: postseason results, national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025, 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Emporia State won about 30 games in each of the three recent seasons and returned to a winning MIAA record in 2026. Score uses the weights of the documented components, normalized to their combined weight."
   },
   "school-044": {
     "score": 4,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "36–19 overall and 12–12 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Washburn won at least 31 games in each of the three recent seasons and went 36–19 in 2026.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2024,
+        "wins": 38,
+        "losses": 17
+      },
+      {
+        "year": 2025,
+        "wins": 31,
+        "losses": 21
+      },
       {
         "year": 2026,
         "wins": 36,
@@ -987,25 +2852,50 @@
       "conference": 3,
       "postseason": null,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 3
     },
-    "weightCoverage": 0.5,
-    "weightedScore": 3.6,
+    "weightCoverage": 0.6,
+    "weightedScore": 3.5,
     "sources": [
       {
         "url": "https://themiaa.com/standings.aspx?standings=167",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.inkblotsports.com/d2stats/2425/wsb/miaa.html",
+        "title": "MIAA Softball 2024–25",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://themiaa.com/standings.aspx?standings=144",
+        "title": "2024 Softball Standings",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: postseason results, national rankings and strength of schedule. Overall or league record incomplete for 2024, 2025. Postseason detail incomplete for 2024, 2025, 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Washburn won at least 31 games in each of the three recent seasons and went 36–19 in 2026. Score uses the weights of the documented components, normalized to their combined weight."
   },
   "school-045": {
     "score": 3,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "28–25 overall and 20–20 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Cameron finished around .500 in Lone Star play in both 2025 and 2026 and won 29 and 28 games overall.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2025,
+        "wins": 29,
+        "losses": 24,
+        "conferenceWins": 22,
+        "conferenceLosses": 22
+      },
       {
         "year": 2026,
         "wins": 28,
@@ -1019,25 +2909,52 @@
       "conference": 3,
       "postseason": null,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 3
     },
-    "weightCoverage": 0.5,
+    "weightCoverage": 0.6,
     "weightedScore": 3,
     "sources": [
       {
         "url": "https://lonestarconference.org/standings.aspx?path=softball",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://lonestarconference.org/standings.aspx?standings=188",
+        "title": "2025 Softball Standings (Based on Division Pct.)",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: postseason results, national rankings and strength of schedule. No verified season record for 2024. Postseason detail incomplete for 2025, 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Cameron finished around .500 in Lone Star play in both 2025 and 2026 and won 29 and 28 games overall. Score uses the weights of the documented components, normalized to their combined weight."
   },
   "school-046": {
     "score": 4,
     "confidence": "moderate",
     "provisional": true,
-    "summary": "47–14 overall and 32–8 in conference in 2026. Preliminary strength rating based on available records.",
+    "summary": "Angelo State went from 37 wins in 2024 to 46 in 2025 and 47 in 2026, finishing 32–8 in Lone Star play that year.",
     "asOf": "2026-12-08",
     "seasons": [
+      {
+        "year": 2024,
+        "wins": 37,
+        "losses": 18,
+        "conferenceWins": 28,
+        "conferenceLosses": 14
+      },
+      {
+        "year": 2025,
+        "wins": 46,
+        "losses": 14,
+        "conferenceWins": 34,
+        "conferenceLosses": 10
+      },
       {
         "year": 2026,
         "wins": 47,
@@ -1051,16 +2968,946 @@
       "conference": 5,
       "postseason": null,
       "rankings": null,
-      "trajectory": null
+      "trajectory": 4
     },
-    "weightCoverage": 0.5,
-    "weightedScore": 4.4,
+    "weightCoverage": 0.6,
+    "weightedScore": 4.333333333333333,
     "sources": [
       {
         "url": "https://lonestarconference.org/standings.aspx?path=softball",
         "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://lonestarconference.org/stats.aspx?path=softball&year=2025",
+        "title": "2025 Softball - Overall Statistics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://lonestarconference.org/stats.aspx?path=softball&year=2024",
+        "title": "2024 Softball - Overall Statistics",
+        "accessed": "2026-12-08"
       }
     ],
-    "missing": "Postseason, national ranking, trajectory and full historical conference record not evaluated; normalized partial score."
+    "missing": "Missing component evidence: postseason results, national rankings and strength of schedule. Postseason detail incomplete for 2024, 2025, 2026.",
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "rationale": "Angelo State went from 37 wins in 2024 to 46 in 2025 and 47 in 2026, finishing 32–8 in Lone Star play that year. Score uses the weights of the documented components, normalized to their combined weight."
+  },
+  "school-047": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "overall": 5,
+      "conference": 5,
+      "postseason": 4,
+      "rankings": 4,
+      "trajectory": 5
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 1,
+    "weightedScore": 4.6,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Seminole State won 37 games in 2025, went 23–1 in its region schedule in 2026, and advanced to the NJCAA Division I World Series.",
+    "seasons": [
+      {
+        "year": 2025,
+        "wins": 37,
+        "losses": 12,
+        "postseason": "Region II tournament"
+      },
+      {
+        "year": 2026,
+        "wins": 51,
+        "losses": 6,
+        "conferenceWins": 23,
+        "conferenceLosses": 1,
+        "postseason": "NJCAA DI World Series"
+      }
+    ],
+    "rationale": "Seminole State won 37 games in 2025, went 23–1 in its region schedule in 2026, and advanced to the NJCAA Division I World Series.",
+    "missing": "No verified season record for 2024. Overall or league record incomplete for 2025. Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://www.sscok.edu/media/ssc-softball-and-baseball-conclude-postseason-play-coaches-and-athletes-receive-regional-honors/",
+        "title": "SSC Softball and Baseball Conclude Postseason Play, Coaches and Athletes Receive Regional Honors |",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.sscok.edu/media/ssc-softball-earns-top-seed-in-south-central-district-tournament/",
+        "title": "SSC Softball Earns Top Seed in South Central District Tournament |",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://gorout.com/championships/njcaa-world-series-participants-3/",
+        "title": "NJCAA World Series Participants - GoRout",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.sscok.edu/media/njcaa-division-i-softball-juco-world-series/",
+        "title": "NJCAA Division I Softball JUCO World Series |",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-048": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "overall": 5,
+      "conference": 4,
+      "postseason": 4,
+      "rankings": 5,
+      "trajectory": 4
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 1,
+    "weightedScore": 4.45,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Grayson reached the 2025 NJCAA Division I World Series and started 2026 ranked near the top nationally. It posted a 24–8 Region 5 North record in the broadcaster’s standings.",
+    "seasons": [
+      {
+        "year": 2025,
+        "postseason": "NJCAA DI World Series"
+      },
+      {
+        "year": 2026,
+        "wins": 47,
+        "losses": 12,
+        "conferenceWins": 24,
+        "conferenceLosses": 8
+      }
+    ],
+    "rationale": "Grayson reached the 2025 NJCAA Division I World Series and started 2026 ranked near the top nationally. It posted a 24–8 Region 5 North record in the broadcaster’s standings.",
+    "missing": "No verified season record for 2024. Overall or league record incomplete for 2025. Postseason detail incomplete for 2026. Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://meangreensports.com/sports/softball/roster/riley-mays/7900",
+        "title": "Riley Mays - Softball - University of North Texas Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://tsbnsports.com/njcaa-softball/",
+        "title": "NJCAA Softball – TSBN Sports",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/snow.sidearmsports.com/documents/2026/2/25/SB_Game_Notes_2026_2.pdf#page=4",
+        "title": "SNOW COLLEGE SOFTBALL",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-049": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "overall": 5,
+      "conference": 5,
+      "postseason": 5,
+      "rankings": 4,
+      "trajectory": null
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.9,
+    "weightedScore": 4.833333333333333,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Paris won the Region 14 tournament in 2026 and advanced to the final four of the NJCAA Division I World Series.",
+    "seasons": [
+      {
+        "year": 2026,
+        "postseason": "Region 14 tournament champion and NJCAA DI World Series final four"
+      }
+    ],
+    "rationale": "Paris won the Region 14 tournament in 2026 and advanced to the final four of the NJCAA Division I World Series. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: multi-year trajectory. No verified season record for 2024, 2025. Overall or league record incomplete for 2026. Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://texasdefined.com/sports/softball/paris-junior-college",
+        "title": "Paris Junior College Lady Dragons Softball: History and Jack Butler",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.kltv.com/2026/05/18/bullards-fults-whitehouses-mcdonald-homer-paris-win/",
+        "title": "Bullard’s Hadi Fults, Whitehouse’s Grace McDonald homer in Paris win",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://tsbnsports.com/2026-njcaa-region-14-softball-tournament/",
+        "title": "2026 NJCAA Region 14 Softball Tournament – TSBN Sports",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://njcaa.org/division-content/2025-26/sball%3D1/source/sports/sball/2025-26/div1/rankings/link_week_11",
+        "title": "NJCAA",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-050": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "overall": 4,
+      "conference": 5,
+      "postseason": 4,
+      "rankings": null,
+      "trajectory": 3
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.85,
+    "weightedScore": 4.117647058823529,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Butler won its league and district in 2025 to reach the NJCAA Division I World Series. It followed with a 26–6 league record in 2026.",
+    "seasons": [
+      {
+        "year": 2025,
+        "postseason": "NJCAA DI World Series"
+      },
+      {
+        "year": 2026,
+        "conferenceWins": 26,
+        "conferenceLosses": 6,
+        "postseason": "Region VI tournament"
+      }
+    ],
+    "rationale": "Butler won its league and district in 2025 to reach the NJCAA Division I World Series. It followed with a 26–6 league record in 2026. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: national rankings and strength of schedule. No verified season record for 2024. Overall or league record incomplete for 2025, 2026.",
+    "sources": [
+      {
+        "url": "https://www.kansas.com/sports/college/article306206641.html",
+        "title": "Butler softball wins title to earn a NJCAA World Series bid | Wichita Eagle",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.kscbnews.net/seward-softball-picked-8th/",
+        "title": "Seward Softball Picked 8th",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.gbtribune.com/sports/collegiate/2026-jayhawk-division-1-softball/",
+        "title": "2026 KJCCC Division 1 softball - Great Bend Tribune",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-051": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "overall": null,
+      "conference": 3,
+      "postseason": 3,
+      "rankings": null,
+      "trajectory": null
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 3,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Connors State entered the 2026 region tournament as the fifth seed and beat both Northeastern Oklahoma A&M and Rose State there.",
+    "seasons": [
+      {
+        "year": 2026,
+        "postseason": "Region II tournament wins over NEO A&M and Rose State"
+      }
+    ],
+    "rationale": "Connors State entered the 2026 region tournament as the fifth seed and beat both Northeastern Oklahoma A&M and Rose State there. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: overall performance, national rankings and strength of schedule, multi-year trajectory. No verified season record for 2024, 2025. Overall or league record incomplete for 2026.",
+    "sources": [
+      {
+        "url": "https://www.sscok.edu/media/ssc-softball-earns-top-seed-in-south-central-district-tournament/",
+        "title": "SSC Softball Earns Top Seed in South Central District Tournament |",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.sequoyahcountytimes.com/article/5476%2Cneo-season-ends-with-region-ii-tournament-loss",
+        "title": "NEO season ends with Region II Tournament loss",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://rscraiders.com/sports/softball/opponent-history/connors-state-college/56",
+        "title": "Rose State College Athletics Softball History vs Connors State College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.newstalkkzrg.com/2026/05/20/neo-softball-finishes-runner-up-in-the-njcaa-south-central-districtregion-ii-tournament/",
+        "title": "NEO Softball finishes runner-up in the NJCAA South Central District/Region II Tournament | Newstalk KZRG - KZRG-AM",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-052": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "overall": null,
+      "conference": 3,
+      "postseason": 3,
+      "rankings": null,
+      "trajectory": 4
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.55,
+    "weightedScore": 3.1818181818181817,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "NEO won a game at the 2025 Region II tournament. Its college recap reports a district runner-up finish in 2026.",
+    "seasons": [
+      {
+        "year": 2025,
+        "postseason": "Region II tournament"
+      },
+      {
+        "year": 2026,
+        "postseason": "College reported district runner-up"
+      }
+    ],
+    "rationale": "NEO won a game at the 2025 Region II tournament. Its college recap reports a district runner-up finish in 2026. The school recap describes an opening loss and subsequent wins, including a rematch with Connors. A local article reports elimination in the opening loss. Prefer the school account and independently confirm the full bracket. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: overall performance, national rankings and strength of schedule. No verified season record for 2024. Overall or league record incomplete for 2025, 2026. The school recap describes an opening loss and subsequent wins, including a rematch with Connors. A local article reports elimination in the opening loss. Prefer the school account and independently confirm the full bracket.",
+    "sources": [
+      {
+        "url": "https://www.newstalkkzrg.com/2026/05/20/neo-softball-finishes-runner-up-in-the-njcaa-south-central-districtregion-ii-tournament/",
+        "title": "NEO Softball finishes runner-up in the NJCAA South Central District/Region II Tournament | Newstalk KZRG - KZRG-AM",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://neoathletics.com/news/2025/5/13/softball-season-ends-at-region-2-tournament.aspx",
+        "title": "Season Ends at Region 2 Tournament - Northeastern Oklahoma A&M Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.sscok.edu/media/ssc-softball-earns-top-seed-in-south-central-district-tournament/",
+        "title": "SSC Softball Earns Top Seed in South Central District Tournament |",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-053": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "overall": 5,
+      "conference": 5,
+      "postseason": 5,
+      "rankings": 5,
+      "trajectory": 5
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 1,
+    "weightedScore": 5,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Murray State won 62 games in 2025 and 66 in 2026. The Aggies won their sixth straight regional tournament in 2026 and went to the NJCAA Division II World Series again.",
+    "seasons": [
+      {
+        "year": 2025,
+        "wins": 62,
+        "losses": 3,
+        "postseason": "NJCAA DII World Series"
+      },
+      {
+        "year": 2026,
+        "wins": 66,
+        "losses": 3,
+        "conferenceWins": 28,
+        "conferenceLosses": 0,
+        "postseason": "NJCAA DII World Series"
+      }
+    ],
+    "rationale": "Murray State won 62 games in 2025 and 66 in 2026. The Aggies won their sixth straight regional tournament in 2026 and went to the NJCAA Division II World Series again.",
+    "missing": "No verified season record for 2024. Overall or league record incomplete for 2025. Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/mscok.sidearmsports.com/stats/softball/2026/pdf/cume.pdf#page=1",
+        "title": "2026 Murray State College Softball",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mscaggies.com/staff-directory/aaron-mullens/7",
+        "title": "Aaron Mullens - Head Softball Coach - Staff Directory - Murray State College Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mscaggies.com/news/2026/1/20/softball-lady-aggies-claim-top-spot-in-preseason-poll.aspx",
+        "title": "Lady Aggies Claim Top Spot in Preseason Poll - Murray State College Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mscaggies.com/news/2026/5/2/softball-no-2-lady-aggies-perfect-in-region-2-play.aspx",
+        "title": "No. 2 Lady Aggies Perfect in Region 2 Play - Murray State College Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-054": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "overall": 4,
+      "conference": 4,
+      "postseason": 4,
+      "rankings": 4,
+      "trajectory": 3
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 1,
+    "weightedScore": 3.9,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Cowley won the Jayhawk Division II regular-season title at 20–2 in 2025 and finished second in its league and region tournament in 2026.",
+    "seasons": [
+      {
+        "year": 2025,
+        "wins": 38,
+        "losses": 12,
+        "conferenceWins": 20,
+        "conferenceLosses": 2
+      },
+      {
+        "year": 2026,
+        "postseason": "Region tournament runner-up"
+      }
+    ],
+    "rationale": "Cowley won the Jayhawk Division II regular-season title at 20–2 in 2025 and finished second in its league and region tournament in 2026.",
+    "missing": "No verified season record for 2024. Overall or league record incomplete for 2026. Postseason detail incomplete for 2025. Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://cloudtbirds.com/news/2025/5/1/cloud-county-softball-ends-regular-season-with-two-losses-at-no-20-cowley-college.aspx",
+        "title": "Cloud County Softball Ends Regular Season with Two Losses at No. 20 Cowley College - Cloud County Community College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cowley.edu/_resources/assets/pdf/administration/board/agenda.pdf#page=18",
+        "title": "II. Awards and Reports",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-055": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "overall": null,
+      "conference": 4,
+      "postseason": 3,
+      "rankings": null,
+      "trajectory": null
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 3.4444444444444446,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Eastern Oklahoma State earned the No. 2 seed in the 2026 district tournament. The Mountaineers also swept Labette and NEO earlier that spring.",
+    "seasons": [
+      {
+        "year": 2025,
+        "postseason": "Region II tournament"
+      },
+      {
+        "year": 2026,
+        "postseason": "No. 2 district tournament seed"
+      }
+    ],
+    "rationale": "Eastern Oklahoma State earned the No. 2 seed in the 2026 district tournament. The Mountaineers also swept Labette and NEO earlier that spring. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: overall performance, national rankings and strength of schedule, multi-year trajectory. No verified season record for 2024. Overall or league record incomplete for 2025, 2026.",
+    "sources": [
+      {
+        "url": "https://www.sscok.edu/media/ssc-softball-earns-top-seed-in-south-central-district-tournament/",
+        "title": "SSC Softball Earns Top Seed in South Central District Tournament |",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.sequoyahcountytimes.com/article/4330%2Ceastern-oklahoma-state-college-lady-mountaineers-sweep-labette-neo",
+        "title": "Eastern Oklahoma State College Lady Mountaineers sweep Labette, NEO",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://neoathletics.com/news/2025/5/13/softball-season-ends-at-region-2-tournament.aspx",
+        "title": "Season Ends at Region 2 Tournament - Northeastern Oklahoma A&M Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-056": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "overall": 3,
+      "conference": 2,
+      "postseason": 2,
+      "rankings": null,
+      "trajectory": 4
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.85,
+    "weightedScore": 2.588235294117647,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Northern Oklahoma–Tonkawa improved from 24–31 to 30–27 between spring 2024 and spring 2025 and entered the 2026 district tournament as the No. 6 seed.",
+    "seasons": [
+      {
+        "year": 2024,
+        "wins": 24,
+        "losses": 31
+      },
+      {
+        "year": 2025,
+        "wins": 30,
+        "losses": 27
+      },
+      {
+        "year": 2026,
+        "postseason": "No. 6 district seed; eliminated by NEO"
+      }
+    ],
+    "rationale": "Northern Oklahoma–Tonkawa improved from 24–31 to 30–27 between spring 2024 and spring 2025 and entered the 2026 district tournament as the No. 6 seed. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: national rankings and strength of schedule. Overall or league record incomplete for 2024, 2025, 2026. Postseason detail incomplete for 2024, 2025.",
+    "sources": [
+      {
+        "url": "https://www.noc.edu/wp-content/uploads/2026/10/FactBook-2025-26-no-accredited-programs-v2.pdf#page=78",
+        "title": "Northern Oklahoma College (NOC)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.noc.edu/wp-content/uploads/2026/01/Whats-Happening-1-30.pdf#page=9",
+        "title": "What’s Happening",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.newstalkkzrg.com/2026/05/20/neo-softball-finishes-runner-up-in-the-njcaa-south-central-districtregion-ii-tournament/",
+        "title": "NEO Softball finishes runner-up in the NJCAA South Central District/Region II Tournament | Newstalk KZRG - KZRG-AM",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.sscok.edu/media/ssc-softball-earns-top-seed-in-south-central-district-tournament/",
+        "title": "SSC Softball Earns Top Seed in South Central District Tournament |",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-057": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "overall": 5,
+      "conference": 4,
+      "postseason": 4,
+      "rankings": 5,
+      "trajectory": 3
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 1,
+    "weightedScore": 4.35,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "McLennan entered the 2024 NJCAA World Series as the top seed. The Highlanders finished second in Region 5 North in 2026 and reached the regional quarterfinals.",
+    "seasons": [
+      {
+        "year": 2024,
+        "postseason": "NJCAA DI World Series No. 1 seed"
+      },
+      {
+        "year": 2026,
+        "wins": 43,
+        "losses": 14,
+        "conferenceWins": 26,
+        "conferenceLosses": 6,
+        "postseason": "Southwest District quarterfinals"
+      }
+    ],
+    "rationale": "McLennan entered the 2024 NJCAA World Series as the top seed. The Highlanders finished second in Region 5 North in 2026 and reached the regional quarterfinals.",
+    "missing": "No verified season record for 2025. Overall or league record incomplete for 2024. Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/slccbruins.com/documents/2024/5/14/NJCAA_DI_Softball_Championship_Bracket_-_V2.pdf#page=1",
+        "title": "2024 NJCAA Division I Softball World Series",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.mclennan.gov/AgendaCenter/ViewFile/Agenda/_12012026-1434#page=6",
+        "title": "**STATE OF TEXAS**",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://tsbnsports.com/njcaa-softball/",
+        "title": "NJCAA Softball – TSBN Sports",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://njcaa.org/division-content/2025-26/sball%3D1/source/sports/sball/2025-26/div1/rankings/link_week_11",
+        "title": "NJCAA",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-058": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "overall": 5,
+      "conference": 5,
+      "postseason": 4,
+      "rankings": 5,
+      "trajectory": 5
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 1,
+    "weightedScore": 4.75,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Temple followed a 41-win 2025 season with a 30–2 Region 5 North mark and a trip to the 2026 NJCAA Division I World Series.",
+    "seasons": [
+      {
+        "year": 2024,
+        "postseason": "NJCAA DI World Series"
+      },
+      {
+        "year": 2025,
+        "wins": 41,
+        "losses": 16,
+        "postseason": "Region V playoffs"
+      },
+      {
+        "year": 2026,
+        "wins": 53,
+        "losses": 6,
+        "conferenceWins": 30,
+        "conferenceLosses": 2,
+        "postseason": "NJCAA DI World Series"
+      }
+    ],
+    "rationale": "Temple followed a 41-win 2025 season with a 30–2 Region 5 North mark and a trip to the 2026 NJCAA Division I World Series.",
+    "missing": "Overall or league record incomplete for 2024, 2025. Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://tsbnsports.com/njcaa-softball/",
+        "title": "NJCAA Softball – TSBN Sports",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.templecollege.edu/events/_images/2026-images/temple-college-softball-vs-tyler.html",
+        "title": "Temple College Softball vs. Tyler | Temple College | Temple, TX",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.sscok.edu/media/njcaa-division-i-softball-juco-world-series/",
+        "title": "NJCAA Division I Softball JUCO World Series |",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://njcaa.org/division-content/2025-26/sball%3D1/source/sports/sball/2025-26/div1/rankings/link_week_11",
+        "title": "NJCAA",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/slccbruins.com/documents/2024/5/14/NJCAA_DI_Softball_Championship_Bracket_-_V2.pdf#page=1",
+        "title": "2024 NJCAA Division I Softball World Series",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-059": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "overall": 5,
+      "conference": 5,
+      "postseason": 4,
+      "rankings": 5,
+      "trajectory": null
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.9,
+    "weightedScore": 4.722222222222222,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Trinity Valley went 22–2 in Region 14 North, was ranked fifth late in the regular season, and won a game at the 2026 NJCAA Division I World Series.",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 54,
+        "losses": 8,
+        "conferenceWins": 22,
+        "conferenceLosses": 2,
+        "postseason": "NJCAA DI World Series"
+      }
+    ],
+    "rationale": "Trinity Valley went 22–2 in Region 14 North, was ranked fifth late in the regular season, and won a game at the 2026 NJCAA Division I World Series. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: multi-year trajectory. No verified season record for 2024, 2025. Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://www.tvcc.edu/news/articles/2026/07-09-26-unforgettable-semester.html",
+        "title": "TVCC Announces President's and Honor's List",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://tsbnsports.com/njcaa-softball/",
+        "title": "NJCAA Softball – TSBN Sports",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://athletics.csi.edu/news/2026/5/27/softball-golden-eagles-end-season-at-nationals-on-walk-off-loss.aspx",
+        "title": "Golden Eagles end season at nationals on walk-off loss - College of Southern Idaho Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://njcaa.org/division-content/2025-26/sball%3D1/source/sports/sball/2025-26/div1/rankings/link_week_11",
+        "title": "NJCAA",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-060": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "overall": 4,
+      "conference": 4,
+      "postseason": 3,
+      "rankings": 4,
+      "trajectory": null
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.9,
+    "weightedScore": 3.7222222222222223,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Weatherford won 40 games and went 22–10 in Region 5 North in 2026. It was ranked No. 23 late in the regular season and advanced to regionals.",
+    "seasons": [
+      {
+        "year": 2026,
+        "wins": 40,
+        "losses": 16,
+        "conferenceWins": 22,
+        "conferenceLosses": 10,
+        "postseason": "Region V tournament"
+      }
+    ],
+    "rationale": "Weatherford won 40 games and went 22–10 in Region 5 North in 2026. It was ranked No. 23 late in the regular season and advanced to regionals. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: multi-year trajectory. No verified season record for 2024, 2025. Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://sports.yahoo.com/articles/wc-softball-completes-sweep-heads-191200249.html",
+        "title": "WC softball completes sweep, heads to regionals - Yahoo Sports",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://tsbnsports.com/njcaa-softball/",
+        "title": "NJCAA Softball – TSBN Sports",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-061": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "overall": 4,
+      "conference": 5,
+      "postseason": 4,
+      "rankings": 4,
+      "trajectory": null
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 0.9,
+    "weightedScore": 4.222222222222222,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Johnson County reached the NJCAA Division II World Series in 2024 and 2025 and won the conference regular-season title in 2026.",
+    "seasons": [
+      {
+        "year": 2024,
+        "postseason": "NJCAA DII World Series"
+      },
+      {
+        "year": 2025,
+        "postseason": "NJCAA DII World Series"
+      },
+      {
+        "year": 2026,
+        "postseason": "KJCCC regular-season champion"
+      }
+    ],
+    "rationale": "Johnson County reached the NJCAA Division II World Series in 2024 and 2025 and won the conference regular-season title in 2026. Score uses the weights of the documented components, normalized to their combined weight.",
+    "missing": "Missing component evidence: multi-year trajectory. Overall or league record incomplete for 2024, 2025, 2026. Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://blogs.jccc.edu/messenger/2026/05/04/jccc-softball-is-number-1/",
+        "title": "JCCC Softball Is Number 1 – The Messenger",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.ncktoday.com/sports/johnson-county-picked-win-kjccc-d2-softball-regular-season-title-predicted-order-finish-poll",
+        "title": "Johnson County Picked To Win KJCCC D2 Softball Regular Season Title In Predicted Order of Finish Poll | ncktoday.com",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.ncktoday.com/sports/johnson-county-earns-walk-win-secure-spot-2025-njcaa-d2-softball-world-series",
+        "title": "Johnson County Earns Walk-Off Win To Secure Spot In 2025 NJCAA D2 Softball World Series | ncktoday.com",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-062": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "overall": 5,
+      "conference": 4,
+      "postseason": 4,
+      "rankings": 4,
+      "trajectory": 4
+    },
+    "componentWeights": {
+      "overall": 0.3,
+      "conference": 0.2,
+      "postseason": 0.25,
+      "rankings": 0.15,
+      "trajectory": 0.1
+    },
+    "weightCoverage": 1,
+    "weightedScore": 4.3,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Iowa Western reached the NJCAA Division I World Series in 2024 and went back in 2026 after finishing 14–2 in its conference.",
+    "seasons": [
+      {
+        "year": 2024,
+        "postseason": "NJCAA DI World Series"
+      },
+      {
+        "year": 2026,
+        "wins": 50,
+        "losses": 8,
+        "conferenceWins": 14,
+        "conferenceLosses": 2,
+        "postseason": "NJCAA DI World Series"
+      }
+    ],
+    "rationale": "Iowa Western reached the NJCAA Division I World Series in 2024 and went back in 2026 after finishing 14–2 in its conference.",
+    "missing": "No verified season record for 2025. Overall or league record incomplete for 2024. Ranking evidence is available, with no complete three-season strength-of-schedule comparison.",
+    "sources": [
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/slccbruins.com/documents/2024/5/14/NJCAA_DI_Softball_Championship_Bracket_-_V2.pdf#page=1",
+        "title": "2024 NJCAA Division I Softball World Series",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.njcaa.org/sports/championships?season=2026-27&sport=wsoc",
+        "title": "NJCAA",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://eaglesportsreport.com/2026/07/22/fgcu-softball-signs-record-setting-iowa-western-slugger-kennedy-borud/",
+        "title": "FGCU softball signs record-setting Iowa Western slugger Kennedy Borud – The Eagle Sports Report",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://njcaa.org/division-content/2025-26/sball%3D1/source/sports/sball/2025-26/div1/rankings/link_week_11",
+        "title": "NJCAA",
+        "accessed": "2026-12-08"
+      }
+    ]
   }
 }

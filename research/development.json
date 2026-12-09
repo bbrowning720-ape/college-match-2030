@@ -1,1 +1,3060 @@
-{}
+{
+  "school-001": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 5,
+      "advancement": 4,
+      "coaching": 5,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.6,
+    "weightedScore": 4.666666666666667,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Karli Godwin earned freshman All-America recognition at first base and added an NFCA All-Region honor as a sophomore. Second baseman Rosie Davis also made the 2024 Big 12 freshman team.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Karli Godwin earned freshman All-America recognition at first base and added an NFCA All-Region honor as a sophomore. Second baseman Rosie Davis also made the 2024 Big 12 freshman team. Kenny Gajewski's tenure spans the 2024–26 evidence window. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://okstate.com/sports/softball/roster/karli-godwin/14475",
+        "title": "Karli Godwin - 2026-27 - Cowgirl Softball - Oklahoma State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/okstate.com/documents/2026/1/29/2026_Oklahoma_State_Softball_Guide.pdf?timestamp=20260129072816#page=14",
+        "title": "Coaches and Staff",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://okstate.com/documents/download/2025/9/22/2025_Oklahoma_State_Softball_Fall_Guide.pdf#page=19",
+        "title": "Player Bios",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/okstate.com/documents/2025/9/22/2025_Oklahoma_State_Softball_Fall_Guide.pdf?timestamp=20250923120908#page=19",
+        "title": "Player Bios",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-002": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 5,
+      "advancement": 5,
+      "coaching": 4,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.6,
+    "weightedScore": 4.75,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Ella McDowell started every game as a freshman, mostly at third base, and earned NFCA All-America honors. Brinli Bain started 59 games as a freshman across catcher, right field and designated player.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Ella McDowell started every game as a freshman, mostly at third base, and earned NFCA All-America honors. Brinli Bain started 59 games as a freshman across catcher, right field and designated player. Courtney Deifel led Arkansas throughout the 2024–26 window. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://arkansasrazorbacks.com/roster/brinli-bain/",
+        "title": "Brinli Bain | Arkansas Razorbacks",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://arkansasrazorbacks.com/roster/ellamcdowell/",
+        "title": "Ella McDowell | Arkansas Razorbacks",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://arkansasrazorbacks.com/sport/w-softbl/stats/",
+        "title": "Stats | Arkansas Razorbacks",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-003": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Two-way freshman Abby Carr started 56 games in 2026, including 19 in right field, and led Missouri in home runs and RBIs. She earned freshman All-America honors.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Two-way freshman Abby Carr started 56 games in 2026, including 19 in right field, and led Missouri in home runs and RBIs. She earned freshman All-America honors. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://mutigers.com/sports/softball/roster/season/2026/player/abby-carr",
+        "title": "Abby Carr - 2026 Softball Roster - University of Missouri Athletics Official Website",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mutigers.com/news/2026/05/28/abby-carr-earns-d1softball-freshman-all-american-honors",
+        "title": "Abby Carr Earns D1Softball Freshman All-American Honors - University of Missouri Athletics Official Website",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-004": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 5,
+      "advancement": 5,
+      "coaching": 5,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.6,
+    "weightedScore": 5,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Freshman infielder Gabbie Garcia started 59 games and earned NFCA All-America honors in 2025. Ella Parker and Kasidi Pickering played on the 2024 title team and stayed through the move to the SEC.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Freshman infielder Gabbie Garcia started 59 games and earned NFCA All-America honors in 2025. Ella Parker and Kasidi Pickering played on the 2024 title team and stayed through the move to the SEC. Patty Gasso led the program through the conference transition and across the reviewed seasons. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://soonersports.com/documents/download/2026/2/26/G16-21_OU_HomeOpener.pdf#page=46",
+        "title": "2026 OKLAHOMA SOFTBALL",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://soonersports.com/documents/download/2026/2/4/OUSB_G1_ASU.pdf#page=4",
+        "title": "2026 OKLAHOMA SOFTBALL",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://soonersports.com/news/2026/2/18/softball-sooners-set-for-six-games-at-mary-nutter-collegiate-classic",
+        "title": "Sooners Set for Six Games at Mary Nutter Collegiate Classic - University of Oklahoma",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://soonersports.com/documents/download/2026/2/10/2026_OU_Softball_Quick_Facts.pdf#page=2",
+        "title": "OU QUICK FACTS",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-005": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "True freshman Ella Boyer started 55 games at catcher and utility in 2026, hit 19 home runs and was the Big 12’s unanimous Freshman of the Year.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "True freshman Ella Boyer started 55 games at catcher and utility in 2026, hit 19 home runs and was the Big 12’s unanimous Freshman of the Year. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://kuathletics.com/news/2026/5/19/ella-boyer-named-freshman-all-america-by-softball-america",
+        "title": "Ella Boyer Named Freshman All-America by Softball America - University of Kansas",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://kuathletics.com/sports/softball/roster/ella-boyer/18327",
+        "title": "Ella Boyer - 2027 - Softball - University of Kansas",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-006": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": 5,
+      "rosterComposition": 3,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 4.071428571428571,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Samantha Bland started 50 games as a freshman, mostly in the outfield, and made the Big Ten All-Freshman Team. Nebraska’s 2026 roster had 12 seniors and three true or redshirt freshmen.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Samantha Bland started 50 games as a freshman, mostly in the outfield, and made the Big Ten All-Freshman Team. Nebraska’s 2026 roster had 12 seniors and three true or redshirt freshmen. Rhonda Revelle was in her 34th season in 2026. The senior-heavy 2026 roster is context for one season. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://storage.googleapis.com/huskers-com-prod/2026/01/27/CKxCMdQXo2USLXNGoFqRq4rv5ptsWY34D5F6Z7RJ.pdf#page=27",
+        "title": "2026 NEBRASKA SOFTBALL",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://storage.googleapis.com/huskers-com-prod/2026/05/19/H3WLPzpDNnrrMSFpRu2xTmmS98f0rZXaftHGFTIP.pdf#page=2",
+        "title": "NEBRASKA SOFTBALL",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://storage.googleapis.com/huskers-com-prod/2026/01/27/CKxCMdQXo2USLXNGoFqRq4rv5ptsWY34D5F6Z7RJ.pdf#page=11",
+        "title": "NEBRASKA PHOTO ROSTER",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://huskers.com/news/2026/06/19/outfielder-samantha-bolding-transfers-to-nebraska",
+        "title": "Outfielder Samantha Bolding Transfers to Nebraska - University of Nebraska - Official Athletics Website",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-007": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": 5,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 4.357142857142857,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Jessie Clemons led Iowa State in batting as a freshman while starting at several infield and outfield positions. Catcher Kasey Kane made 23 freshman starts.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Jessie Clemons led Iowa State in batting as a freshman while starting at several infield and outfield positions. Catcher Kasey Kane made 23 freshman starts. Outfielder Tiana Poole recorded a career-best .287 and three home runs as a senior. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://cyclones.com/sports/softball/roster/jessie-clemons/15081",
+        "title": "Jessie Clemons - Softball - Iowa State Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cyclones.com/sports/softball/roster/kasey-kane/15084",
+        "title": "Kasey Kane - Softball - Iowa State Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cyclones.com/sports/softball/roster/tiana-poole/13936",
+        "title": "Tiana Poole - Softball - Iowa State Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-008": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": 3,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.55,
+    "weightedScore": 3.8181818181818183,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Texas Tech started freshmen Bailey Lindemuth and Hailey Toney on the left side of the infield in 2025. In 2026, experienced Tennessee transfer Taylor Pannell started every game at third base.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Texas Tech started freshmen Bailey Lindemuth and Hailey Toney on the left side of the infield in 2025. In 2026, experienced Tennessee transfer Taylor Pannell started every game at third base. Lindemuth made first-team All-Big 12. A change at third base shows two different routes into the lineup. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://texastech.com/sports/softball/roster/bailey-lindemuth/13331",
+        "title": "Bailey Lindemuth - Softball - Texas Tech Red Raiders",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://texastech.com/documents/download/2025/6/4/Game_Notes_-_WCWS_6.4.25.pdf#page=2",
+        "title": "TEXAS TECH SOFTBALL",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://texastech.com/sports/softball/roster/taylor-pannell/14429",
+        "title": "Taylor Pannell - Softball - Texas Tech Red Raiders",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://texastech.com/sports/softball/roster/2026",
+        "title": "2026 Softball Roster - Texas Tech Red Raiders",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-009": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 5,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 4.555555555555555,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Frankie Vrazel made 29 freshman starts, Kelsey Mathis finished her freshman season starting in right field, and KK Dement earned freshman All-America honors.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Frankie Vrazel made 29 freshman starts, Kelsey Mathis finished her freshman season starting in right field, and KK Dement earned freshman All-America honors. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://12thman.com/sports/softball/roster/season/2026/player/kelsey-mathis",
+        "title": "Kelsey Mathis - 2026 Softball Roster - Texas A&M Aggies - Official Athletics Website",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://12thman.com/sports/softball/roster/season/2026/player/frankie-vrazel",
+        "title": "Frankie Vrazel - 2026 Softball Roster - Texas A&M Aggies - Official Athletics Website",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://12thman.com/sports/softball/roster/season/2026/player/kk-dement",
+        "title": "KK Dement - 2026 Softball Roster - Texas A&M Aggies - Official Athletics Website",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-010": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 3,
+      "advancement": null,
+      "coaching": 4,
+      "rosterComposition": 3,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 3.3,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Baylor’s player profiles show young players earning starts. The 2026 roster also featured Brooklyn Carter, who had already earned Pac-12 freshman honors before joining Baylor.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Baylor’s player profiles show young players earning starts. The 2026 roster also featured Brooklyn Carter, who had already earned Pac-12 freshman honors before joining Baylor. Glenn Moore provided coaching continuity. Roster evidence includes an experienced incoming outfielder. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, advancement and career outcomes, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/baylorbears.com/documents/2026/1/26/2026_BU_Softball_Almanac.pdf?timestamp=20260126115129#page=13",
+        "title": "2026 BAYLOR SOFTBALL",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/baylorbears.com/documents/2026/1/26/2026_BU_Softball_Almanac.pdf?timestamp=20260126115129#page=12",
+        "title": "2026 BAYLOR SOFTBALL",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://baylorbears.com/documents/download/2026/1/26/2026_BU_Softball_Almanac.pdf#page=11",
+        "title": "2026 BAYLOR SOFTBALL",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/baylorbears.com/documents/2026/1/26/2026_BU_Softball_Almanac.pdf?timestamp=20260126115129#page=4",
+        "title": "2026 BAYLOR SOFTBALL",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-011": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": null,
+      "coaching": 3,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.4,
+    "weightedScore": 3.625,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Freshmen RyLee Gardner and Leilani Garcia started 42 and 29 games in 2026. Gardner played mostly in the outfield, and Garcia started at shortstop and second base.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Freshmen RyLee Gardner and Leilani Garcia started 42 and 29 games in 2026. Gardner played mostly in the outfield, and Garcia started at shortstop and second base. New coach appointed June 2025. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, advancement and career outcomes, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://uhcougars.com/sports/softball/roster/gardner-rylee/10384",
+        "title": "RyLee Gardner - Softball - University of Houston Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://uhcougars.com/sports/softball/roster/leilani-garcia/10383",
+        "title": "Leilani Garcia - Softball - University of Houston Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://uhcougars.com/documents/download/2026/4/9/2026_HoustonSB_GameNotes.pdf#page=9",
+        "title": "HOUSTOn SOFTball notes",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-012": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 5,
+      "earlyPlayingTime": 4,
+      "advancement": 5,
+      "coaching": 5,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.85,
+    "weightedScore": 4.705882352941177,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Leighann Goode earned freshman All-America honors and set career highs with 10 homers and 43 RBIs as a junior. Reese Atwood earned NFCA All-America and a Gold Glove in 2026.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Leighann Goode earned freshman All-America honors and set career highs with 10 homers and 43 RBIs as a junior. Reese Atwood earned NFCA All-America and a Gold Glove in 2026. Mike White provides continuity. The program documented 12 home runs by freshman Hannah Wells by the May 2026 SEC tournament notes. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://texaslonghorns.com/sports/softball/roster/goode-leighann/15150",
+        "title": "Leighann Goode - Softball - University of Texas Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://texaslonghorns.com/documents/download/2026/5/6/SEC_Tournament_-_Game_6_Notes.pdf#page=8",
+        "title": "TEXAS SOFTBALL",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.usasoftball.com/roster/reese-atwood/",
+        "title": "Reese Atwood - USA Softball",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-013": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": 5,
+      "advancement": null,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 4.5,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Outfielder Brynn Romine went from 34 freshman starts to 47 as a sophomore and raised her average from .232 to .278. Halle Studer started 51 games in the infield as a freshman.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Outfielder Brynn Romine went from 34 freshman starts to 47 as a sophomore and raised her average from .232 to .278. Halle Studer started 51 games in the infield as a freshman. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: advancement and career outcomes, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://missouristatebears.com/documents/download/2026/3/7/Full_PDF.pdf#page=22",
+        "title": "THE PLAYERS — Halle Studer",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://missouristatebears.com/documents/download/2026/3/7/Full_PDF.pdf#page=20",
+        "title": "Brynn Romine",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://missouristatebears.com/sports/softball/roster/romine-brynn/8946",
+        "title": "Brynn Romine - Softball - Missouri State",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://missouristatebears.com/sports/softball/roster/halle-studer/9803",
+        "title": "Halle Studer - Softball - Missouri State",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-014": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Kinzey Woody earned freshman All-America honors in 2026 after turning around a slow start. Center fielder Jodie Epperson hit a career-best .333 while starting all 52 games.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Kinzey Woody earned freshman All-America honors in 2026 after turning around a slow start. Center fielder Jodie Epperson hit a career-best .333 while starting all 52 games. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://goshockers.com/news/2026/5/19/softball-america-names-woody-freshman-all-american.aspx",
+        "title": "Softball America Names Woody Freshman All-American - Wichita State Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://goshockers.com/news/2026/5/7/softball-rh-kinzey-woody-turned-around-her-season-after-a-tough-day-close-to-home.aspx",
+        "title": "RH: Kinzey Woody Turned Around Her Season After A Tough Day Close To Home - Wichita State Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://goshockers.com/sports/softball/roster/jodie-epperson/9711",
+        "title": "Jodie Epperson - Softball - Wichita State Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-015": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 3,
+      "earlyPlayingTime": 4,
+      "advancement": null,
+      "coaching": null,
+      "rosterComposition": 3,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.6,
+    "weightedScore": 3.4166666666666665,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Outfielder Annika Dill started all 54 games as a freshman and hit .270. She hit .271 in 44 games as a sophomore. Tulsa also used experienced transfers in its lineup.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Outfielder Annika Dill started all 54 games as a freshman and hit .270. She hit .271 in 44 games as a sophomore. Tulsa also used experienced transfers in its lineup. Dill’s batting average held steady and her games played fell. Her freshman season demonstrates a substantial early outfield role. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: advancement and career outcomes, coaching continuity and development approach, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/tulsahurricane.com/documents/2026/3/30/TU_2026_Media_Guide.pdf?timestamp=20260330083316#page=14",
+        "title": "THE UNIVERSITY OF TULSA GOLDEN HURRICANE",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://tulsahurricane.com/sports/softball/roster/dill-annika/12995",
+        "title": "Annika Dill - Softball - Tulsa",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/tulsahurricane.com/documents/2026/3/30/TU_2026_Media_Guide.pdf?timestamp=20260330083316#page=16",
+        "title": "THE UNIVERSITY OF TULSA GOLDEN HURRICANE",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://tulsahurricane.com/news/2023/3/8/tulsa-softball-adds-signee-for-2023-24",
+        "title": "Tulsa Softball Adds Signee for 2023-24 - Tulsa",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-016": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 5,
+      "earlyPlayingTime": 5,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 4.714285714285714,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Kaitlyn Graham started all 55 games as a freshman and raised her average from .308 to .331. Edmond infielder LJ Smith went from 46 to 57 starts and improved from .219 to .281.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Kaitlyn Graham started all 55 games as a freshman and raised her average from .308 to .331. Edmond infielder LJ Smith went from 46 to 57 starts and improved from .219 to .281. Graham advanced from third-team to second-team All-ASUN. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://ucasports.com/sports/softball/roster/kaitlyn-graham/11270",
+        "title": "Kaitlyn Graham - 2027 - Softball - University of Central Arkansas Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://ucasports.com/sports/softball/roster/lj-smith/11273",
+        "title": "LJ Smith - 2027 - Softball - University of Central Arkansas Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://ucasports.com/sports/softball/roster/renee-christian/11267",
+        "title": "Renee Christian - 2027 - Softball - University of Central Arkansas Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-017": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": 3,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.6,
+    "weightedScore": 3.75,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Freshman infielder Ausha Moore made the American Conference All-Freshman and tournament teams in 2025. A new head coach took over for 2026.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Freshman infielder Ausha Moore made the American Conference All-Freshman and tournament teams in 2025. A new head coach took over for 2026. The coach change limits confidence in continuity. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://meangreensports.com/sports/softball/roster/moore-ausha/7012",
+        "title": "Ausha Moore - Softball - University of North Texas Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://meangreensports.com/news/2025/12/1/softball-announces-2026-schedule",
+        "title": "Softball Announces 2026 Schedule - University of North Texas Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-018": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": 5,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": 4,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.8,
+    "weightedScore": 4.3125,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Jaelynn Duke raised her average from .295 to .321 and earned first-team All-WAC as a sophomore. Duke and infielder Casey Schultz each made more than 50 freshman starts.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Jaelynn Duke raised her average from .295 to .321 and earned first-team All-WAC as a sophomore. Duke and infielder Casey Schultz each made more than 50 freshman starts. Casey Schultz made second-team All-WAC. The roster included both these early starters and incoming college transfers. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: coaching continuity and development approach, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://tarletonsports.com/sports/softball/roster/jaelynn-duke/12263",
+        "title": "Jaelynn Duke - Softball - Tarleton State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://tarletonsports.com/sports/softball/roster/casey-schultz/12272",
+        "title": "Casey Schultz - Softball - Tarleton State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://tarletonsports.com/sports/softball/roster",
+        "title": "2026 Softball Roster - Tarleton State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://tarletonsports.com/news/2026/5/5/softball-texans-land-3-on-all-wac-teams-schultz-duke-earn-first-team-honors.aspx",
+        "title": "Texans land 3 on All-WAC Teams; Schultz, Duke earn First Team honors - Tarleton State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://tarletonsports.com/sports/softball/stats",
+        "title": "2026 Softball Cumulative Statistics - Tarleton State University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-019": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": 4,
+      "rosterComposition": 4,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Freshman center fielder Sophia Lundstrom earned first-team All-Conference USA in 2026. Peyton Helmly joined her on the freshman team, and transfer Veronica Harrison earned Newcomer of the Year.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Freshman center fielder Sophia Lundstrom earned first-team All-Conference USA in 2026. Peyton Helmly joined her on the freshman team, and transfer Veronica Harrison earned Newcomer of the Year. Garrett Valis led the team across the 2024–26 seasons. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://gobearkats.com/news/2026/5/5/softball-kats-well-represented-on-all-cusa-softball-teams",
+        "title": "Kats well represented on All-CUSA softball teams - Sam Houston",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://gobearkats.com/sports/softball/roster/veronica-harrison/12039",
+        "title": "Veronica Harrison - 2027 - Softball - Sam Houston",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://gobearkats.com/sports/2007/10/7/1258483",
+        "title": "Softball Stat Archive & History - Sam Houston",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-020": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": null,
+      "coaching": null,
+      "rosterComposition": 3,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.35,
+    "weightedScore": 3.7142857142857144,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Sophomore shortstop Jamie Varga started all 56 games in 2026 and drew 32 walks. Freshman infielder Morgan Wright also had nine multi-hit games.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Sophomore shortstop Jamie Varga started all 56 games in 2026 and drew 32 walks. Freshman infielder Morgan Wright also had nine multi-hit games. Varga and Wright show meaningful roles for young infielders. The roster also lists experienced transfers, and the staff's broader player progression record is incomplete. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, advancement and career outcomes, coaching continuity and development approach, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://sfajacks.com/sports/softball/roster/2026",
+        "title": "2026 Softball Roster - Stephen F. Austin",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://sfajacks.com/sports/softball/stats/2026",
+        "title": "Softball Cumulative Statistics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://sfajacks.com/sports/softball/roster/crimson-bryant/7774",
+        "title": "Crimson Bryant - Softball - Stephen F. Austin",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://sfajacks.com/sports/softball/roster/varga-jamie/8447",
+        "title": "Jamie Varga - Softball - Stephen F. Austin",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://sfajacks.com/sports/softball/roster/morgan-wright/8448",
+        "title": "Morgan Wright - Softball - Stephen F. Austin",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-021": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 3,
+      "earlyPlayingTime": 3,
+      "advancement": null,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 3,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Lilly Blagoue played in 38 games and started 13 as a freshman in 2026. Outfielder Kinley Wilkins made 24 starts in 2025 and 22 in 2026.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Lilly Blagoue played in 38 games and started 13 as a freshman in 2026. Outfielder Kinley Wilkins made 24 starts in 2025 and 22 in 2026. The two player profiles show real but partial starting roles and no expansion in Wilkins’s starts. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: advancement and career outcomes, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://semoredhawks.com/sports/softball/roster/lilly-blagoue/13281",
+        "title": "Lilly Blagoue - Softball - Southeast Missouri State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://semoredhawks.com/sports/softball/roster/kinley-wilkins/13293",
+        "title": "Kinley Wilkins - Softball - Southeast Missouri State University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-022": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": 4,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.85,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Brooklynn Danielson earned MVC Freshman of the Year, and Hayden Kurtz earned her first All-MVC honor after hitting .343 with six home runs in 2026.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Brooklynn Danielson earned MVC Freshman of the Year, and Hayden Kurtz earned her first All-MVC honor after hitting .343 with six home runs in 2026. Danielson made 17 freshman starts. Kurtz’s first conference selection is a progression marker. Jen Sewell completed her fifth year as head coach in 2026. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://siusalukis.com/sports/softball/roster/brooklynn-danielson/9625",
+        "title": "Brooklynn Danielson - Softball - Southern Illinois University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://siusalukis.com/sports/softball/roster/kurtzhayden/9469",
+        "title": "Hayden Kurtz - Softball - Southern Illinois University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/siusalukis.com/documents/2026/5/26/Updated_Softball_Record_Book_after_2026.pdf?timestamp=20260526065450#page=4",
+        "title": "SOUTHERN ILLINOIS",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-023": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 5,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 4.555555555555555,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Katy Huels started every game as a freshman in 2026, and Kenley Minor started 46 as a freshman in 2025. Minor later earned MVC Player of the Week.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Katy Huels started every game as a freshman in 2026, and Kenley Minor started 46 as a freshman in 2025. Minor later earned MVC Player of the Week. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://goracers.com/sports/softball/roster/huels-katy/11878",
+        "title": "Katy Huels - Softball - Murray State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://goracers.com/sports/softball/roster/kenley--minor-/11880",
+        "title": "Kenley Minor - Softball - Murray State University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-024": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 3,
+      "earlyPlayingTime": 5,
+      "advancement": null,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "In 2026, freshman infielder Valeria Feeney started 43 games and hit .347. Freshman outfielder Kaylee Schweitzer started 38 and hit .360.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "In 2026, freshman infielder Valeria Feeney started 43 games and hit .347. Freshman outfielder Kaylee Schweitzer started 38 and hit .360. Pitcher Kynlee Bowlin went from nine to 14 starts as a sophomore but her ERA rose from 5.32 to 7.36. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: advancement and career outcomes, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://utamavs.com/sports/softball/roster/valeria-feeney/15020",
+        "title": "Valeria Feeney - Softball - University of Texas Arlington Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://utamavs.com/sports/softball/roster/kaylee-schweitzer/14676",
+        "title": "Kaylee Schweitzer - Softball - University of Texas Arlington Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://utamavs.com/sports/softball/stats/2026",
+        "title": "Softball Cumulative Statistics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://utamavs.com/sports/softball/roster/kynlee--bowlin/15023",
+        "title": "Kynlee Bowlin - Softball - University of Texas Arlington Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-025": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Outfielder Allie Furr moved from the CUSA All-Freshman Team to second-team All-CUSA. She started 54 games and hit .357 as a redshirt sophomore.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Outfielder Allie Furr moved from the CUSA All-Freshman Team to second-team All-CUSA. She started 54 games and hit .357 as a redshirt sophomore. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://latechsports.com/sports/softball/roster/allie-furr/14709",
+        "title": "Allie Furr - Softball - LA Tech Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://latechsports.com/news/2026/4/6/softball-bradi-gallaway-named-cusa-freshman-of-the-week",
+        "title": "Bradi Gallaway Named CUSA Freshman of the Week - LA Tech Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-026": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 3,
+      "earlyPlayingTime": 4,
+      "advancement": null,
+      "coaching": null,
+      "rosterComposition": 3,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.6,
+    "weightedScore": 3.4166666666666665,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Julianna Martinez started 41 games mostly in the outfield as a freshman and 14 as a sophomore. Elizabeth Schaefer grew from a limited pitching role into a regular first baseman.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Julianna Martinez started 41 games mostly in the outfield as a freshman and 14 as a sophomore. Elizabeth Schaefer grew from a limited pitching role into a regular first baseman. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: advancement and career outcomes, coaching continuity and development approach, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://acusports.com/sports/softball/roster/martinez-julianna/10963",
+        "title": "Julianna Martinez - Softball - Abilene Christian Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://acusports.com/sports/softball/roster/elizabeth-schaefer/10966",
+        "title": "Elizabeth Schaefer - Softball - Abilene Christian Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://acusports.com/sports/softball/roster/taylor-christensen/11196",
+        "title": "Taylor Christensen - Softball - Abilene Christian Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-027": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": null,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Second baseman Kat Zarate made all 58 starts in 2026 and hit 12 home runs. Her player bio documents career highs, with less evidence here on freshman starts.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Second baseman Kat Zarate made all 58 starts in 2026 and hit 12 home runs. Her player bio documents career highs, with less evidence here on freshman starts. The official bio and stats table differ slightly on the 2026 average and RBI total, so use the shared starts and home runs. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: freshman and sophomore playing opportunities, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/appstate.sidearmsports.com/documents/2026/4/28/SB_at_App_State_Notes.pdf#page=41",
+        "title": "2026 TEXAS STATE SOFTBALL GAME NOTES",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://txst.com/sports/softball/roster/kat-zarate/13078",
+        "title": "Kat Zarate - Softball - Texas State Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://txst.com/sports/softball/stats/2026/",
+        "title": "2026 Softball Cumulative Statistics - Texas State Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-028": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Ava Rongisch went from 41 outfield starts as a freshman to 50 as a junior and raised her home runs from five as a sophomore to seven the next year. Marra Cramer earned league Defensive Player of the Year in the outfield.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Ava Rongisch went from 41 outfield starts as a freshman to 50 as a junior and raised her home runs from five as a sophomore to seven the next year. Marra Cramer earned league Defensive Player of the Year in the outfield. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://omahamavs.com/news/2026/2/2/softball-brings-experience-championship-pedigree-into-2026-campaign",
+        "title": "Softball brings experience, championship pedigree into 2026 campaign - Omaha Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://omahamavs.com/sports/softball/roster/ava-rongisch/16798",
+        "title": "Ava Rongisch - Softball - Omaha Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://omahamavs.com/sports/softball/roster/marra-cramer/16789",
+        "title": "Marra Cramer - Softball - Omaha Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-029": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 3,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 3.4444444444444446,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Sophomore pitcher Natalie Kreuziger and junior outfielder Carly Ward made first-team All-OVC in 2026. The strongest early-career evidence here is in the circle.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Sophomore pitcher Natalie Kreuziger and junior outfielder Carly Ward made first-team All-OVC in 2026. The strongest early-career evidence here is in the circle. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://utmsports.com/news/2026/5/5/softball-six-skyhawks-earn-ovc-postseason-accolades",
+        "title": "Six Skyhawks Earn OVC Postseason Accolades - UTM Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utm.sidearmsports.com/stats/softball/2026/pdf/cume.pdf#page=2",
+        "title": "2026 UT Martin Softball",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-030": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 3,
+      "advancement": null,
+      "coaching": null,
+      "rosterComposition": 3,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.35,
+    "weightedScore": 3,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Sophomore first baseman Kiya Jones made 29 starts, and sophomore catcher Alyssa Jones made 16. In the outfield, JUCO transfer Ryen Gaddis started 41 games.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Sophomore first baseman Kiya Jones made 29 starts, and sophomore catcher Alyssa Jones made 16. In the outfield, JUCO transfer Ryen Gaddis started 41 games. The roster and full-season statistics show real sophomore starts and a transfer holding a regular outfield role. Year-to-year development remains unclear. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, advancement and career outcomes, coaching continuity and development approach, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://uapblionsroar.com/sports/softball/roster/2026",
+        "title": "2026 Softball Roster - UA Pine Bluff Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://uapblionsroar.com/sports/softball/stats",
+        "title": "2026 Softball Cumulative Statistics - UA Pine Bluff Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://uapblionsroar.com/sports/softball/roster/alyssa---jones/4910",
+        "title": "Alyssa Jones - Softball - UA Pine Bluff Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-031": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 5,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 4.444444444444445,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Shortstop Emily Deramus was a two-year starter by her junior season and earned first-team All-MIAA and regional honors in back-to-back years.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Shortstop Emily Deramus was a two-year starter by her junior season and earned first-team All-MIAA and regional honors in back-to-back years. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://bronchosports.com/sports/softball/roster/emily-deramus/11721",
+        "title": "Emily Deramus - Softball - University of Central Oklahoma Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-032": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 5,
+      "coaching": null,
+      "rosterComposition": 4,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.55,
+    "weightedScore": 4.363636363636363,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Emily Davis earned MIAA Freshman of the Year in 2026. Kiki Pickens earned conference Pitcher of the Year honors, and the Lions also produced an All-American position player in Dillon.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Emily Davis earned MIAA Freshman of the Year in 2026. Kiki Pickens earned conference Pitcher of the Year honors, and the Lions also produced an All-American position player in Dillon. Award evidence is strongest in the circle. Incoming JUCO catcher Cady Dickey illustrates an additional route into the roster. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://mssulions.com/news/2026/5/5/ten-lions-earn-2026-miaa-softball-honors.aspx",
+        "title": "Ten Lions Earn 2026 MIAA Softball Honors - Missouri Southern State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mssulions.com/news/2025/4/29/softball-five-lions-named-all-miaa-pickens-and-dillon-claim-player-of-the-year-honors.aspx",
+        "title": "Five Lions Named All-MIAA; Pickens and Dillon Claim Player of the Year Honors - Missouri Southern State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mssulions.com/news/2024/6/17/three-recruits-added-to-softball.aspx",
+        "title": "Three Recruits Added to Softball - Missouri Southern State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mssulions.com/news/2026/6/3/softball-caps-historic-2026-season-at-world-series.aspx",
+        "title": "Softball Caps Historic 2026 Season at World Series - Missouri Southern State University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-033": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": 4,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.55,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Ava Laurent was the 2024 MIAA Freshman of the Year in the circle. At third base, JUCO transfer Kadyn Trochim went on to earn All-MIAA and a Gold Glove.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Ava Laurent was the 2024 MIAA Freshman of the Year in the circle. At third base, JUCO transfer Kadyn Trochim went on to earn All-MIAA and a Gold Glove. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://pittstategorillas.com/sports/softball/roster/ava-laurent/9657",
+        "title": "Ava Laurent - 2027 - Softball - Pittsburg State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://pittstategorillas.com/sports/softball/roster/kadyn-trochim/8787",
+        "title": "Kadyn Trochim - 2026 - Softball - Pittsburg State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://pittstategorillas.com/news/2026/5/5/seven-gorillas-named-all-miaa-for-softball.aspx",
+        "title": "Seven Gorillas Named All-MIAA For Softball - Pittsburg State University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-034": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": null,
+      "coaching": null,
+      "rosterComposition": 4,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.35,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Sophomore catcher Saylor Brown and sophomore utility player Rylee Bush earned regular roles in 2026. Bush made 46 starts after joining the team from high school.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Sophomore catcher Saylor Brown and sophomore utility player Rylee Bush earned regular roles in 2026. Bush made 46 starts after joining the team from high school. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, advancement and career outcomes, coaching continuity and development approach, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://rsuhillcats.com/sports/softball/stats",
+        "title": "2026 Softball Cumulative Statistics - Rogers State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/rsu.sidearmsports.com/stats/softball/2026/pdf/cume.pdf#page=2",
+        "title": "2026 Rogers State University Softball",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://rsu-cf.sidearmsports.com/roster.aspx?path=softball&season=2026",
+        "title": "2026 Softball Roster - Rogers State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://rsuhillcats.com/news/2026/1/23/softball-no-18-hillcat-softball-welcomes-15-newcomers.aspx?path=dance",
+        "title": "No. 18 Hillcat softball welcomes 15 newcomers - Rogers State University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-035": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 2,
+      "advancement": null,
+      "coaching": 3,
+      "rosterComposition": 3,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 2.5,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Sophomore third baseman Kinsley Birdwell made two appearances without a start in 2026. GAC Newcomer of the Year Sophia Luetticke starred that season, and Shelby Shelton took over as head coach for 2027.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Sophomore third baseman Kinsley Birdwell made two appearances without a start in 2026. GAC Newcomer of the Year Sophia Luetticke starred that season, and Shelby Shelton took over as head coach for 2027. The 2026 batting and roster pages offer limited evidence of younger starters. The coaching transition adds uncertainty about future lineup patterns. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, advancement and career outcomes, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://muleriderathletics.com/sports/softball/roster",
+        "title": "2026 Softball Roster - Southern Arkansas University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://muleriderathletics.com/sports/softball/stats",
+        "title": "2026 Softball Cumulative Statistics - Southern Arkansas University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://muleriderathletics.com/news/2026/5/6/softball-duncan-luetticke-headline-all-gac-honors-eight-muleriders-announced-to-all-gac-list.aspx",
+        "title": "Duncan, Luetticke Headline All-GAC Honors; Eight Muleriders Announced To All-GAC List - Southern Arkansas University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://muleriderathletics.com/news/2026/11/10/mulerider-softball-announces-2027-season-schedule.aspx",
+        "title": "Mulerider Softball Announces 2027 Season Schedule - Southern Arkansas University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.saustater.com/wp-content/uploads/2026/02/StaterSummer2025_Small.pdf#page=18",
+        "title": "TABLE of CONTENTS",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-036": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": 4,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.6,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Freshman outfielder Aubree Jones was the 2026 GAC Freshman of the Year. Arkansas Tech also earned coach and conference honors that season.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Freshman outfielder Aubree Jones was the 2026 GAC Freshman of the Year. Arkansas Tech also earned coach and conference honors that season. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://arkansastechsports.com/news/2026/5/6/softball-keeping-up-with-the-joneses-highlights-golden-suns-all-gac-haul.aspx",
+        "title": "“Keeping up with the Joneses” highlights Golden Suns’ All-GAC haul - Arkansas Tech University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/hardingsports.com/documents/2026/5/6/SB-26-AllGAC-1.pdf#page=1",
+        "title": "2026 ALL-GREAT AMERICAN CONFERENCE SOFTBALL TEAMS",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-037": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": 5,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 4.357142857142857,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Catcher Marti Yaerger started all 59 games as a true freshman, hit .370 and made first-team All-Lone Star. Freshman outfielder Sydnee Seat earned 22 starts in the second half of the season.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Catcher Marti Yaerger started all 59 games as a true freshman, hit .370 and made first-team All-Lone Star. Freshman outfielder Sydnee Seat earned 22 starts in the second half of the season. Seat moved into the starting lineup in the second half of her first year. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://oceagles.com/sports/softball/roster/marti-yaerger/10348",
+        "title": "Marti Yaerger - 2027 - Softball - Oklahoma Christian University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://oceagles.com/sports/softball/roster/sydnee-seat/10121",
+        "title": "Sydnee Seat - 2026 - Softball - Oklahoma Christian University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://oceagles.com/news/2026/5/6/softball-sees-record-all-conference-selections.aspx",
+        "title": "Softball Sees Record All-Conference Selections - Oklahoma Christian University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-038": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 3,
+      "earlyPlayingTime": 4,
+      "advancement": null,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 3.5,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Kaylee Davis played in 44 games as a freshman and made 33 starts at second base as a sophomore. She helped turn five double plays in 2026.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Kaylee Davis played in 44 games as a freshman and made 33 starts at second base as a sophomore. She helped turn five double plays in 2026. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: advancement and career outcomes, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://obubison.com/sports/softball/roster/kaylee-davis/9575",
+        "title": "Kaylee Davis - 2027 - Softball - Oklahoma Baptist University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/okbu.sidearmsports.com/stats/softball/2026/pdf/cume.pdf#page=2",
+        "title": "2026 Oklahoma Baptist University Softball",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-039": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 2,
+      "earlyPlayingTime": 4,
+      "advancement": null,
+      "coaching": null,
+      "rosterComposition": 3,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.6,
+    "weightedScore": 3,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Charlea Cochran and Lauryn Heinle started 34 and 38 games as true freshmen. Both started fewer games in 2026, so the two seasons show how roles can change.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Charlea Cochran and Lauryn Heinle started 34 and 38 games as true freshmen. Both started fewer games in 2026, so the two seasons show how roles can change. Neosho transfer Annsleigh Morris also started every game in 2026. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: advancement and career outcomes, coaching continuity and development approach, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://goriverhawksgo.com/sports/softball/roster/charlea-cochran/7432",
+        "title": "Charlea Cochran - Softball - Northeastern State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://goriverhawksgo.com/sports/softball/roster/lauryn-heinle/7437",
+        "title": "Lauryn Heinle - Softball - Northeastern State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://goriverhawksgo.com/sports/softball/roster/annsleigh-morris/7439",
+        "title": "Annsleigh Morris - Softball - Northeastern State University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-040": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Second baseman Mackenzie Mlnarik started 47 games as a sophomore and earned All-MIAA recognition. Her record gives a clear example of an early role in the infield.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Second baseman Mackenzie Mlnarik started 47 games as a sophomore and earned All-MIAA recognition. Her record gives a clear example of an early role in the infield. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://bearcatsports.com/sports/softball/roster/mackenzie-mlnarik/11193",
+        "title": "Mackenzie Mlnarik - 2027 - Softball - Northwest Missouri State Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://bearcatsports.com/news/2026/5/5/softball-trio-of-bearcats-collect-all-miaa-softball-honors.aspx",
+        "title": "Trio of Bearcats collect all-MIAA softball honors - Northwest Missouri State Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://bearcatsports.com/sports/softball/roster",
+        "title": "2027 Softball Roster - Northwest Missouri State Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-041": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 5,
+      "earlyPlayingTime": 5,
+      "advancement": 5,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 5,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Freshman outfielder Bella Holland and two-way freshman Brooke Janning started all 64 games in 2026. First baseman Cadence Colborn went from second-team to first-team All-Lone Star.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Freshman outfielder Bella Holland and two-way freshman Brooke Janning started all 64 games in 2026. First baseman Cadence Colborn went from second-team to first-team All-Lone Star. Holland hit .427 and earned first-team NFCA and D2CCA All-America honors. Colborn hit .383 with 16 homers as a sophomore. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://gobuffsgo.com/sports/softball/roster/cadence-colborn/14267",
+        "title": "Cadence Colborn - 2026 - Softball - West Texas A&M University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://gobuffsgo.com/sports/softball/roster/brooke-janning/14761",
+        "title": "Brooke Janning - 2027 - Softball - West Texas A&M University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://gobuffsgo.com/sports/softball/roster/bella-holland/14759",
+        "title": "Bella Holland - 2027 - Softball - West Texas A&M University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-042": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Freshman outfielder Hannah Green hit .448 and stole 30 bases in 2026, earning second-team All-MIAA. Fellow outfielder Peyton Shepard also earned a league honor.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Freshman outfielder Hannah Green hit .448 and stole 30 bases in 2026, earning second-team All-MIAA. Fellow outfielder Peyton Shepard also earned a league honor. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://fhsuathletics.com/news/2026/5/5/softball-five-tigers-receive-all-miaa-selections-for-2026-season.aspx",
+        "title": "Five Tigers Receive All-MIAA Selections for 2026 Season - FHSU Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-043": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": 4,
+      "advancement": null,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.5,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Sydney Wagner made 100 starts in her first two seasons. Brynley Smith recorded her first three-hit game as a sophomore in a win over ranked Rogers State.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Sydney Wagner made 100 starts in her first two seasons. Brynley Smith recorded her first three-hit game as a sophomore in a win over ranked Rogers State. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: advancement and career outcomes, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://esuhornets.com/sports/softball/roster/sydney-wagner/7425",
+        "title": "Sydney Wagner - 2027 - Softball - Emporia State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://esuhornets.com/sports/softball/roster/brynley-smith/7423",
+        "title": "Brynley Smith - 2027 - Softball - Emporia State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://esuhornets.com/sports/softball/roster/mallory-moore/6867",
+        "title": "Mallory Moore - 2026 - Softball - Emporia State University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-044": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 5,
+      "earlyPlayingTime": 4,
+      "advancement": 5,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 4.642857142857143,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Outfielder Makenzie Sais moved from second-team All-MIAA as a freshman to first team as a sophomore. She stole 67 bases and hit .419 by the 2026 awards announcement.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Outfielder Makenzie Sais moved from second-team All-MIAA as a freshman to first team as a sophomore. She stole 67 bases and hit .419 by the 2026 awards announcement. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://wusports.com/news/2026/5/5/softball-ichabod-softball-team-earns-11-all-miaa-honors.aspx",
+        "title": "Ichabod softball team earns 11 all-MIAA honors - Washburn University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://wusports.com/sports/softball/roster/kate-dolan/9232",
+        "title": "Kate Dolan - 2026 - Softball - Washburn University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-045": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": 5,
+      "advancement": 5,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 4.642857142857143,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Haley Gardella started 103 games in two seasons at Cameron. She played catcher and third base, earned All-Region recognition, and moved up to Division I North Texas.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Haley Gardella started 103 games in two seasons at Cameron. She played catcher and third base, earned All-Region recognition, and moved up to Division I North Texas. Gardella hit 19 of her 31 two-year home runs in 2026 and was a two-time first-team All-Lone Star selection. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://meangreensports.com/news/2026/7/10/softball-adds-seven-transfers-to-2027-roster",
+        "title": "Softball Adds Seven Transfers to 2027 Roster - University of North Texas Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cameronaggies.com/sports/softball/roster/haley-gardella/5797",
+        "title": "Haley Gardella - Softball - Cameron University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cameronaggies.com/news/2025/4/30/softball-five-aggies-named-to-the-all-lone-star-conference-team.aspx",
+        "title": "Five Aggies Named to the All-Lone Star Conference Team - Cameron University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-046": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 5,
+      "coaching": null,
+      "rosterComposition": 4,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.55,
+    "weightedScore": 4.363636363636363,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Zoey Sifuentes hit .408 in her rookie season, won Lone Star Freshman of the Year and made the NFCA All-Region team. Angelo State also recognized an experienced newcomer that season.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Zoey Sifuentes hit .408 in her rookie season, won Lone Star Freshman of the Year and made the NFCA All-Region team. Angelo State also recognized an experienced newcomer that season. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, development facilities and resources. Published player examples provide a screening view. Complete position-by-position starts and transfer share by class were not audited.",
+    "sources": [
+      {
+        "url": "https://angelosports.com/news/2026/5/15/softball-four-rambelles-selected-to-nfca-all-south-central-region-teams.aspx",
+        "title": "Four Rambelles Selected to NFCA All-South Central Region Teams - Angelo State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/angelosports.com/documents/2026/5/13/2026_SB_Game_Notes_-_South_Central_Regional.pdf#page=1",
+        "title": "RAMBELLES SOFTBALL",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-047": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": 4,
+      "advancement": 5,
+      "coaching": 5,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.85,
+    "weightedScore": 4.411764705882353,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Center fielder Jentrie Gibson played 99 games in two seasons, earned first-team All-Region as a sophomore, and signed with Division I North Texas. Kenna Maker was Region II MVP in 2025.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Center fielder Jentrie Gibson played 99 games in two seasons, earned first-team All-Region as a sophomore, and signed with Division I North Texas. Kenna Maker was Region II MVP in 2025. The receiving school confirms the center fielder's two-year record. Flores earned regional coaching honors. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable.",
+    "sources": [
+      {
+        "url": "https://www.sscok.edu/media/ssc-softball-and-baseball-conclude-postseason-play-coaches-and-athletes-receive-regional-honors/",
+        "title": "SSC Softball and Baseball Conclude Postseason Play, Coaches and Athletes Receive Regional Honors |",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://theausl.com/wp-content/uploads/2026/06/2026-AUSL-Media-Guide.pdf#page=126",
+        "title": "AMBER FLORES",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://meangreensports.com/news/2026/7/10/softball-adds-seven-transfers-to-2027-roster",
+        "title": "Softball Adds Seven Transfers to 2027 Roster - University of North Texas Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-048": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 5,
+      "earlyPlayingTime": 4,
+      "advancement": 5,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 4.642857142857143,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Grayson infielder and catcher Sophia Jenkins moved on to Troy. Pitcher Riley Mays transferred to North Texas after moving from second-team to first-team conference honors at Grayson.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Grayson infielder and catcher Sophia Jenkins moved on to Troy. Pitcher Riley Mays transferred to North Texas after moving from second-team to first-team conference honors at Grayson. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable.",
+    "sources": [
+      {
+        "url": "https://troytrojans.com/news/2025/5/30/softball-signs-first-transfer-for-2026-roster",
+        "title": "Softball Signs First Transfer for 2026 Roster - Troy University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://meangreensports.com/news/2026/1/16/softball-inks-first-transfer-for-2027",
+        "title": "Softball Inks First Transfer for 2027 - University of North Texas Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://meangreensports.com/sports/softball/roster/riley-mays/7900",
+        "title": "Riley Mays - Softball - University of North Texas Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-049": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": 3,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.6,
+    "weightedScore": 3.75,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Two-way player Hadison Fults earned NFCA All-America as a freshman, helped Paris win its region as a sophomore, and announced a commitment to Division II Southern Arkansas.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Two-way player Hadison Fults earned NFCA All-America as a freshman, helped Paris win its region as a sophomore, and announced a commitment to Division II Southern Arkansas. Fults was recognized at utility. Her public commitment documents the intended four-year destination, with enrollment and wider placement rates still unverified. Paris changed head coaches after 2026. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable.",
+    "sources": [
+      {
+        "url": "https://www.kltv.com/2025/07/25/bullards-fults-named-nfca-all-american/?outputType=amp",
+        "title": "Bullard’s Hadi Fults named NFCA All-American",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.kltv.com/2026/02/16/bullards-fults-gets-7th-win-paris/",
+        "title": "Bullard’s Fults gets 7th win for Paris",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.kltv.com/2026/05/18/bullards-fults-whitehouses-mcdonald-homer-paris-win/",
+        "title": "Bullard’s Hadi Fults, Whitehouse’s Grace McDonald homer in Paris win",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.parisjc.edu/news/articles/mike_mendenhall_nextheadcoach_softball.php",
+        "title": "Mike Mendenhall - Next Head Coach for Lady Dragon Softball",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.fieldlevel.com/app/commitments/hadison.fults/softball/315764",
+        "title": "Hadison Fults Announces Commitment to Play Softball at Southern Arkansas University",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-050": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Catcher Cady Dickey moved from Butler to Missouri Southern after playing 97 games and hitting .437 at Butler. That gives a concrete example of a catcher moving on to Division II.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Catcher Cady Dickey moved from Butler to Missouri Southern after playing 97 games and hitting .437 at Butler. That gives a concrete example of a catcher moving on to Division II. The receiving school confirms the move. The individual year-by-year split and broader placement rate remain unavailable. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable.",
+    "sources": [
+      {
+        "url": "https://mssulions.com/news/2024/6/17/three-recruits-added-to-softball.aspx",
+        "title": "Three Recruits Added to Softball - Missouri Southern State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mssulions.com/sports/softball/roster/cady-dickey/10039",
+        "title": "Cady Dickey - 2026 - Softball - Missouri Southern State University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-051": {
+    "score": null,
+    "confidence": "unrated",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": null,
+      "advancement": null,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0,
+    "weightedScore": null,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Connors State alum Tina Taylor went on to play at Oklahoma. The available records give limited evidence about current position-player starts and recent four-year placements.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Connors State alum Tina Taylor went on to play at Oklahoma. The available records give limited evidence about current position-player starts and recent four-year placements. Taylor is historical evidence and does not establish a current placement pattern.",
+    "missing": "Missing component evidence: individual improvement, freshman and sophomore playing opportunities, advancement and career outcomes, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable. The verified examples cover too little of the current development environment to support an integer rating.",
+    "sources": [
+      {
+        "url": "https://soonersports.com/news/2018/10/22/211777033",
+        "title": "Former Sooner Inducted Into Hall of Fame - University of Oklahoma",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://connorsstate.edu/wp-content/uploads/2024/04/Departmental-Directory-4.10.2024.pdf#page=1",
+        "title": "Departmental Quick Reference Directory",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://prospectathlete.app/colleges/connors-state-college/softball",
+        "title": "Connors State College Softball Recruiting | Prospect Athlete",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://rosterfilm.com/colleges/softball/connors-state-college",
+        "title": "Connors State College softball roster by class — 2026 season · RosterFilm",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://hometeamrecruiting.com/colleges/connors-state-college/softball",
+        "title": "Connors State College Softball Recruiting: Questionnaire, Camps, Coaches · HomeTeam Recruiting",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-052": {
+    "score": 3,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 3,
+      "advancement": 3,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 3,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Freshman Danica Tune earned starts in left field in 2026. Former NEO infielder Rylee Bayless later played at Oklahoma State, an example of the four-year path from an earlier era.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Freshman Danica Tune earned starts in left field in 2026. Former NEO infielder Rylee Bayless later played at Oklahoma State, an example of the four-year path from an earlier era. Recent cohort transfer data are still missing. The historical placement keeps this assessment provisional. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable.",
+    "sources": [
+      {
+        "url": "https://neoathletics.com/sports/softball/stats/2026/northern-oklahoma-college-enid/boxscore/8187",
+        "title": "Softball vs Northern Oklahoma College - Enid on 4/9/2026 - Box Score - Northeastern Oklahoma A&M Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://neoathletics.com/sports/softball/stats/2026/northern-oklahoma-college-tonkawa/boxscore/8182",
+        "title": "Softball vs Northern Oklahoma College - Tonkawa on 3/28/2026 - Box Score - Northeastern Oklahoma A&M Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://neoathletics.com/sports/softball/roster",
+        "title": "2026 Softball Roster - Northeastern Oklahoma A&M Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.newstalkkzrg.com/2025/05/09/former-neo-softball-star-rylee-bayless-inducted-into-njcaa-softball-hall-of-fame/",
+        "title": "Former NEO softball star Rylee Bayless inducted into NJCAA Softball Hall of Fame | Newstalk KZRG",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://neoathletics.com/news/2025/5/7/former-neo-softball-star-rylee-bayless-inducted-into-njcaa-softball-hall-of-fame.aspx?path=msoc",
+        "title": "Former NEO Softball Star Rylee Bayless Inducted into NJCAA Softball Hall of Fame - Northeastern Oklahoma A&M Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-053": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 5,
+      "earlyPlayingTime": 4,
+      "advancement": 5,
+      "coaching": 5,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.85,
+    "weightedScore": 4.705882352941177,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Bradi Harman advanced from NFCA second-team to first-team All-America at Murray State, then transferred to Division I North Texas. Aaron Mullens has led the program for more than a decade.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Bradi Harman advanced from NFCA second-team to first-team All-America at Murray State, then transferred to Division I North Texas. Aaron Mullens has led the program for more than a decade. The All-Region cohort includes freshmen and sophomores. Harman supplies a verified four-year destination. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable.",
+    "sources": [
+      {
+        "url": "https://meangreensports.com/documents/download/2026/2/3/2026_UNT_SB_Media_Almanac.pdf#page=23",
+        "title": "2026 UNT SOFTBALL",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mscaggies.com/staff-directory/aaron-mullens/7",
+        "title": "Aaron Mullens - Head Softball Coach - Staff Directory - Murray State College Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mscaggies.com/news/2026/5/18/softball-six-lady-aggies-tabbed-nfca-first-team-all-region.aspx",
+        "title": "Six Lady Aggies Tabbed NFCA First Team All-Region - Murray State College Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mscaggies.com/roster.aspx?path=softball&season=2026",
+        "title": "2026 Softball Roster - Murray State College Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-054": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": 4,
+      "advancement": 5,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 4.285714285714286,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Outfielder Bre Curry moved to Division II Central Oklahoma, and catcher and infielder Maci Cole went to Division I Tulsa. Shayne Roberts moved from second-team to first-team all-conference at Cowley.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Outfielder Bre Curry moved to Division II Central Oklahoma, and catcher and infielder Maci Cole went to Division I Tulsa. Shayne Roberts moved from second-team to first-team all-conference at Cowley. Roberts rose from six to eight home runs, 47 to 50 RBIs, and second-team to first-team in 2023–24, later playing at East Central and Harding. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable.",
+    "sources": [
+      {
+        "url": "https://bronchosports.com/sports/softball/roster",
+        "title": "2027 Softball Roster - University of Central Oklahoma Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cowley.edu/news/11172025-november-som.html",
+        "title": "November 2025 Student of the Month at Cowley College",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://tulsahurricane.com/news/2023/3/8/tulsa-softball-adds-signee-for-2023-24",
+        "title": "Tulsa Softball Adds Signee for 2023-24 - Tulsa",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://hardingsports.com/sports/softball/roster/shayne-roberts/20581",
+        "title": "Shayne Roberts - Softball - Harding University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-055": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": 5,
+      "advancement": 5,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 4.642857142857143,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Catcher Keeley Johnson started 103 games at Eastern Oklahoma State and went from honorable mention to first-team All-Region before joining Oklahoma State.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Catcher Keeley Johnson started 103 games at Eastern Oklahoma State and went from honorable mention to first-team All-Region before joining Oklahoma State. Oklahoma State’s official player profile records the two-year progression and transfer. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable.",
+    "sources": [
+      {
+        "url": "https://okstate.com/documents/download/2024/9/26/2024_Oklahoma_State_Softball_Fall_Guide.pdf#page=24",
+        "title": "Player Bios",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-056": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Shortstop Faith Williams hit .374 across two seasons at Tonkawa and signed with Division II Missouri Southern. She gives a recent example of a position player moving on to a four-year team.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Shortstop Faith Williams hit .374 across two seasons at Tonkawa and signed with Division II Missouri Southern. She gives a recent example of a position player moving on to a four-year team. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable.",
+    "sources": [
+      {
+        "url": "https://www.noc.edu/wp-content/uploads/2026/01/Whats-Happening-1-30.pdf#page=9",
+        "title": "What’s Happening",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.aol.com/articles/mssu-softball-adds-four-transfer-202733000.html",
+        "title": "MSSU Softball adds four transfer signings to 2027 roster - AOL",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://sports.yahoo.com/articles/southern-softball-reloads-2026-27-035900860.html",
+        "title": "Southern softball reloads for 2026-27 - Yahoo Sports",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://mssulions.com/sports/softball/roster",
+        "title": "2027 Softball Roster - Missouri Southern State University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-057": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": 5,
+      "advancement": 5,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 4.642857142857143,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "McLennan sent Trinity Allen and outfielder Mickayla Tosch to Wichita State and pitcher Landrie Harris to Creighton. Allen started 41 games in her first Wichita State season.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "McLennan sent Trinity Allen and outfielder Mickayla Tosch to Wichita State and pitcher Landrie Harris to Creighton. Allen started 41 games in her first Wichita State season. Receiving schools documented multiple Division I paths, including position players. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable.",
+    "sources": [
+      {
+        "url": "https://goshockers.com/news/2024/11/13/seven-sign-with-shocker-softball-on-signing-day.aspx?path=athletics",
+        "title": "Seven Sign with Shocker Softball on Signing Day - Wichita State Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2026/2/6/2026_Fact_Book.pdf#page=34",
+        "title": "16 TRINITY ALLEN",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://goshockers.com/sports/softball/stats",
+        "title": "2026 Softball Cumulative Statistics - Wichita State Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://gocreighton.com/news/2025/5/12/bluejay-softball-signs-standout-pitcher-landrie-harris",
+        "title": "Bluejay Softball Signs Standout Pitcher Landrie Harris - Creighton University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-058": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": 4,
+      "advancement": 5,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 4.285714285714286,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Alyssa Budisalovich started all 66 games as a sophomore, made the NJCAA World Series all-tournament team and transferred to Division I Tarleton State.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Alyssa Budisalovich started all 66 games as a sophomore, made the NJCAA World Series all-tournament team and transferred to Division I Tarleton State. Tarleton’s signing profile documents two Temple seasons and strong sophomore production. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable.",
+    "sources": [
+      {
+        "url": "https://tarletonsports.com/news/2024/7/15/njcaa-world-series-all-tournament-team-member-budisalovich-joins-texan-softball-for-2025.aspx",
+        "title": "NJCAA World Series All-Tournament Team member Budisalovich joins Texan Softball for 2025 - Tarleton State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nsudemons.com/documents/2026/3/19/sb_slu_2026_notes_vs_nsu_0320_2126-combined.pdf#page=6",
+        "title": "69b9e7f49aa0e1773791220.html",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-059": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": 4,
+      "earlyPlayingTime": 4,
+      "advancement": 5,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.7,
+    "weightedScore": 4.285714285714286,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Addison Wittram played all 64 games in her second season, hit .460 and moved on to Division I Tarleton State. Another former Cardinal earned all-region honors as a freshman before joining Northwestern State.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Addison Wittram played all 64 games in her second season, hit .460 and moved on to Division I Tarleton State. Another former Cardinal earned all-region honors as a freshman before joining Northwestern State. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable.",
+    "sources": [
+      {
+        "url": "https://tarletonsports.com/sports/softball/roster/addison-wittram/12275",
+        "title": "Addison Wittram - Softball - Tarleton State University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nsudemons.com/documents/2026/2/5/26NSU_SBNotes_1Getterman.pdf#page=17",
+        "title": "NORTHWESTERN STATE SOFTBALL // GETTERMAN CLASSIC (FEB. 6-8)",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-060": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 4,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 4,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Outfielder Alexah Reyes stole a Weatherford-record 51 bases in 2024 and left with 95 career steals. She went on to make 48 starts at Division II Oklahoma Baptist.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Outfielder Alexah Reyes stole a Weatherford-record 51 bases in 2024 and left with 95 career steals. She went on to make 48 starts at Division II Oklahoma Baptist. Two-year speed production and conference honors are documented. Broad placement coverage is still missing. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable.",
+    "sources": [
+      {
+        "url": "https://obubison.com/sports/softball/roster/alexah-reyes/9582",
+        "title": "Alexah Reyes - 2027 - Softball - Oklahoma Baptist University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://nfca.org/divnews/njcaa1/njcaa-i-all-region-announcement-2025",
+        "title": "njcaa-i-all-region-announcement-2025 | njcaa1 | divnews",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-061": {
+    "score": 5,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 5,
+      "advancement": 5,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 5,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Infielders Kate Ediger and Aspen Burgardt moved to Division II Washburn. Burgardt was the NJCAA Division II National Player of the Year as a freshman at Johnson County.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Infielders Kate Ediger and Aspen Burgardt moved to Division II Washburn. Burgardt was the NJCAA Division II National Player of the Year as a freshman at Johnson County. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable.",
+    "sources": [
+      {
+        "url": "https://wusports.com/news/2024/5/20/softball-ichabod-softball-adds-junior-college-infielder.aspx",
+        "title": "Ichabod softball adds junior college infielder - Washburn University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://wusports.com/news/2024/11/13/softball-washburn-softball-announces-10-signees-for-the-2025-26-academic-year.aspx",
+        "title": "Washburn softball announces 10 signees for the 2025-26 academic year - Washburn University Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://wusports.com/sports/softball/roster/kate-ediger/9233",
+        "title": "Kate Ediger - 2026 - Softball - Washburn University Athletics",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
+  "school-062": {
+    "score": 4,
+    "confidence": "moderate",
+    "components": {
+      "improvement": null,
+      "earlyPlayingTime": 4,
+      "advancement": 5,
+      "coaching": null,
+      "rosterComposition": null,
+      "resources": null
+    },
+    "componentWeights": {
+      "improvement": 0.25,
+      "earlyPlayingTime": 0.25,
+      "advancement": 0.2,
+      "coaching": 0.15,
+      "rosterComposition": 0.1,
+      "resources": 0.05
+    },
+    "weightCoverage": 0.45,
+    "weightedScore": 4.444444444444445,
+    "asOf": "2026-12-08",
+    "provisional": true,
+    "summary": "Infielder Kennedy Borud earned NJCAA All-America honors at Iowa Western, then moved on to Division I Florida Gulf Coast. That gives a documented path for an infielder.",
+    "reviewedSeasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "rationale": "Infielder Kennedy Borud earned NJCAA All-America honors at Iowa Western, then moved on to Division I Florida Gulf Coast. That gives a documented path for an infielder. Score uses normalized weights for the documented indicators.",
+    "missing": "Missing component evidence: individual improvement, coaching continuity and development approach, roster composition and transfer reliance, development facilities and resources. Individual player cases are available where cited. A full cohort of four-year destinations and placement rates is unavailable.",
+    "sources": [
+      {
+        "url": "https://fgcuathletics.com/news/2026/8/12/softball-earns-no-40-transfer-portal-class-ranking-from-d1softball.aspx?path=softball",
+        "title": "Softball earns No. 40 transfer portal class ranking from D1Softball - FGCU Athletics",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://eaglesportsreport.com/2026/07/22/fgcu-softball-signs-record-setting-iowa-western-slugger-kennedy-borud/",
+        "title": "FGCU softball signs record-setting Iowa Western slugger Kennedy Borud – The Eagle Sports Report",
+        "accessed": "2026-12-08"
+      }
+    ]
+  }
+}
