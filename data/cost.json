@@ -1,1 +1,10 @@
-{}
+{
+  "school-001": {
+    "score": 3,
+    "confidence": "moderate",
+    "annualCost": 34590,
+    "academicYear": "2026–27",
+    "summary": "Oklahoma resident cost, before scholarships.",
+    "asOf": "2026-12-08"
+  }
+}
