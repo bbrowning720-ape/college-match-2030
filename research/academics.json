@@ -87,5 +87,81 @@
     ],
     "rationale": "Pre-health veterinary advising, pre-admission coursework planning guide, Pre-Veterinary Society, guidance on shadowing and animal experience. No verified institutional hands-on animal program in evidence reviewed.",
     "missing": "Individual admission outcomes and future program availability not assessed."
+  },
+  "school-006": {
+    "score": 5,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://vbms.unl.edu/major/pre-veterinary-medicine/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://catalog.unl.edu/undergraduate/agricultural-sciences-natural-resources/pre-veterinary-medicine/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Dedicated non-degree pre-vet track, individual advising, campus animal experience and specialized veterinary coursework. Catalog anticipates 2–3 years for prerequisite preparation; no guaranteed DVM admission.",
+    "missing": "Future program availability and individual admission outcomes not assessed."
+  },
+  "school-007": {
+    "score": 5,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://vetmed.iastate.edu/future-dvm-students/prospective-student-information/preparing-for-vet-school/college-student-information/pre-vet-checklist/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.ans.iastate.edu/undergraduate-programs",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.ans.iastate.edu/farms",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Dedicated prerequisite checklist dated 2026-01-15; animal and dairy science pre-vet specialization; 450 acres of teaching farms, 41,000-square-foot animal learning center, internships up to 6 credits. Strong documented experiential access.",
+    "missing": "Future program availability and individual admission outcomes not assessed."
+  },
+  "school-008": {
+    "score": 4,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.ttu.edu/programs/bachelors/pre-vet/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.depts.ttu.edu/afs/ugrad_prog/animal_science/pvet.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "120-credit animal science BS science concentration with explicit prerequisite mapping to TTU and TAMU. Hands-on animal and faculty experience documented; dedicated pre-vet advising not established by these sources. TTU DVM presently restricted to Texas and New Mexico residents; undergraduate study does not guarantee eligibility.",
+    "missing": "Future program availability and individual admission outcomes not assessed."
+  },
+  "school-010": {
+    "score": 3,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://prehealth.web.baylor.edu/advising/programs/pre-veterinary-medicine",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://admissions.web.baylor.edu/degrees/pre-veterinary-medicine",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://prehealth.web.baylor.edu/advising",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Preprofessional track alongside a separate major; biology, chemistry, physics prerequisites, professional advising, research and student organizations. Animal-specific experiential program not established; level 3 rather than 4.",
+    "missing": "Future program availability and individual admission outcomes not assessed."
   }
 }
