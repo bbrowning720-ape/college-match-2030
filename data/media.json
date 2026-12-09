@@ -131,7 +131,11 @@
       "verification": "Commons file description and license reviewed; linked JPEG opened and visually inspected."
     },
     "field": {
-      "search": "University of Nebraska–Lincoln Lincoln, NE Bowlin Stadium"
+      "search": "University of Nebraska–Lincoln Lincoln, NE Bowlin Stadium",
+      "page": "https://huskers.com/facilities/bowlin-stadium",
+      "status": "official-source-only",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "No reuse grant confirmed; source link only."
     },
     "logo": {
       "search": "University of Nebraska–Lincoln official athletics logo"
@@ -152,7 +156,11 @@
       "verification": "Commons file description and license reviewed; linked JPEG opened and visually inspected."
     },
     "field": {
-      "search": "Iowa State University Ames, IA Cyclone Sports Complex"
+      "search": "Iowa State University Ames, IA Cyclone Sports Complex",
+      "page": "https://cyclones.com/facilities/cyclone-sports-complex-track-soccer-softball-/7",
+      "status": "official-source-only",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "No reuse grant confirmed; source link only."
     },
     "logo": {
       "search": "Iowa State University official athletics logo"
@@ -160,10 +168,24 @@
   },
   "school-008": {
     "campus": {
-      "search": "Texas Tech University Lubbock, TX Memorial Circle campus"
+      "search": "Texas Tech University Lubbock, TX Memorial Circle campus",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Texas_Tech_University_April_2022_16_%28Administration%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Texas_Tech_University_April_2022_16_(Administration).jpg",
+      "alt": "Texas Tech Administration Building, Lubbock",
+      "author": "Michael Barera",
+      "licenseName": "CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Michael Barera · CC BY-SA 4.0 · cropped to fit",
+      "verified": "2026-12-08",
+      "status": "verified-image",
+      "verification": "Commons file description and license reviewed; original JPEG opened and visually inspected."
     },
     "field": {
-      "search": "Texas Tech University Lubbock, TX Rocky Johnson Field"
+      "search": "Texas Tech University Lubbock, TX Rocky Johnson Field",
+      "page": "https://texastech.com/sports/2016/6/8/facilities-fac-softball-html",
+      "status": "official-source-only",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "No reuse grant confirmed; source link only."
     },
     "logo": {
       "search": "Texas Tech University official athletics logo"
@@ -196,10 +218,24 @@
   },
   "school-010": {
     "campus": {
-      "search": "Baylor University Waco, TX Pat Neff Hall"
+      "search": "Baylor University Waco, TX Pat Neff Hall",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/PatNeffHall_Baylor_Waco_Texas.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:PatNeffHall_Baylor_Waco_Texas.jpg",
+      "alt": "Pat Neff Hall, Baylor University, Waco",
+      "author": "HuecoBear",
+      "licenseName": "CC0 1.0",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "HuecoBear · CC0 1.0 · cropped to fit",
+      "verified": "2026-12-08",
+      "status": "verified-image",
+      "verification": "Commons file description and license reviewed; original JPEG opened and visually inspected."
     },
     "field": {
-      "search": "Baylor University Waco, TX Getterman Stadium"
+      "search": "Baylor University Waco, TX Getterman Stadium",
+      "page": "https://baylorbears.com/facilities/getterman-stadium/77",
+      "status": "official-source-only",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "No reuse grant confirmed; source link only."
     },
     "logo": {
       "search": "Baylor University official athletics logo"
