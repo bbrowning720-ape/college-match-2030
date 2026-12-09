@@ -410,5 +410,267 @@
     ],
     "rationale": "Animal science pre-veterinary concentration includes common prerequisites and hands-on animal experience; minor available for other majors; society offers networking and industry trips. Specialized veterinary advising depth not established.",
     "missing": "Future admissions and individual outcomes not assessed."
+  },
+  "school-015": {
+    "score": 2,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://utulsa.edu/programs/pre-med/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Pre-health program explicitly includes veterinary careers; dedicated vet prerequisite map and animal experience not verified.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-024": {
+    "score": 3,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.uta.edu/academics/schools-colleges/science/degree-programs/health-professions/additional-pre-health-studies",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.uta.edu/academics/schools-colleges/science/degree-programs/health-professions/advising",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Texas veterinary prerequisite guidance and student society; health professions office supports veterinary applicants.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-026": {
+    "score": 4,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://acu.edu/academics/undergraduate/bachelor-of-science-in-animal-science/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "128-credit BS, pre-veterinary medicine and health track, Rhoden Field Lab 400 acres located 10 miles from campus; specialized advising not established.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-028": {
+    "score": 3,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.unomaha.edu/college-of-arts-and-sciences/academic-advising-center/advising-resources/pre-health-programs/pre-veterinary-medicine-program.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Dedicated pre-vet prerequisite guide. Nebraska resident cooperative DVM program is not automatically available to Oklahoma students; some admissions details may be stale.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-030": {
+    "score": 3,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://uapb.edu/academics/SAFHS/department-of-agriculture/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Animal science option explicitly prepares for vet school; extra prerequisites tailored to target school; specific advising and undergraduate practical access remain to verify.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-031": {
+    "score": 2,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.uco.edu/cms/academics/biology/health-professions",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://ucore.uco.edu/p.a.w./home/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Pre-health advisor and OSU veterinary link; pre-vet club describes volunteer goals. Current full prerequisite map not verified.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-032": {
+    "score": 3,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.mssu.edu/academics/education/biology/biology-faculty.php",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.mssu.edu/news/2026/09/willcoxon-scholars.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Faculty explicitly advise pre-veterinary medicine; documented senior in biomedical sciences/pre-vet doing snake anatomy research. Full prerequisite map outstanding.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-033": {
+    "score": 3,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.pittstate.edu/admission/degree-maps.html",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://psuapps-lb.pittstate.edu/StudentInformationSystem/schedule/coursedisplay?TERM=26WF&coursegrouping=BIOL",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Official degree maps list biology pre-veterinary; fall 2026 schedule lists BIOL 402 pre-vet internship (1–3 credits). Full prerequisite map and current advising details outstanding.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-035": {
+    "score": 4,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.saumag.edu/academics/program/agricultural-science-pre-veterinary-option/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "127-hour program; 22 biology, 20 chemistry, 8 physics hours in detailed requirements; livestock lab or internship elective options; agriculture faculty assist students. Specialized adviser not confirmed.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-036": {
+    "score": 4,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.atu.edu/business/agriculture/degrees/pre-vet.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Prerequisite-focused concentration; practical vaccination experience described; admissions offers reported from LSU, OSU, TAMU, Missouri, Mississippi State and Tuskegee; dedicated adviser not established.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-037": {
+    "score": 2,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.oc.edu/academics/pathways",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Institution explicitly identifies veterinary pathway and faculty support; detailed prerequisite map, specialized advising and animal placements not verified.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-038": {
+    "score": 2,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.okbu.edu/programs/biology",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Biology degree and faculty academic/career advising; veterinary careers listed. Dedicated veterinary advising or prerequisite map not demonstrated.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-039": {
+    "score": 3,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://academics.nsuok.edu/prehealth/Prerequisites.aspx",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Lists OSU DVM prerequisites including genetics, microbiology, biochemistry, organic chemistry, physics and animal nutrition; advising available; animal experience not established.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-040": {
+    "score": 4,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.nwmissouri.edu/ACADEMICS/undergraduate/majors/animal-science.htm",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://nwmissouri.edu/media/news/2026/08/top-animal-science-careers-for-northwest-missouri-state-graduates.htm",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Pre-vet specialization, farm tasks including vaccinations and pregnancy checks; 29,000-square-foot learning center; reported graduates accepted at KSU and Missouri; specialist advising not verified.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-041": {
+    "score": 3,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.wtamu.edu/academics/advising/pre-professional-specializations/pre-veterinary-medicine.html",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.wtamu.edu/academics/college-agriculture-natural-sciences/department-agricultural-sciences/programs/undergraduate/preveterinary-medicine-program.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Named pre-vet specialization advisers and explicit TAMU course mapping; VERO center linked but undergraduate experiential access not verified in reviewed evidence.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-042": {
+    "score": 3,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.fhsu.edu/agriculture/academic-programs/pre-veterinary-medicine/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.fhsu.edu/pre-professional-programs/overview/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Explicit prerequisite sequence and program adviser; hands-on experience mentioned without specific placements or facilities established.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-043": {
+    "score": 3,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.emporia.edu/academics-majors/pre-professional-programs/pre-veterinary/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "70 hours of KSU-equivalent coursework; biology faculty research opportunities; specialized advising and animal placements not established.",
+    "missing": "Individual admissions and future program availability not assessed."
+  },
+  "school-044": {
+    "score": 2,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.washburn.edu/academics/college-schools/arts-sciences/biology/pre-professional.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Adviser directs pre-vet students toward appropriate courses; biology/chemistry require at least one semester of research; detailed veterinary prerequisite mapping not established.",
+    "missing": "Individual admissions and future program availability not assessed."
   }
 }
