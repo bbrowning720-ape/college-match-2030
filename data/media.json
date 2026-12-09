@@ -1058,24 +1058,74 @@
   },
   "school-027": {
     "campus": {
-      "search": "Texas State University San Marcos, TX campus buildings"
+      "search": "Texas State University San Marcos, TX campus buildings",
+      "url": "https://sanantonio.culturemap.com/media-library/texas-state-university-san-marcos.jpg?coordinates=0%2C0%2C0%2C0&height=1200&id=31478534&width=1200",
+      "page": "https://sanantonio.culturemap.com/news/city-life/04-04-22-this-san-antonio-neighbor-makes-the-grade-as-one-of-best-us-college-towns/",
+      "alt": "Texas State University San Marcos Courtyard",
+      "source": "CultureMap San Antonio",
+      "credit": "Image source: CultureMap San Antonio · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Texas State University San Marcos, TX softball field stadium"
+      "search": "Texas State University San Marcos, TX softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Ftxstate.sidearmsports.com%2Fimages%2F2025%2F6%2F16%2F_MG_7921.JPG",
+      "page": "https://txst.com/facilities/bobcat-softball-stadium/6",
+      "alt": "Texas State Bobcat Softball Stadium Press Box",
+      "source": "Texas State Athletics",
+      "credit": "Image source: Texas State Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Texas State University official athletics logo"
+      "search": "Texas State University official athletics logo",
+      "url": "https://content.sportslogos.net/logos/34/847/full/7046_texas_state_bobcats-alternate-2013.png",
+      "page": "https://www.sportslogos.net/logos/view/84770462013/Texas_State_Bobcats/2008/Alternate_Logo",
+      "alt": "Texas State Bobcats Secondary Logo",
+      "source": "SportsLogos.net",
+      "credit": "Image source: SportsLogos.net · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-028": {
     "campus": {
-      "search": "University of Nebraska Omaha Omaha, NE campus buildings"
+      "search": "University of Nebraska Omaha Omaha, NE campus buildings",
+      "url": "https://www.unomaha.edu/strategic-planning/_files/images/campus1.jpg",
+      "page": "https://www.unomaha.edu/strategic-planning/mission-and-values.php",
+      "alt": "University of Nebraska Omaha Campus Building",
+      "source": "University of Nebraska Omaha",
+      "credit": "Image source: University of Nebraska Omaha · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
       "search": "University of Nebraska Omaha Omaha, NE softball field stadium"
     },
     "logo": {
-      "search": "University of Nebraska Omaha official athletics logo"
+      "search": "University of Nebraska Omaha official athletics logo",
+      "url": "https://campuswardrobe.com/cdn/shop/collections/552-uno-mavericks.jpg?v=1665169613",
+      "page": "https://campuswardrobe.com/collections/university-of-nebraska-omaha",
+      "alt": "UNO Mavericks Bull Logo",
+      "source": "Campus Wardrobe",
+      "credit": "Image source: Campus Wardrobe · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-029": {
@@ -1083,65 +1133,225 @@
       "search": "University of Tennessee at Martin Martin, TN campus buildings"
     },
     "field": {
-      "search": "University of Tennessee at Martin Martin, TN softball field stadium"
+      "search": "University of Tennessee at Martin Martin, TN softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Futm.sidearmsports.com%2Fimages%2F2018%2F6%2F1%2FBettyeGilesField_1.jpg",
+      "page": "https://utmsports.com/facilities/bettye-giles-softball-field/7",
+      "alt": "Skyhawk Softball Outfield Wall",
+      "source": "UT Martin Athletics",
+      "credit": "Image source: UT Martin Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "University of Tennessee at Martin official athletics logo"
+      "search": "University of Tennessee at Martin official athletics logo",
+      "url": "https://a.espncdn.com/combiner/i?img=%2Fi%2Fteamlogos%2Fncaa%2F500%2F2630.png",
+      "page": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/2630/ut-martin-skyhawks",
+      "alt": "UT Martin Skyhawks Logo",
+      "source": "ESPN",
+      "credit": "Image source: ESPN · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-030": {
     "campus": {
-      "search": "University of Arkansas at Pine Bluff Pine Bluff, AR campus buildings"
+      "search": "University of Arkansas at Pine Bluff Pine Bluff, AR campus buildings",
+      "url": "https://static.wixstatic.com/media/3006fa_50fe50fa718440fb8583c3ca28da9724~mv2.jpg/v1/fill/w_640%2Ch_400%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/3006fa_50fe50fa718440fb8583c3ca28da9724~mv2.jpg",
+      "page": "https://www.explorepinebluff.com/uapb-tower",
+      "alt": "W.E. O’Bryant Bell Tower at UAPB",
+      "source": "Explore Pine Bluff",
+      "credit": "Image source: Explore Pine Bluff · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
       "search": "University of Arkansas at Pine Bluff Pine Bluff, AR softball field stadium"
     },
     "logo": {
-      "search": "University of Arkansas at Pine Bluff official athletics logo"
+      "search": "University of Arkansas at Pine Bluff official athletics logo",
+      "url": "https://b.fssta.com/uploads/application/college/team-logos/Arkansas-PineBluff.png",
+      "page": "https://www.foxsports.com/soccer/arkansas-pine-bluff-golden-lady-lions-women-team-schedule",
+      "alt": "Arkansas-Pine Bluff Golden Lady Lions Logo",
+      "source": "FOX Sports",
+      "credit": "Image source: FOX Sports · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-031": {
     "campus": {
-      "search": "University of Central Oklahoma Edmond, OK campus buildings"
+      "search": "University of Central Oklahoma Edmond, OK campus buildings",
+      "url": "https://www3.uco.edu/CentralitiesArchive/Home/ShowImage/?name=20251110-3b-55-7d-c9-7de677dbef39a339c962eff8.jpeg",
+      "page": "https://www3.uco.edu/CentralitiesArchive/Home/View/21783",
+      "alt": "UCO Central Building in Autumn",
+      "source": "University of Central Oklahoma",
+      "credit": "Image source: University of Central Oklahoma · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "University of Central Oklahoma Edmond, OK softball field stadium"
+      "search": "University of Central Oklahoma Edmond, OK softball field stadium",
+      "url": "https://www.timberlakeconstruction.com/images/projects/113/uco-sb-4717-010_resized-w2400h0.jpg",
+      "page": "https://www.timberlakeconstruction.com/projects/uco-softball-complex",
+      "alt": "UCO Softball Complex Remodel",
+      "source": "Timberlake Construction",
+      "credit": "Image source: Timberlake Construction · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "University of Central Oklahoma official athletics logo"
+      "search": "University of Central Oklahoma official athletics logo",
+      "url": "https://products.advanced-online.com/CEO/Large/6-25-MP9801A.jpg",
+      "page": "https://bronchosportsgear.merchorders.com/central_oklahoma_bronchos__decals_slash_magnets_and_auto",
+      "alt": "University of Central Oklahoma Bronchos Logo",
+      "source": "Central Oklahoma Bronchos Team Store",
+      "credit": "Image source: Central Oklahoma Bronchos Team Store · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-032": {
     "campus": {
-      "search": "Missouri Southern State University Joplin, MO campus buildings"
+      "search": "Missouri Southern State University Joplin, MO campus buildings",
+      "url": "https://www.mssu.edu/student-affairs/_files/reynolds-hall.jpg",
+      "page": "https://www.mssu.edu/student-affairs/campus.php",
+      "alt": "Reynolds Hall at MSSU",
+      "source": "Missouri Southern State University",
+      "credit": "Image source: Missouri Southern State University · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Missouri Southern State University Joplin, MO softball field stadium"
+      "search": "Missouri Southern State University Joplin, MO softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fmssu.sidearmsports.com%2Fimages%2F2020%2F6%2F3%2F49758201558_6923a128f2_o.jpg",
+      "page": "https://mssulions.com/facilities/pat-lipira-softball-complex/12",
+      "alt": "Pat Lipira Softball Complex",
+      "source": "Missouri Southern State University Athletics",
+      "credit": "Image source: Missouri Southern State University Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Missouri Southern State University official athletics logo"
+      "search": "Missouri Southern State University official athletics logo",
+      "url": "https://www.mssu.edu/university-relations-marketing/files/Lion-left-facing.png",
+      "page": "https://www.mssu.edu/university-relations-marketing/resources.php",
+      "alt": "MSSU Lion Head Logo",
+      "source": "Missouri Southern State University",
+      "credit": "Image source: Missouri Southern State University · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-033": {
     "campus": {
-      "search": "Pittsburg State University Pittsburg, KS campus buildings"
+      "search": "Pittsburg State University Pittsburg, KS campus buildings",
+      "url": "https://www.pittstate.edu/admission/_files/images/russ-hall-exterior-spring-cherry-blossom-tree-pillars-oval-992x661.jpg",
+      "page": "https://www.pittstate.edu/admission/landing/study-at-pitt-state.html",
+      "alt": "Russ Hall in Spring Bloom",
+      "source": "Pittsburg State University",
+      "credit": "Image source: Pittsburg State University · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Pittsburg State University Pittsburg, KS softball field stadium"
+      "search": "Pittsburg State University Pittsburg, KS softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fpittstate.sidearmsports.com%2Fimages%2F2015%2F9%2F10%2FDSC_3625.jpg",
+      "page": "https://pittstategorillas.com/facilities/gene-bicknell-sports-complex/99",
+      "alt": "Gene Bicknell Sports Complex at Dusk",
+      "source": "Pittsburg State University Athletics",
+      "credit": "Image source: Pittsburg State University Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Pittsburg State University official athletics logo"
+      "search": "Pittsburg State University official athletics logo",
+      "url": "https://cdn.usteamcolors.com/images/ncaa/division-2/pittsburg-state-gorillas-logo.png",
+      "page": "https://usteamcolors.com/pittsburg-state-university-colors/",
+      "alt": "Pittsburg State Gorillas Logo",
+      "source": "U.S. Team Colors",
+      "credit": "Image source: U.S. Team Colors · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-034": {
     "campus": {
-      "search": "Rogers State University Claremore, OK campus buildings"
+      "search": "Rogers State University Claremore, OK campus buildings",
+      "url": "https://my.rsu.edu/ICS/icsfs/Preparatory_Hall_-_drone_from_the_southeast.jpg?target=15898d0f-d3d2-4aed-a036-6d83cabbbe1c",
+      "page": "https://my.rsu.edu/",
+      "alt": "Preparatory Hall at Rogers State University",
+      "source": "Rogers State University",
+      "credit": "Image source: Rogers State University · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "field": {
-      "search": "Rogers State University Claremore, OK softball field stadium"
+      "search": "Rogers State University Claremore, OK softball field stadium",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Frsu.sidearmsports.com%2Fimages%2F2018%2F10%2F21%2FSoftballField2013_braun-065.jpg",
+      "page": "https://rsuhillcats.com/facilities/rcb-bank-sports-complex-softball/14",
+      "alt": "Rogers State University Hillcat Softball Field",
+      "source": "Rogers State University Athletics",
+      "credit": "Image source: Rogers State University Athletics · rights retained by respective owner",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     },
     "logo": {
-      "search": "Rogers State University official athletics logo"
+      "search": "Rogers State University official athletics logo",
+      "url": "https://cdn.usteamcolors.com/images/ncaa/division-2/rogers-state-hillcats-logo.png",
+      "page": "https://usteamcolors.com/rogers-state-university-colors/",
+      "alt": "Rogers State Hillcats Logo",
+      "source": "U.S. Team Colors",
+      "credit": "Image source: U.S. Team Colors · trademark rights reserved",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
+      "verification": "Image search displayed the image with matching source context."
     }
   },
   "school-035": {
