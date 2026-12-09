@@ -1,0 +1,684 @@
+{
+  "school-001": {
+    "campus": {
+      "search": "Oklahoma State University Stillwater, OK Edmon Low Library"
+    },
+    "field": {
+      "search": "Oklahoma State University Stillwater, OK Cowgirl Stadium"
+    },
+    "logo": {
+      "search": "Oklahoma State University official athletics logo"
+    }
+  },
+  "school-002": {
+    "campus": {
+      "search": "University of Arkansas Fayetteville, AR Old Main"
+    },
+    "field": {
+      "search": "University of Arkansas Fayetteville, AR Bogle Park"
+    },
+    "logo": {
+      "search": "University of Arkansas official athletics logo"
+    }
+  },
+  "school-003": {
+    "campus": {
+      "search": "University of Missouri Columbia, MO Jesse Hall and the Columns"
+    },
+    "field": {
+      "search": "University of Missouri Columbia, MO Mizzou Softball Stadium"
+    },
+    "logo": {
+      "search": "University of Missouri official athletics logo"
+    }
+  },
+  "school-004": {
+    "campus": {
+      "search": "University of Oklahoma Norman, OK South Oval"
+    },
+    "field": {
+      "search": "University of Oklahoma Norman, OK Love's Field"
+    },
+    "logo": {
+      "search": "University of Oklahoma official athletics logo"
+    }
+  },
+  "school-005": {
+    "campus": {
+      "search": "University of Kansas Lawrence, KS Mount Oread campus"
+    },
+    "field": {
+      "search": "University of Kansas Lawrence, KS Arrocha Ballpark"
+    },
+    "logo": {
+      "search": "University of Kansas official athletics logo"
+    }
+  },
+  "school-006": {
+    "campus": {
+      "search": "University of Nebraska–Lincoln Lincoln, NE Lincoln city campus"
+    },
+    "field": {
+      "search": "University of Nebraska–Lincoln Lincoln, NE Bowlin Stadium"
+    },
+    "logo": {
+      "search": "University of Nebraska–Lincoln official athletics logo"
+    }
+  },
+  "school-007": {
+    "campus": {
+      "search": "Iowa State University Ames, IA Central Campus"
+    },
+    "field": {
+      "search": "Iowa State University Ames, IA Cyclone Sports Complex"
+    },
+    "logo": {
+      "search": "Iowa State University official athletics logo"
+    }
+  },
+  "school-008": {
+    "campus": {
+      "search": "Texas Tech University Lubbock, TX Memorial Circle campus"
+    },
+    "field": {
+      "search": "Texas Tech University Lubbock, TX Rocky Johnson Field"
+    },
+    "logo": {
+      "search": "Texas Tech University official athletics logo"
+    }
+  },
+  "school-009": {
+    "campus": {
+      "search": "Texas A&M University College Station, TX Academic Plaza"
+    },
+    "field": {
+      "search": "Texas A&M University College Station, TX Davis Diamond"
+    },
+    "logo": {
+      "search": "Texas A&M University official athletics logo"
+    }
+  },
+  "school-010": {
+    "campus": {
+      "search": "Baylor University Waco, TX Pat Neff Hall"
+    },
+    "field": {
+      "search": "Baylor University Waco, TX Getterman Stadium"
+    },
+    "logo": {
+      "search": "Baylor University official athletics logo"
+    }
+  },
+  "school-011": {
+    "campus": {
+      "search": "University of Houston Houston, TX University of Houston campus"
+    },
+    "field": {
+      "search": "University of Houston Houston, TX Cougar Softball Stadium"
+    },
+    "logo": {
+      "search": "University of Houston official athletics logo"
+    }
+  },
+  "school-012": {
+    "campus": {
+      "search": "University of Texas at Austin Austin, TX UT Tower"
+    },
+    "field": {
+      "search": "University of Texas at Austin Austin, TX Red and Charline McCombs Field"
+    },
+    "logo": {
+      "search": "University of Texas at Austin official athletics logo"
+    }
+  },
+  "school-013": {
+    "campus": {
+      "search": "Missouri State University Springfield, MO campus buildings"
+    },
+    "field": {
+      "search": "Missouri State University Springfield, MO softball field stadium"
+    },
+    "logo": {
+      "search": "Missouri State University official athletics logo"
+    }
+  },
+  "school-014": {
+    "campus": {
+      "search": "Wichita State University Wichita, KS Wichita State campus"
+    },
+    "field": {
+      "search": "Wichita State University Wichita, KS Wilkins Stadium"
+    },
+    "logo": {
+      "search": "Wichita State University official athletics logo"
+    }
+  },
+  "school-015": {
+    "campus": {
+      "search": "University of Tulsa Tulsa, OK University of Tulsa campus"
+    },
+    "field": {
+      "search": "University of Tulsa Tulsa, OK Collins Family Softball Complex"
+    },
+    "logo": {
+      "search": "University of Tulsa official athletics logo"
+    }
+  },
+  "school-016": {
+    "campus": {
+      "search": "University of Central Arkansas Conway, AR campus buildings"
+    },
+    "field": {
+      "search": "University of Central Arkansas Conway, AR softball field stadium"
+    },
+    "logo": {
+      "search": "University of Central Arkansas official athletics logo"
+    }
+  },
+  "school-017": {
+    "campus": {
+      "search": "University of North Texas Denton, TX campus buildings"
+    },
+    "field": {
+      "search": "University of North Texas Denton, TX softball field stadium"
+    },
+    "logo": {
+      "search": "University of North Texas official athletics logo"
+    }
+  },
+  "school-018": {
+    "campus": {
+      "search": "Tarleton State University Stephenville, TX campus buildings"
+    },
+    "field": {
+      "search": "Tarleton State University Stephenville, TX softball field stadium"
+    },
+    "logo": {
+      "search": "Tarleton State University official athletics logo"
+    }
+  },
+  "school-019": {
+    "campus": {
+      "search": "Sam Houston State University Huntsville, TX campus buildings"
+    },
+    "field": {
+      "search": "Sam Houston State University Huntsville, TX softball field stadium"
+    },
+    "logo": {
+      "search": "Sam Houston State University official athletics logo"
+    }
+  },
+  "school-020": {
+    "campus": {
+      "search": "Stephen F. Austin State University Nacogdoches, TX campus buildings"
+    },
+    "field": {
+      "search": "Stephen F. Austin State University Nacogdoches, TX softball field stadium"
+    },
+    "logo": {
+      "search": "Stephen F. Austin State University official athletics logo"
+    }
+  },
+  "school-021": {
+    "campus": {
+      "search": "Southeast Missouri State University Cape Girardeau, MO campus buildings"
+    },
+    "field": {
+      "search": "Southeast Missouri State University Cape Girardeau, MO softball field stadium"
+    },
+    "logo": {
+      "search": "Southeast Missouri State University official athletics logo"
+    }
+  },
+  "school-022": {
+    "campus": {
+      "search": "Southern Illinois University Carbondale Carbondale, IL campus buildings"
+    },
+    "field": {
+      "search": "Southern Illinois University Carbondale Carbondale, IL softball field stadium"
+    },
+    "logo": {
+      "search": "Southern Illinois University Carbondale official athletics logo"
+    }
+  },
+  "school-023": {
+    "campus": {
+      "search": "Murray State University Murray, KY campus buildings"
+    },
+    "field": {
+      "search": "Murray State University Murray, KY softball field stadium"
+    },
+    "logo": {
+      "search": "Murray State University official athletics logo"
+    }
+  },
+  "school-024": {
+    "campus": {
+      "search": "University of Texas at Arlington Arlington, TX campus buildings"
+    },
+    "field": {
+      "search": "University of Texas at Arlington Arlington, TX softball field stadium"
+    },
+    "logo": {
+      "search": "University of Texas at Arlington official athletics logo"
+    }
+  },
+  "school-025": {
+    "campus": {
+      "search": "Louisiana Tech University Ruston, LA campus buildings"
+    },
+    "field": {
+      "search": "Louisiana Tech University Ruston, LA softball field stadium"
+    },
+    "logo": {
+      "search": "Louisiana Tech University official athletics logo"
+    }
+  },
+  "school-026": {
+    "campus": {
+      "search": "Abilene Christian University Abilene, TX campus buildings"
+    },
+    "field": {
+      "search": "Abilene Christian University Abilene, TX softball field stadium"
+    },
+    "logo": {
+      "search": "Abilene Christian University official athletics logo"
+    }
+  },
+  "school-027": {
+    "campus": {
+      "search": "Texas State University San Marcos, TX campus buildings"
+    },
+    "field": {
+      "search": "Texas State University San Marcos, TX softball field stadium"
+    },
+    "logo": {
+      "search": "Texas State University official athletics logo"
+    }
+  },
+  "school-028": {
+    "campus": {
+      "search": "University of Nebraska Omaha Omaha, NE campus buildings"
+    },
+    "field": {
+      "search": "University of Nebraska Omaha Omaha, NE softball field stadium"
+    },
+    "logo": {
+      "search": "University of Nebraska Omaha official athletics logo"
+    }
+  },
+  "school-029": {
+    "campus": {
+      "search": "University of Tennessee at Martin Martin, TN campus buildings"
+    },
+    "field": {
+      "search": "University of Tennessee at Martin Martin, TN softball field stadium"
+    },
+    "logo": {
+      "search": "University of Tennessee at Martin official athletics logo"
+    }
+  },
+  "school-030": {
+    "campus": {
+      "search": "University of Arkansas at Pine Bluff Pine Bluff, AR campus buildings"
+    },
+    "field": {
+      "search": "University of Arkansas at Pine Bluff Pine Bluff, AR softball field stadium"
+    },
+    "logo": {
+      "search": "University of Arkansas at Pine Bluff official athletics logo"
+    }
+  },
+  "school-031": {
+    "campus": {
+      "search": "University of Central Oklahoma Edmond, OK campus buildings"
+    },
+    "field": {
+      "search": "University of Central Oklahoma Edmond, OK softball field stadium"
+    },
+    "logo": {
+      "search": "University of Central Oklahoma official athletics logo"
+    }
+  },
+  "school-032": {
+    "campus": {
+      "search": "Missouri Southern State University Joplin, MO campus buildings"
+    },
+    "field": {
+      "search": "Missouri Southern State University Joplin, MO softball field stadium"
+    },
+    "logo": {
+      "search": "Missouri Southern State University official athletics logo"
+    }
+  },
+  "school-033": {
+    "campus": {
+      "search": "Pittsburg State University Pittsburg, KS campus buildings"
+    },
+    "field": {
+      "search": "Pittsburg State University Pittsburg, KS softball field stadium"
+    },
+    "logo": {
+      "search": "Pittsburg State University official athletics logo"
+    }
+  },
+  "school-034": {
+    "campus": {
+      "search": "Rogers State University Claremore, OK campus buildings"
+    },
+    "field": {
+      "search": "Rogers State University Claremore, OK softball field stadium"
+    },
+    "logo": {
+      "search": "Rogers State University official athletics logo"
+    }
+  },
+  "school-035": {
+    "campus": {
+      "search": "Southern Arkansas University Magnolia, AR campus buildings"
+    },
+    "field": {
+      "search": "Southern Arkansas University Magnolia, AR softball field stadium"
+    },
+    "logo": {
+      "search": "Southern Arkansas University official athletics logo"
+    }
+  },
+  "school-036": {
+    "campus": {
+      "search": "Arkansas Tech University Russellville, AR campus buildings"
+    },
+    "field": {
+      "search": "Arkansas Tech University Russellville, AR softball field stadium"
+    },
+    "logo": {
+      "search": "Arkansas Tech University official athletics logo"
+    }
+  },
+  "school-037": {
+    "campus": {
+      "search": "Oklahoma Christian University Edmond, OK campus buildings"
+    },
+    "field": {
+      "search": "Oklahoma Christian University Edmond, OK softball field stadium"
+    },
+    "logo": {
+      "search": "Oklahoma Christian University official athletics logo"
+    }
+  },
+  "school-038": {
+    "campus": {
+      "search": "Oklahoma Baptist University Shawnee, OK campus buildings"
+    },
+    "field": {
+      "search": "Oklahoma Baptist University Shawnee, OK softball field stadium"
+    },
+    "logo": {
+      "search": "Oklahoma Baptist University official athletics logo"
+    }
+  },
+  "school-039": {
+    "campus": {
+      "search": "Northeastern State University Tahlequah, OK campus buildings"
+    },
+    "field": {
+      "search": "Northeastern State University Tahlequah, OK softball field stadium"
+    },
+    "logo": {
+      "search": "Northeastern State University official athletics logo"
+    }
+  },
+  "school-040": {
+    "campus": {
+      "search": "Northwest Missouri State University Maryville, MO campus buildings"
+    },
+    "field": {
+      "search": "Northwest Missouri State University Maryville, MO softball field stadium"
+    },
+    "logo": {
+      "search": "Northwest Missouri State University official athletics logo"
+    }
+  },
+  "school-041": {
+    "campus": {
+      "search": "West Texas A&M University Canyon, TX campus buildings"
+    },
+    "field": {
+      "search": "West Texas A&M University Canyon, TX softball field stadium"
+    },
+    "logo": {
+      "search": "West Texas A&M University official athletics logo"
+    }
+  },
+  "school-042": {
+    "campus": {
+      "search": "Fort Hays State University Hays, KS campus buildings"
+    },
+    "field": {
+      "search": "Fort Hays State University Hays, KS softball field stadium"
+    },
+    "logo": {
+      "search": "Fort Hays State University official athletics logo"
+    }
+  },
+  "school-043": {
+    "campus": {
+      "search": "Emporia State University Emporia, KS campus buildings"
+    },
+    "field": {
+      "search": "Emporia State University Emporia, KS softball field stadium"
+    },
+    "logo": {
+      "search": "Emporia State University official athletics logo"
+    }
+  },
+  "school-044": {
+    "campus": {
+      "search": "Washburn University Topeka, KS campus buildings"
+    },
+    "field": {
+      "search": "Washburn University Topeka, KS softball field stadium"
+    },
+    "logo": {
+      "search": "Washburn University official athletics logo"
+    }
+  },
+  "school-045": {
+    "campus": {
+      "search": "Cameron University Lawton, OK campus buildings"
+    },
+    "field": {
+      "search": "Cameron University Lawton, OK softball field stadium"
+    },
+    "logo": {
+      "search": "Cameron University official athletics logo"
+    }
+  },
+  "school-046": {
+    "campus": {
+      "search": "Angelo State University San Angelo, TX campus buildings"
+    },
+    "field": {
+      "search": "Angelo State University San Angelo, TX softball field stadium"
+    },
+    "logo": {
+      "search": "Angelo State University official athletics logo"
+    }
+  },
+  "school-047": {
+    "campus": {
+      "search": "Seminole State College Seminole, OK campus buildings"
+    },
+    "field": {
+      "search": "Seminole State College Seminole, OK softball field stadium"
+    },
+    "logo": {
+      "search": "Seminole State College official athletics logo"
+    }
+  },
+  "school-048": {
+    "campus": {
+      "search": "Grayson College Denison, TX campus buildings"
+    },
+    "field": {
+      "search": "Grayson College Denison, TX softball field stadium"
+    },
+    "logo": {
+      "search": "Grayson College official athletics logo"
+    }
+  },
+  "school-049": {
+    "campus": {
+      "search": "Paris Junior College Paris, TX campus buildings"
+    },
+    "field": {
+      "search": "Paris Junior College Paris, TX softball field stadium"
+    },
+    "logo": {
+      "search": "Paris Junior College official athletics logo"
+    }
+  },
+  "school-050": {
+    "campus": {
+      "search": "Butler Community College El Dorado, KS campus buildings"
+    },
+    "field": {
+      "search": "Butler Community College El Dorado, KS softball field stadium"
+    },
+    "logo": {
+      "search": "Butler Community College official athletics logo"
+    }
+  },
+  "school-051": {
+    "campus": {
+      "search": "Connors State College Warner, OK campus buildings"
+    },
+    "field": {
+      "search": "Connors State College Warner, OK softball field stadium"
+    },
+    "logo": {
+      "search": "Connors State College official athletics logo"
+    }
+  },
+  "school-052": {
+    "campus": {
+      "search": "Northeastern Oklahoma A&M College Miami, OK campus buildings"
+    },
+    "field": {
+      "search": "Northeastern Oklahoma A&M College Miami, OK softball field stadium"
+    },
+    "logo": {
+      "search": "Northeastern Oklahoma A&M College official athletics logo"
+    }
+  },
+  "school-053": {
+    "campus": {
+      "search": "Murray State College Tishomingo, OK campus buildings"
+    },
+    "field": {
+      "search": "Murray State College Tishomingo, OK softball field stadium"
+    },
+    "logo": {
+      "search": "Murray State College official athletics logo"
+    }
+  },
+  "school-054": {
+    "campus": {
+      "search": "Cowley College Arkansas City, KS campus buildings"
+    },
+    "field": {
+      "search": "Cowley College Arkansas City, KS softball field stadium"
+    },
+    "logo": {
+      "search": "Cowley College official athletics logo"
+    }
+  },
+  "school-055": {
+    "campus": {
+      "search": "Eastern Oklahoma State College Wilburton, OK campus buildings"
+    },
+    "field": {
+      "search": "Eastern Oklahoma State College Wilburton, OK softball field stadium"
+    },
+    "logo": {
+      "search": "Eastern Oklahoma State College official athletics logo"
+    }
+  },
+  "school-056": {
+    "campus": {
+      "search": "Northern Oklahoma College–Tonkawa Tonkawa, OK campus buildings"
+    },
+    "field": {
+      "search": "Northern Oklahoma College–Tonkawa Tonkawa, OK softball field stadium"
+    },
+    "logo": {
+      "search": "Northern Oklahoma College–Tonkawa official athletics logo"
+    }
+  },
+  "school-057": {
+    "campus": {
+      "search": "McLennan Community College Waco, TX campus buildings"
+    },
+    "field": {
+      "search": "McLennan Community College Waco, TX softball field stadium"
+    },
+    "logo": {
+      "search": "McLennan Community College official athletics logo"
+    }
+  },
+  "school-058": {
+    "campus": {
+      "search": "Temple College Temple, TX campus buildings"
+    },
+    "field": {
+      "search": "Temple College Temple, TX softball field stadium"
+    },
+    "logo": {
+      "search": "Temple College official athletics logo"
+    }
+  },
+  "school-059": {
+    "campus": {
+      "search": "Trinity Valley Community College Athens, TX campus buildings"
+    },
+    "field": {
+      "search": "Trinity Valley Community College Athens, TX softball field stadium"
+    },
+    "logo": {
+      "search": "Trinity Valley Community College official athletics logo"
+    }
+  },
+  "school-060": {
+    "campus": {
+      "search": "Weatherford College Weatherford, TX campus buildings"
+    },
+    "field": {
+      "search": "Weatherford College Weatherford, TX softball field stadium"
+    },
+    "logo": {
+      "search": "Weatherford College official athletics logo"
+    }
+  },
+  "school-061": {
+    "campus": {
+      "search": "Johnson County Community College Overland Park, KS campus buildings"
+    },
+    "field": {
+      "search": "Johnson County Community College Overland Park, KS softball field stadium"
+    },
+    "logo": {
+      "search": "Johnson County Community College official athletics logo"
+    }
+  },
+  "school-062": {
+    "campus": {
+      "search": "Iowa Western Community College Council Bluffs, IA campus buildings"
+    },
+    "field": {
+      "search": "Iowa Western Community College Council Bluffs, IA softball field stadium"
+    },
+    "logo": {
+      "search": "Iowa Western Community College official athletics logo"
+    }
+  }
+}
