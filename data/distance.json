@@ -54,5 +54,500 @@
     "miles": 23,
     "summary": "About 29 min to the campus city from Bixby (23 mi).",
     "asOf": "2026-12-08"
+  },
+  "school-003": {
+    "score": 2,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 340,
+    "miles": 355,
+    "summary": "Estimated drive from Bixby: 5 hr 40 min (355 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-005": {
+    "score": 3,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 235,
+    "miles": 240,
+    "summary": "Estimated drive from Bixby: 3 hr 55 min (240 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-007": {
+    "score": 1,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 475,
+    "miles": 500,
+    "summary": "Estimated drive from Bixby: 7 hr 55 min (500 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-009": {
+    "score": 1,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 465,
+    "miles": 490,
+    "summary": "Estimated drive from Bixby: 7 hr 45 min (490 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-010": {
+    "score": 2,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 370,
+    "miles": 400,
+    "summary": "Estimated drive from Bixby: 6 hr 10 min (400 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-011": {
+    "score": 1,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 460,
+    "miles": 500,
+    "summary": "Estimated drive from Bixby: 7 hr 40 min (500 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-012": {
+    "score": 1,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 445,
+    "miles": 480,
+    "summary": "Estimated drive from Bixby: 7 hr 25 min (480 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-013": {
+    "score": 4,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 185,
+    "miles": 195,
+    "summary": "Estimated drive from Bixby: 3 hr 5 min (195 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-016": {
+    "score": 3,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 250,
+    "miles": 260,
+    "summary": "Estimated drive from Bixby: 4 hr 10 min (260 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-017": {
+    "score": 3,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 250,
+    "miles": 265,
+    "summary": "Estimated drive from Bixby: 4 hr 10 min (265 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-018": {
+    "score": 2,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 350,
+    "miles": 370,
+    "summary": "Estimated drive from Bixby: 5 hr 50 min (370 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-019": {
+    "score": 1,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 435,
+    "miles": 460,
+    "summary": "Estimated drive from Bixby: 7 hr 15 min (460 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-020": {
+    "score": 2,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 375,
+    "miles": 390,
+    "summary": "Estimated drive from Bixby: 6 hr 15 min (390 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-021": {
+    "score": 1,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 440,
+    "miles": 465,
+    "summary": "Estimated drive from Bixby: 7 hr 20 min (465 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-022": {
+    "score": 1,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 470,
+    "miles": 500,
+    "summary": "Estimated drive from Bixby: 7 hr 50 min (500 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-023": {
+    "score": 1,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 510,
+    "miles": 535,
+    "summary": "Estimated drive from Bixby: 8 hr 30 min (535 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-024": {
+    "score": 3,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 265,
+    "miles": 285,
+    "summary": "Estimated drive from Bixby: 4 hr 25 min (285 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-025": {
+    "score": 2,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 405,
+    "miles": 410,
+    "summary": "Estimated drive from Bixby: 6 hr 45 min (410 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-026": {
+    "score": 2,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 390,
+    "miles": 420,
+    "summary": "Estimated drive from Bixby: 6 hr 30 min (420 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-027": {
+    "score": 1,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 465,
+    "miles": 505,
+    "summary": "Estimated drive from Bixby: 7 hr 45 min (505 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-028": {
+    "score": 2,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 410,
+    "miles": 425,
+    "summary": "Estimated drive from Bixby: 6 hr 50 min (425 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-029": {
+    "score": 1,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 485,
+    "miles": 510,
+    "summary": "Estimated drive from Bixby: 8 hr 5 min (510 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-030": {
+    "score": 3,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 295,
+    "miles": 310,
+    "summary": "Estimated drive from Bixby: 4 hr 55 min (310 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-031": {
+    "score": 5,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 110,
+    "miles": 110,
+    "summary": "Estimated drive from Bixby: 1 hr 50 min (110 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-032": {
+    "score": 4,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 125,
+    "miles": 125,
+    "summary": "Estimated drive from Bixby: 2 hr 5 min (125 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-033": {
+    "score": 4,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 130,
+    "miles": 130,
+    "summary": "Estimated drive from Bixby: 2 hr 10 min (130 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-034": {
+    "score": 5,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 45,
+    "miles": 40,
+    "summary": "Estimated drive from Bixby: 45 min (40 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-035": {
+    "score": 2,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 340,
+    "miles": 350,
+    "summary": "Estimated drive from Bixby: 5 hr 40 min (350 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-036": {
+    "score": 3,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 215,
+    "miles": 220,
+    "summary": "Estimated drive from Bixby: 3 hr 35 min (220 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-037": {
+    "score": 5,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 110,
+    "miles": 110,
+    "summary": "Estimated drive from Bixby: 1 hr 50 min (110 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-038": {
+    "score": 5,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 105,
+    "miles": 105,
+    "summary": "Estimated drive from Bixby: 1 hr 45 min (105 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-039": {
+    "score": 5,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 75,
+    "miles": 65,
+    "summary": "Estimated drive from Bixby: 1 hr 15 min (65 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-040": {
+    "score": 2,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 365,
+    "miles": 375,
+    "summary": "Estimated drive from Bixby: 6 hr 5 min (375 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-041": {
+    "score": 2,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 370,
+    "miles": 395,
+    "summary": "Estimated drive from Bixby: 6 hr 10 min (395 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-042": {
+    "score": 2,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 390,
+    "miles": 410,
+    "summary": "Estimated drive from Bixby: 6 hr 30 min (410 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-043": {
+    "score": 4,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 205,
+    "miles": 200,
+    "summary": "Estimated drive from Bixby: 3 hr 25 min (200 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-044": {
+    "score": 3,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 235,
+    "miles": 245,
+    "summary": "Estimated drive from Bixby: 3 hr 55 min (245 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-045": {
+    "score": 4,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 195,
+    "miles": 200,
+    "summary": "Estimated drive from Bixby: 3 hr 15 min (200 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-046": {
+    "score": 1,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 475,
+    "miles": 510,
+    "summary": "Estimated drive from Bixby: 7 hr 55 min (510 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-047": {
+    "score": 5,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 85,
+    "miles": 80,
+    "summary": "Estimated drive from Bixby: 1 hr 25 min (80 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-048": {
+    "score": 3,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 215,
+    "miles": 220,
+    "summary": "Estimated drive from Bixby: 3 hr 35 min (220 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-049": {
+    "score": 3,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 210,
+    "miles": 205,
+    "summary": "Estimated drive from Bixby: 3 hr 30 min (205 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-050": {
+    "score": 4,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 185,
+    "miles": 185,
+    "summary": "Estimated drive from Bixby: 3 hr 5 min (185 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-051": {
+    "score": 5,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 55,
+    "miles": 55,
+    "summary": "Estimated drive from Bixby: 55 min (55 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-052": {
+    "score": 5,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 105,
+    "miles": 105,
+    "summary": "Estimated drive from Bixby: 1 hr 45 min (105 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-053": {
+    "score": 4,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 155,
+    "miles": 155,
+    "summary": "Estimated drive from Bixby: 2 hr 35 min (155 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-054": {
+    "score": 4,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 145,
+    "miles": 145,
+    "summary": "Estimated drive from Bixby: 2 hr 25 min (145 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-055": {
+    "score": 5,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 115,
+    "miles": 105,
+    "summary": "Estimated drive from Bixby: 1 hr 55 min (105 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-056": {
+    "score": 4,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 125,
+    "miles": 125,
+    "summary": "Estimated drive from Bixby: 2 hr 5 min (125 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-057": {
+    "score": 2,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 370,
+    "miles": 400,
+    "summary": "Estimated drive from Bixby: 6 hr 10 min (400 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-058": {
+    "score": 2,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 400,
+    "miles": 435,
+    "summary": "Estimated drive from Bixby: 6 hr 40 min (435 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-059": {
+    "score": 2,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 320,
+    "miles": 330,
+    "summary": "Estimated drive from Bixby: 5 hr 20 min (330 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-060": {
+    "score": 2,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 305,
+    "miles": 325,
+    "summary": "Estimated drive from Bixby: 5 hr 5 min (325 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-061": {
+    "score": 3,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 235,
+    "miles": 250,
+    "summary": "Estimated drive from Bixby: 3 hr 55 min (250 mi). Not route-verified.",
+    "asOf": "2026-12-08"
+  },
+  "school-062": {
+    "score": 2,
+    "confidence": "moderate",
+    "estimated": true,
+    "minutes": 410,
+    "miles": 430,
+    "summary": "Estimated drive from Bixby: 6 hr 50 min (430 mi). Not route-verified.",
+    "asOf": "2026-12-08"
   }
 }
