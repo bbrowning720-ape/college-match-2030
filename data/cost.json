@@ -1,79 +1,88 @@
 {
   "school-001": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 34590,
     "academicYear": "2026–27",
     "summary": "Oklahoma resident cost, before scholarships.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-002": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 56256,
     "academicYear": "2026–27",
     "summary": "About $36–38k/year with qualifying Oklahoma-resident tuition award (3.6–3.8+ GPA); $56,256 without aid.",
     "asOf": "2026-12-08",
-    "estimatedNetCost": 38441.6
+    "estimatedNetCost": 38441.6,
+    "costBandVersion": "2"
   },
   "school-004": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 40145,
     "academicYear": "2026–27",
     "summary": "Published annual cost $40,145 (resident tuition, before aid).",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-013": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 39736,
     "academicYear": "2026–27",
     "summary": "Published annual cost $39,736 (nonresident tuition, before aid).",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-018": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 40956,
     "academicYear": "2026–27",
     "summary": "Published annual cost $40,956 (nonresident tuition, before aid).",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-031": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 33466,
     "academicYear": "2026–27",
     "summary": "Published annual cost $33,466 (resident tuition, before aid).",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-005": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 53660,
     "estimatedNetCost": 41660,
     "academicYear": "2026–27",
     "summary": "KU offers $12–16k annual GPA-based merit aid for 3.70–4.0; estimated $37.7–41.7k after award.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-006": {
-    "score": 1,
+    "score": 2,
     "confidence": "moderate",
     "annualCost": 49008,
     "estimatedNetCost": 49008,
     "academicYear": "2026–27",
     "summary": "About $49k before aid; nonresident merit scholarships may substantially reduce tuition.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-008": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 42382,
     "estimatedNetCost": 42382,
     "academicYear": "2026–27",
     "summary": "About $42k before aid; qualifying $1,000 scholarship can reduce annual cost to about $29k.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-012": {
     "score": 1,
@@ -82,27 +91,30 @@
     "estimatedNetCost": 68560,
     "academicYear": "2026–27",
     "summary": "About $64–73k annually before aid; varies by major.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-003": {
-    "score": 1,
+    "score": 2,
     "confidence": "moderate",
     "annualCost": 59488,
     "estimatedNetCost": 59488,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $59k/year before additional aid. Tier 1 on-campus COA; merit awards not assumed.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-007": {
-    "score": 1,
+    "score": 2,
     "confidence": "moderate",
     "annualCost": 46762,
     "estimatedNetCost": 46762,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $47k/year before additional aid. Sum of published nonresident dependent on-campus components: 29864+1586+11162+800+2450+900.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-009": {
     "score": 1,
@@ -112,7 +124,8 @@
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $62k/year before additional aid. Catalog nonresident annual estimate; resident comparison $33,180, no waiver assumed.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-010": {
     "score": 1,
@@ -122,27 +135,30 @@
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $90k/year before additional aid. Rounded screening estimate: tuition $67,756 plus housing/meals $17,222 plus estimated $5,022 other expenses; merit not assumed.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-011": {
-    "score": 1,
+    "score": 2,
     "confidence": "moderate",
     "annualCost": 45000,
     "estimatedNetCost": 45000,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $45k/year before additional aid. Rounded screening estimate using published science tuition schedule and approximate living/other costs; no waiver assumed.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-014": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 41720,
     "estimatedNetCost": 30620,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $31k/year with applicable regional tuition discount scenario. Shocker City Partnership includes Tulsa County; resident-equivalent COA $30,620, regular nonresident $41,720.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-015": {
     "score": 1,
@@ -152,97 +168,107 @@
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $81k/year before additional aid. Published federal on-campus COA; living at home alternative $73,154; merit not assumed.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-016": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 40247,
     "estimatedNetCost": 32147,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $32k/year with applicable regional tuition discount scenario. Screening estimate from resident COA $31,237 plus $9,010 nonresident tuition/transportation; housing and GPA >=2.5 qualify for waiver consideration. Approximate tuition reduction $8,100; confirm domestic award amount.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-017": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 42538,
     "estimatedNetCost": 42538,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $43k/year before additional aid. Resident COA $29,698 + nonresident tuition difference $12,840; qualifying scholarship may enable waiver, not assumed.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-019": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 41860,
     "estimatedNetCost": 41860,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $42k/year before additional aid. Published nonresident COA; resident comparison $29,420, no waiver assumed.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-020": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 43412,
     "estimatedNetCost": 31472,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $31k/year with applicable regional tuition discount scenario. Published border-state rate $31,472; Oklahoma borders Texas; verify residency documentation.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-021": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 27000,
     "estimatedNetCost": 27000,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $27k/year before additional aid. Domestic tuition applies regardless of state; published tuition/housing/meals/books $23,106.20 plus rounded $3,894 other costs.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-022": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 29966,
     "estimatedNetCost": 29966,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $30k/year before additional aid. All domestic undergraduates pay resident tuition; insurance excluded assuming comparable coverage.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-023": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 33269,
     "estimatedNetCost": 33269,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $33k/year before additional aid. Nonregional COA; Oklahoma not listed among regional states.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-024": {
-    "score": 1,
+    "score": 2,
     "confidence": "moderate",
     "annualCost": 46928,
     "estimatedNetCost": 46928,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $47k/year before additional aid. Conditional $8,000 merit scholarship may qualify for resident tuition ($31,642 less scholarship = $23,642); funding dependent, not assumed.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-025": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 37317,
     "estimatedNetCost": 37317,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $37k/year before additional aid. Published 10-hour-quarter budget. Bulldog waiver conditional on ACT 23/SAT 1130 and GPA 2.5 for Oklahoma residents; resident budget $28,404.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-026": {
     "score": 1,
@@ -252,356 +278,392 @@
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $66k/year before additional aid. Published $61,950 direct costs plus $70 loan fees, $200 supplies, $1,830 personal and $1,500 transportation.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-027": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 43720,
     "estimatedNetCost": 43720,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $44k/year before additional aid. Published nonresident on-campus COA; resident comparison $30,880.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-028": {
-    "score": 1,
+    "score": 2,
     "confidence": "moderate",
     "annualCost": 45452,
     "estimatedNetCost": 45452,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $45k/year before additional aid. Omaha Urban Rate does not include Oklahoma; no waiver assumed.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-030": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 32540,
     "estimatedNetCost": 32540,
     "academicYear": "2024–25",
     "estimated": false,
     "summary": "About $33k/year before additional aid. Older published nonresident on-campus COA; current rate and merit eligibility not verified.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-029": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 31208,
     "estimatedNetCost": 31208,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $31k/year for screening. Nonresident direct costs $26,208 plus $5,000 estimated indirect costs.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-032": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 33200,
     "estimatedNetCost": 24442,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $24k/year for screening. Lion Pride rate includes Oklahoma residents; published resident COA.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-033": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 25518,
     "estimatedNetCost": 25518,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $26k/year for screening. Gorilla Advantage applies to Oklahoma; published $20,518 direct/books plus $5,000 estimated personal/transportation.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-034": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 22000,
     "estimatedNetCost": 22000,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $22k/year for screening. Rounded Oklahoma regional university proxy: state average $18,337 direct/books plus $3,663 indirect; institution-specific total not verified.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-035": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 29800,
     "estimatedNetCost": 23770,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $24k/year for screening. Published $18,770 resident direct costs plus $5,000 estimated indirect/books; Oklahoma on-campus waiver saves $6,030.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-036": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 34642,
     "estimatedNetCost": 26692,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $27k/year for screening. Published $21,692 resident direct costs plus $5,000 estimated indirect/books; Oklahoma 2.0 GPA waiver, estimated $7,950 tuition differential at 30 credits.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-037": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 44000,
     "estimatedNetCost": 36000,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $36k/year for screening. Published $39,000 direct cost plus $5,000 estimated indirect/books; $8,000 automatic merit at 3.5 GPA under 2027–28 policy.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-038": {
-    "score": 2,
+    "score": 3,
     "confidence": "moderate",
     "annualCost": 54650,
     "estimatedNetCost": 37650,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $38k/year for screening. Published tuition/fees $38,830 plus on-campus indirect $15,820; GPA 3.7 award $17,000, GPA 3.75+ award $20,000 yields $34,650.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-039": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 25736,
     "estimatedNetCost": 25736,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $26k/year for screening. Published Oklahoma resident on-campus COA.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-040": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 38960,
     "estimatedNetCost": 29960,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $30k/year for screening. Bearcat Advantage automatic full nonresident waiver at GPA 2.75; no additional merit assumed.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-041": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 42800,
     "estimatedNetCost": 29200,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $29k/year for screening. Rounded estimate from published border-state tuition $11,522, housing/food $11,101, books $1,600 plus $5,000 indirect; ordinary nonresident tuition $25,098. Border eligibility assumed for Oklahoma.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-042": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 34962,
     "estimatedNetCost": 21900,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $22k/year for screening. Regional tuition scenario $16,900.20 direct/books plus $5,000 indirect; Oklahoma eligibility needs confirmation from regional map.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-043": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 32472,
     "estimatedNetCost": 24076,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $24k/year for screening. Published two-semester resident budget; contiguous US resident-equivalent policy.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-044": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 26071,
     "estimatedNetCost": 26071,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $26k/year for screening. Published 2026–27 undergraduate budget; equal undergraduate tuition regardless of state.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-045": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 27098,
     "estimatedNetCost": 27098,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $27k/year for screening. Published Oklahoma resident on-campus budget; year not explicitly shown on page.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-046": {
-    "score": 3,
+    "score": 4,
     "confidence": "moderate",
     "annualCost": 41380,
     "estimatedNetCost": 26540,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $27k/year for screening. Rounded 2026–27 COA from tuition and housing plus estimated other costs; $2,000 merit at GPA 3.25 plus $12,840 tuition waiver scenario, waiver subject to approval.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-047": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 24864,
     "estimatedNetCost": 24864,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $25k/year for screening. Published on-campus annual sample budget; resident assumed.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-048": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 22744,
     "estimatedNetCost": 22744,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $23k/year for screening. Estimated nonresident cost: published in-district COA $19,444 plus $3,300 tuition difference at 30 credits.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-049": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 19912,
     "estimatedNetCost": 19912,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $20k/year for screening. Published nonresident on-campus COA.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-050": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 23326,
     "estimatedNetCost": 23326,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $23k/year for screening. Published out-of-state annual on-campus COA.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-051": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 17214.03,
     "estimatedNetCost": 17214.03,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $17k/year, including living expenses, at Oklahoma resident tuition. Before scholarships.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-052": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 21396,
     "estimatedNetCost": 21396,
     "academicYear": "2024–25",
     "estimated": false,
     "summary": "About $21k/year, including living expenses, at Oklahoma resident tuition. Before scholarships.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-053": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 20815.46,
     "estimatedNetCost": 20815.46,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $21k/year, including living expenses, at Oklahoma resident tuition. Before scholarships.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-054": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 19950,
     "estimatedNetCost": 19950,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $20k/year, including living expenses, at the Oklahoma discount rate. Before scholarships.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-055": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 17425.88,
     "estimatedNetCost": 17425.88,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $17k/year, including living expenses, at Oklahoma resident tuition. Before scholarships.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-056": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 18638.5,
     "estimatedNetCost": 18638.5,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $19k/year, including living expenses, at Oklahoma resident tuition. Before scholarships.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-057": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 22386,
     "estimatedNetCost": 22386,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $22k/year, including living expenses, at Texas nonresident tuition. Before scholarships.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-058": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 19560,
     "estimatedNetCost": 19560,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $20k/year, including living expenses, at Texas nonresident tuition. Before scholarships.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-059": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 17884,
     "estimatedNetCost": 17884,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $18k/year, including living expenses, at Texas nonresident tuition. Before scholarships.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-060": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 24771,
     "estimatedNetCost": 24771,
     "academicYear": "2026–27",
     "estimated": true,
     "summary": "About $25k/year, including living expenses, at Texas nonresident tuition. Before scholarships.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-061": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 24176,
     "estimatedNetCost": 24176,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $24k/year, including living expenses, at Kansas nonresident tuition. Before scholarships.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   },
   "school-062": {
-    "score": 4,
+    "score": 5,
     "confidence": "moderate",
     "annualCost": 23859,
     "estimatedNetCost": 23859,
     "academicYear": "2026–27",
     "estimated": false,
     "summary": "About $24k/year, including living expenses, at Iowa nonresident tuition. Before scholarships.",
-    "asOf": "2026-12-08"
+    "asOf": "2026-12-08",
+    "costBandVersion": "2"
   }
 }
