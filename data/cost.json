@@ -8,12 +8,13 @@
     "asOf": "2026-12-08"
   },
   "school-002": {
-    "score": 1,
+    "score": 2,
     "confidence": "moderate",
     "annualCost": 56256,
     "academicYear": "2026–27",
-    "summary": "Published annual cost $56,256 (nonresident tuition, before aid).",
-    "asOf": "2026-12-08"
+    "summary": "About $36–38k/year with qualifying Oklahoma-resident tuition award (3.6–3.8+ GPA); $56,256 without aid.",
+    "asOf": "2026-12-08",
+    "estimatedNetCost": 38441.6
   },
   "school-004": {
     "score": 2,
