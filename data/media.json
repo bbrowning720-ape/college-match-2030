@@ -60,7 +60,17 @@
       "verification": "Image search returned a rendered photograph and matching source page; application rendering not tested."
     },
     "logo": {
-      "search": "University of Arkansas official athletics logo"
+      "search": "University of Arkansas official athletics logo",
+      "url": "https://assets.minutemediacdn.com/logos/ncaa/arkansas-razorbacks.png",
+      "page": "https://www.si.com/ncaaf/scoreboard/tulsa-vs-arkansas-9-26-2026-328",
+      "alt": "Arkansas Razorbacks",
+      "source": "Sports Illustrated",
+      "credit": "Image source: Sports Illustrated; university marks belong to respective owners",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Copyright and trademark permissions not established; externally hosted reference for school identification only, no endorsement.",
+      "verification": "Search returned visible matching emblem; application rendering not tested."
     }
   },
   "school-003": {
@@ -91,7 +101,17 @@
       "verification": "Image search returned a rendered photograph and matching source page; application rendering not tested."
     },
     "logo": {
-      "search": "University of Missouri official athletics logo"
+      "search": "University of Missouri official athletics logo",
+      "url": "https://tournaments.ncpaofficial.com/images/colleges/107_Missouri_Tigers_logo.svg.png",
+      "page": "https://tournaments.ncpaofficial.com/university-rankings",
+      "alt": "Missouri Tigers",
+      "source": "NCPA",
+      "credit": "Image source: NCPA; university marks belong to respective owners",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Copyright and trademark permissions not established; externally hosted reference for school identification only, no endorsement.",
+      "verification": "Search returned visible matching emblem; application rendering not tested."
     }
   },
   "school-004": {
@@ -163,7 +183,17 @@
       "verification": "Image search returned a rendered photograph and matching source page; application rendering not tested."
     },
     "logo": {
-      "search": "University of Kansas official athletics logo"
+      "search": "University of Kansas official athletics logo",
+      "url": "https://jayhawkcloud.ku.edu/sites/jayhawkcloud/files/images/2020/jhwk4C_RF_OL_1000x1000-01.png",
+      "page": "https://jayhawkcloud.ku.edu/",
+      "alt": "Kansas Jayhawk",
+      "source": "University of Kansas",
+      "credit": "Image source: University of Kansas; university marks belong to respective owners",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Copyright and trademark permissions not established; externally hosted reference for school identification only, no endorsement.",
+      "verification": "Search returned visible matching emblem; application rendering not tested."
     }
   },
   "school-006": {
@@ -194,7 +224,17 @@
       "verification": "Image search returned a rendered photograph and matching source page; application rendering not tested."
     },
     "logo": {
-      "search": "University of Nebraska–Lincoln official athletics logo"
+      "search": "University of Nebraska–Lincoln official athletics logo",
+      "url": "https://cdn-radiotime-logos.tunein.com/g2452g.png",
+      "page": "https://tunein.com/radio/Ohio-Bobcats-at-Nebraska-Cornhuskers-Sep-5-2026-p4789205/",
+      "alt": "Nebraska block N",
+      "source": "TuneIn",
+      "credit": "Image source: TuneIn; university marks belong to respective owners",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Copyright and trademark permissions not established; externally hosted reference for school identification only, no endorsement.",
+      "verification": "Search returned visible matching emblem; application rendering not tested."
     }
   },
   "school-007": {
@@ -225,7 +265,17 @@
       "verification": "Image search returned a rendered photograph and matching source page; application rendering not tested."
     },
     "logo": {
-      "search": "Iowa State University official athletics logo"
+      "search": "Iowa State University official athletics logo",
+      "url": "https://toppng.com/uploads/preview/iowa-state-cyclones-pn-11545518422lqi6box0so.png",
+      "page": "https://toppng.com/free-image/iowa-state-cyclones-pn-PNG-free-PNG-Images_38480",
+      "alt": "Iowa State Cyclones cardinal emblem",
+      "source": "TOPpng",
+      "credit": "Image source: TOPpng; university marks belong to respective owners",
+      "licenseName": "Not established",
+      "status": "external-image-reference",
+      "sourceVerified": "2026-12-08",
+      "reuseStatus": "Copyright and trademark permissions not established; externally hosted reference for school identification only, no endorsement.",
+      "verification": "Search returned visible matching emblem; application rendering not tested."
     }
   },
   "school-008": {
