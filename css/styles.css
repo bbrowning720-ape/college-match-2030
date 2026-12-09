@@ -162,3 +162,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 
 /* v1.7.1: prevent double-tap zoom on controls while retaining pinch zoom. */
 button, .vote-dock, .quick-votes, .main-menu summary, .media-tabs button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+
+/* v1.7.2 photo attribution overlay */
+.photo-info{position:absolute;right:6px;bottom:6px;z-index:3;min-width:44px;min-height:44px;padding:0;border:0;border-radius:50%;background:#17151bdb;color:#fff;font-size:23px;display:grid;place-items:center;touch-action:manipulation}
+.photo-credit-panel{position:absolute;right:6px;bottom:54px;z-index:2;width:min(280px,calc(100% - 12px));max-height:calc(100% - 60px);overflow:auto;background:#fff;color:#17151b;border:1px solid #e5e2e9;border-radius:10px;padding:10px;font-size:12px;box-shadow:0 4px 18px #0003}
+.photo-credit-panel[hidden]{display:none}.photo-credit-panel a{display:block;padding:5px 0;color:#6543a0}.photo-credit-panel p{font-size:12px;line-height:1.35}
