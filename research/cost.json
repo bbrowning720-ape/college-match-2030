@@ -138,5 +138,89 @@
       }
     ],
     "missing": "Merit and regional waiver eligibility not yet evaluated."
+  },
+  "school-005": {
+    "score": 2,
+    "confidence": "moderate",
+    "annualCost": 53660,
+    "estimatedNetCost": 41660,
+    "academicYear": "2026–27",
+    "summary": "KU offers $12–16k annual GPA-based merit aid for 3.70–4.0; estimated $37.7–41.7k after award.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://financialaid.ku.edu/estimated-cost-of-attendance",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://admissions.ku.edu/afford/scholarships",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Nonresident on-campus total calculated from resident total 33725 plus tuition differential 31779-11844. At 3.70 GPA assume 12000 award conditional on timely application; 3.85 earns 14000, 3.95 earns 16000.",
+    "missing": "2030 costs and award policies may differ."
+  },
+  "school-006": {
+    "score": 1,
+    "confidence": "moderate",
+    "annualCost": 49008,
+    "estimatedNetCost": 49008,
+    "academicYear": "2026–27",
+    "summary": "About $49k before aid; nonresident merit scholarships may substantially reduce tuition.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://financialaid.unl.edu/cost/estimated-cost-attendance/2026-2027/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://financialaid.unl.edu/nonresident-chancellors-scholarship-guidelines-2026-2027/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Resident COA 28938; nonresident Chancellor award covers differential plus 4000, but eligibility not established.",
+    "missing": "2030 costs and award policies may differ."
+  },
+  "school-008": {
+    "score": 2,
+    "confidence": "moderate",
+    "annualCost": 42382,
+    "estimatedNetCost": 42382,
+    "academicYear": "2026–27",
+    "summary": "About $42k before aid; qualifying $1,000 scholarship can reduce annual cost to about $29k.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.depts.ttu.edu/financialaid/CostToAttend.php",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.depts.ttu.edu/admissions/OutofState/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://www.depts.ttu.edu/scholarships/incFreshman.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Resident COA 29783, conditional waiver plus 1000 scholarship yields 28783. Bixby is not a Texas border county; ACT unknown, do not assume award.",
+    "missing": "2030 costs and award policies may differ."
+  },
+  "school-012": {
+    "score": 1,
+    "confidence": "moderate",
+    "annualCost": 68560,
+    "estimatedNetCost": 68560,
+    "academicYear": "2026–27",
+    "summary": "About $64–73k annually before aid; varies by major.",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://onestop.utexas.edu/managing-costs/cost-tuition-rates/cost-of-attendance/",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Published nonresident range 64204–72916; midpoint 68560 used for screening; 12-hour enrollment basis. No guaranteed merit aid established.",
+    "missing": "2030 costs and award policies may differ."
   }
 }
