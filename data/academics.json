@@ -52,5 +52,35 @@
     "confidence": "high",
     "summary": "Pre-vet advising, science classes and research opportunities, with a science-focused housing option.",
     "asOf": "2026-12-08"
+  },
+  "school-009": {
+    "score": 5,
+    "confidence": "high",
+    "summary": "Animal science, pre-vet advising and required hands-on or research experience.",
+    "asOf": "2026-12-08"
+  },
+  "school-011": {
+    "score": 3,
+    "confidence": "high",
+    "summary": "Pre-vet science classes and advising; animal nutrition and public speaking may need to be taken elsewhere.",
+    "asOf": "2026-12-08"
+  },
+  "school-012": {
+    "score": 3,
+    "confidence": "high",
+    "summary": "Pre-vet advising and a science course plan. Animal nutrition is not offered on campus.",
+    "asOf": "2026-12-08"
+  },
+  "school-013": {
+    "score": 4,
+    "confidence": "high",
+    "summary": "Dedicated pre-vet advisers and a streamlined academic pathway toward Mizzou’s veterinary school.",
+    "asOf": "2026-12-08"
+  },
+  "school-014": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Science classes and a pre-vet course guide aligned with Kansas State’s veterinary requirements.",
+    "asOf": "2026-12-08"
   }
 }
