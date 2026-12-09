@@ -137,3 +137,6 @@ body.reviewing .vote-dock{position:fixed;bottom:0;left:50%;transform:translateX(
 body.reviewing .vote-dock .nav button{min-height:44px}
 .media-tabs,#fit-section,#cost-section,#notes-section,#overview-section{scroll-margin-top:120px}
 @media(max-width:360px){.identity-row{gap:6px}.identity-row .school-logo{width:34px;height:34px;flex-basis:34px}.quick-votes{gap:4px}.quick-votes button{padding-inline:8px}}
+
+/* Hide unused photo attribution rows */
+.credit:empty{display:none}
