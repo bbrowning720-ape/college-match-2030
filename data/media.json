@@ -1126,16 +1126,18 @@
     },
     "logo": {
       "search": "University of Nebraska Omaha official athletics logo",
-      "url": "https://campuswardrobe.com/cdn/shop/collections/552-uno-mavericks.jpg?v=1665169613",
-      "page": "https://campuswardrobe.com/collections/university-of-nebraska-omaha",
-      "alt": "UNO Mavericks Bull Logo",
-      "source": "Campus Wardrobe",
-      "credit": "Image source: Campus Wardrobe · trademark rights reserved",
-      "licenseName": "Not established",
-      "status": "external-image-reference",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Omaha_Mavericks_logo.svg/960px-Omaha_Mavericks_logo.svg.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Omaha_Mavericks_logo.svg",
+      "alt": "Omaha Mavericks athletics logo",
+      "source": "Wikimedia Commons",
+      "credit": "University of Nebraska Omaha · public-domain text logo per Wikimedia Commons · trademark rights reserved",
+      "licenseName": "Public domain (PD-textlogo)",
+      "status": "licensed",
       "sourceVerified": "2026-12-08",
-      "reuseStatus": "Externally hosted reference. Reuse permission not established.",
-      "verification": "Image search displayed the image with matching source context."
+      "reuseStatus": "Public-domain copyright classification per Wikimedia Commons. Trademark rights reserved.",
+      "verification": "Direct image rendered in Chrome and the Commons attribution and licensing page was checked.",
+      "license": "https://commons.wikimedia.org/wiki/Template:PD-textlogo",
+      "author": "University of Nebraska Omaha"
     }
   },
   "school-029": {
@@ -1648,16 +1650,16 @@
     },
     "field": {
       "search": "West Texas A&M University Canyon, TX softball field stadium",
-      "url": "https://www.2adays.com/blog/app/uploads/2023/08/Schaeffer_Park_2018-1024x563.jpeg.webp",
-      "page": "https://www.2adays.com/blog/top-8-diamonds-in-dii-softball/",
-      "alt": "Schaeffer Park Softball Diamond",
-      "source": "2aDays",
-      "credit": "Image source: 2aDays · rights retained by respective owner",
+      "url": "https://images.sidearmdev.com/convert?type=webp&url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fwtamu.internetconsult.com%2Fimages%2F2025%2F8%2F20%2FSchaeffer.jpg",
+      "page": "https://gobuffsgo.com/facilities/schaeffer-park/93",
+      "alt": "Schaeffer Park softball stadium at West Texas A&M University",
+      "source": "West Texas A&M University Athletics",
+      "credit": "Image source: West Texas A&M University Athletics · rights retained by respective owner",
       "licenseName": "Not established",
       "status": "external-image-reference",
       "sourceVerified": "2026-12-08",
       "reuseStatus": "Externally hosted reference. Reuse permission not established.",
-      "verification": "Image search displayed the image with matching source context."
+      "verification": "Direct image rendered in Chrome and appears on the athletics facilities page."
     },
     "logo": {
       "search": "West Texas A&M University official athletics logo",
@@ -1702,16 +1704,16 @@
     },
     "logo": {
       "search": "Fort Hays State University official athletics logo",
-      "url": "https://www.fhsu.edu/university-marketing/images/logos/2-color-fhsu-victor-e-tiger.png",
+      "url": "https://marvel-b1-cdn.bc0a.com/f00000000215549/www.fhsu.edu/university-marketing/images/logo/fhsu-primary-centered-logo-black-text.png",
       "page": "https://www.fhsu.edu/university-marketing/logos",
-      "alt": "FHSU Victor E. Tiger Two-Color Logo",
+      "alt": "Fort Hays State University Primary Logo",
       "source": "Fort Hays State University",
-      "credit": "Image source: Fort Hays State University · trademark rights reserved",
+      "credit": "Fort Hays State University · trademark rights reserved",
       "licenseName": "Not established",
       "status": "external-image-reference",
       "sourceVerified": "2026-12-08",
       "reuseStatus": "Externally hosted reference. Reuse permission not established.",
-      "verification": "Image search displayed the image with matching source context."
+      "verification": "The direct image response was verified."
     }
   },
   "school-043": {
@@ -1758,16 +1760,16 @@
   "school-044": {
     "campus": {
       "search": "Washburn University Topeka, KS campus buildings",
-      "url": "https://www.washburn.edu/_redesign2018/_files/images/interior/residential_living/RS7775_LLC-tower-dusk_thumb.webp",
-      "page": "https://www.washburn.edu/student-life/bookstore.html",
-      "alt": "Washburn University Memorial Union Tower",
-      "source": "Washburn University",
-      "credit": "Image source: Washburn University · rights retained by respective owner",
+      "url": "https://images.squarespace-cdn.com/content/v1/570815def8baf3b9cbdcc796/1576166974864-U5JDLDUSU5JB3Z9MYLYY/2739-003.jpg",
+      "page": "https://www.pgavarchitects.com/washburn-morgan-hall",
+      "alt": "Morgan Hall Welcome Center at Washburn University",
+      "source": "PGAV Architects",
+      "credit": "Image source: PGAV Architects · rights retained by respective owner",
       "licenseName": "Not established",
       "status": "external-image-reference",
       "sourceVerified": "2026-12-08",
       "reuseStatus": "Externally hosted reference. Reuse permission not established.",
-      "verification": "Image search displayed the image with matching source context."
+      "verification": "The direct image response was verified."
     },
     "field": {
       "search": "Washburn University Topeka, KS softball field stadium",
@@ -2470,7 +2472,7 @@
     },
     "field": {
       "search": "Johnson County Community College Overland Park, KS softball field stadium",
-      "url": "https://static.wixstatic.com/media/c0963a_e6ab12afe6e14a6682a1ac853f9a1dd8~mv2.jpg/v1/fill/w_978%2Ch_527%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/Project%20Book%20-%20JCCC%20SB%20-%20Sized.jpg",
+      "url": "https://static.wixstatic.com/media/c0963a_e6ab12afe6e14a6682a1ac853f9a1dd8~mv2.jpg",
       "page": "https://www.midwestsyntheticturf.com/johnson-county-community-college",
       "alt": "JCCC Synthetic Turf Softball Field",
       "source": "Midwest Synthetic Turf",
@@ -2479,7 +2481,7 @@
       "status": "external-image-reference",
       "sourceVerified": "2026-12-08",
       "reuseStatus": "Externally hosted reference. Reuse permission not established.",
-      "verification": "Image search displayed the image with matching source context."
+      "verification": "The original-size image rendered in Chrome."
     },
     "logo": {
       "search": "Johnson County Community College official athletics logo",
@@ -2511,16 +2513,16 @@
     },
     "field": {
       "search": "Iowa Western Community College Council Bluffs, IA softball field stadium",
-      "url": "https://nemahasports.com/wp-content/uploads/2024/03/Finished-IWCC-Ballfields.jpg",
-      "page": "https://nemahasports.com/project/iowa-western-community-college/",
-      "alt": "Iowa Western Community College Synthetic Turf Ballfields",
-      "source": "Nemaha Sports Construction",
-      "credit": "Image source: Nemaha Sports Construction · rights retained by respective owner",
+      "url": "https://cloudfront-us-east-1.images.arcpublishing.com/gray/LAF35TP2XBF7BFWNN4MWKJBYYQ.jpg",
+      "page": "https://www.wowt.com/2023/04/08/iowa-western-community-college-hopes-new-softball-baseball-complex-will-recruit-more-student-athletes/",
+      "alt": "Iowa Western’s Dr. John and Jean Marshall Softball and Baseball Complex",
+      "source": "WOWT",
+      "credit": "Image source: WOWT · rights retained by respective owner",
       "licenseName": "Not established",
       "status": "external-image-reference",
       "sourceVerified": "2026-12-08",
       "reuseStatus": "Externally hosted reference. Reuse permission not established.",
-      "verification": "Image search displayed the image with matching source context."
+      "verification": "The direct image response was verified against the opening-day coverage."
     },
     "logo": {
       "search": "Iowa Western Community College official athletics logo",
