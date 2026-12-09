@@ -163,5 +163,86 @@
     ],
     "rationale": "Preprofessional track alongside a separate major; biology, chemistry, physics prerequisites, professional advising, research and student organizations. Animal-specific experiential program not established; level 3 rather than 4.",
     "missing": "Future program availability and individual admission outcomes not assessed."
+  },
+  "school-009": {
+    "score": 5,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://catalog.tamu.edu/undergraduate/agriculture-life-sciences/animal-science/bs-science-option/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://careercenter.tamu.edu/wp-content/uploads/2026/02/Vet-School-FAQs.pdf",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Animal science BS science option offers preprofessional elective concentration and requires an animal science experience (research, internship, judging or other approved experience). Veterinary-specific professional school advising guidance identifies animal science, biomedical science and wildlife/fisheries as common majors. Dedicated pre-vet major not required.",
+    "missing": "Future admissions and individual outcomes not assessed."
+  },
+  "school-011": {
+    "score": 3,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.uh.edu/health-professions-advising/areas/other-health-careers/veterinary/index.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Official advising prerequisite map includes biology, general and organic chemistry, biochemistry, microbiology, genetics, physics, statistics and English; animal nutrition and SPCH 1315 are listed outside UH. Texas DVM prerequisite example is 53 hours; no dedicated animal experience program established.",
+    "missing": "Future admissions and individual outcomes not assessed."
+  },
+  "school-012": {
+    "score": 3,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://healthprofessions.utexas.edu/health-professions/pre-veterinary-pathway",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://healthprofessions.utexas.edu/health-professions/pre-veterinary-pathway/course-requirements",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Pre-health coaches, multi-year pathway, prerequisite course mapping; animal nutrition not offered at UT Austin; typical prerequisite plan six semesters or longer. No substantial institutional animal experience established.",
+    "missing": "Future admissions and individual outcomes not assessed."
+  },
+  "school-013": {
+    "score": 4,
+    "confidence": "high",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://ag.missouristate.edu/ASC/PreVet/AdmissionReq.htm",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://ag.missouristate.edu/ASC/PreVet/ProgramReq.htm",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://biology.missouristate.edu/PreVet/default.htm",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Agriculture and biology advising options; Mizzou-aligned option I minimum 64 hours, option II approximately 100 hours including 32 agriculture hours with conditional animal science degree after first two veterinary years. Dedicated adviser and research guidance; direct animal experience scope not fully established.",
+    "missing": "Future admissions and individual outcomes not assessed."
+  },
+  "school-014": {
+    "score": 3,
+    "confidence": "moderate",
+    "asOf": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.wichita.edu/academics/fairmount_las/advising/premed/VeterinaryMedicine.php",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "rationale": "Advising page provides science course mapping for KSU and other schools; 70 hours preprofessional and 12 hours humanities/social sciences cited as pathway without degree. Some admission test advice may be dated; verify current target DVM requirements separately. No dedicated animal experience program established.",
+    "missing": "Future admissions and individual outcomes not assessed."
   }
 }
