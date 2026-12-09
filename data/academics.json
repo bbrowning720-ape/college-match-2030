@@ -142,5 +142,113 @@
     "confidence": "high",
     "summary": "Animal science pre-vet major or minor, hands-on animal experience and a pre-vet society.",
     "asOf": "2026-12-08"
+  },
+  "school-015": {
+    "score": 2,
+    "confidence": "moderate",
+    "summary": "Pre-health advising and science research; plan veterinary prerequisites with an adviser.",
+    "asOf": "2026-12-08"
+  },
+  "school-024": {
+    "score": 3,
+    "confidence": "high",
+    "summary": "Pre-vet course planning, health professions advising and a pre-vet society.",
+    "asOf": "2026-12-08"
+  },
+  "school-026": {
+    "score": 4,
+    "confidence": "high",
+    "summary": "Animal science pre-vet track and hands-on learning at a 400-acre working farm.",
+    "asOf": "2026-12-08"
+  },
+  "school-028": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Pre-vet science course planning and academic advising; veterinary school is elsewhere.",
+    "asOf": "2026-12-08"
+  },
+  "school-030": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Animal science classes and additional courses for veterinary school preparation.",
+    "asOf": "2026-12-08"
+  },
+  "school-031": {
+    "score": 2,
+    "confidence": "moderate",
+    "summary": "Health professions advising and a pre-vet club with animal shelter volunteer activities.",
+    "asOf": "2026-12-08"
+  },
+  "school-032": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Biomedical sciences pre-vet pathway, faculty advising and animal-related research opportunities.",
+    "asOf": "2026-12-08"
+  },
+  "school-033": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Biology pre-vet pathway and a veterinary internship course.",
+    "asOf": "2026-12-08"
+  },
+  "school-035": {
+    "score": 4,
+    "confidence": "high",
+    "summary": "A 127-credit pre-vet agriculture degree with animal health, nutrition, livestock labs and internship options.",
+    "asOf": "2026-12-08"
+  },
+  "school-036": {
+    "score": 4,
+    "confidence": "high",
+    "summary": "Pre-vet agriculture business concentration, practical animal care and business skills.",
+    "asOf": "2026-12-08"
+  },
+  "school-037": {
+    "score": 2,
+    "confidence": "moderate",
+    "summary": "Biology and animal science coursework with a pre-vet career pathway.",
+    "asOf": "2026-12-08"
+  },
+  "school-038": {
+    "score": 2,
+    "confidence": "moderate",
+    "summary": "Biology with faculty mentoring, lab research and field trips; plan vet prerequisites individually.",
+    "asOf": "2026-12-08"
+  },
+  "school-039": {
+    "score": 3,
+    "confidence": "high",
+    "summary": "Pre-vet course guide aligned with Oklahoma State and pre-health advising appointments.",
+    "asOf": "2026-12-08"
+  },
+  "school-040": {
+    "score": 4,
+    "confidence": "high",
+    "summary": "Animal science pre-vet degree with practical livestock experience at the university farm.",
+    "asOf": "2026-12-08"
+  },
+  "school-041": {
+    "score": 3,
+    "confidence": "high",
+    "summary": "Animal science or biology with dedicated pre-vet advisers and Texas A&M prerequisite planning.",
+    "asOf": "2026-12-08"
+  },
+  "school-042": {
+    "score": 3,
+    "confidence": "high",
+    "summary": "Animal science degree option and a pre-vet course sequence aligned with Kansas State.",
+    "asOf": "2026-12-08"
+  },
+  "school-043": {
+    "score": 3,
+    "confidence": "moderate",
+    "summary": "Biology or biochemistry with 70 hours of Kansas State vet-school prerequisite equivalents and undergraduate research.",
+    "asOf": "2026-12-08"
+  },
+  "school-044": {
+    "score": 2,
+    "confidence": "moderate",
+    "summary": "Science degree with faculty mentoring, required research and individual pre-vet course planning.",
+    "asOf": "2026-12-08"
   }
 }
