@@ -66,3 +66,43 @@
 .family-panel #reviewer-list,.family-panel #request-history{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .family-panel .primary{min-height:44px}
 .family-panel [hidden]{display:none}
+
+/* v1.5 compact mobile review */
+main{padding:8px 10px 20px}
+.frozen-top{position:sticky;top:0;z-index:12;background:#f5f3ef;margin:-8px -10px 8px;padding-top:env(safe-area-inset-top,0px);box-shadow:0 2px 8px #233b3215}
+.frozen-top .section-nav{position:static;margin:0;padding:2px 4px;box-shadow:none}
+.section-nav button{padding:5px 2px;gap:2px;min-height:44px;font-size:11px}
+.quick-votes{display:flex;justify-content:center;gap:8px;padding:3px 8px 5px;border-top:1px solid #e1e4dd}
+.quick-votes[hidden]{display:none}
+.quick-votes button{display:grid;place-items:center;min-width:44px;min-height:44px;padding:5px 12px;border-radius:10px;font-size:23px;font-weight:650;line-height:1}
+.quick-votes svg{width:23px;height:23px}
+.quick-votes [data-v=Pass][aria-pressed=true]{background:#f4d6d1;border-color:#a44f40;color:#873c30}
+.quick-votes [data-v=Maybe][aria-pressed=true]{background:#fff0bb;border-color:#98742e;color:#705317}
+.quick-votes [data-v=Interested][aria-pressed=true]{background:#345d47;color:white;border-color:#345d47}
+.quick-votes #star[aria-pressed=true]{background:#f7e9c4;color:#805d18;border-color:#b79540}
+h1{font-size:23px;margin:3px 0}.eyebrow{font-size:10px;letter-spacing:1px}
+.family-toolbar{margin:4px 0;gap:6px}.family-toolbar button{min-height:44px;padding:6px 10px}
+.progress{margin:5px 0 8px;height:5px}
+.filter-panel{margin:5px 0 9px;border:1px solid #d9e0dc;border-radius:9px;background:#fff;padding:0 10px}
+.filter-panel summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;font-size:14px;font-weight:650}
+.filter-panel summary::before{content:"▸";margin-right:6px}.filter-panel[open] summary::before{content:"▾"}
+.filter-panel summary .muted{margin-left:auto;font-weight:400}
+.filter-panel .filters{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:0 0 9px}
+.filter-panel .filters input{grid-column:1/-1}
+.filter-panel input,.filter-panel select{width:100%;min-width:0;min-height:44px;padding:6px 8px;font:inherit;font-size:14px;border:1px solid #d9e0dc;border-radius:8px;background:white;color:#243c34}
+.filter-panel input{font-size:16px}
+.filter-panel label{font-size:11px;color:#53665b;display:grid;gap:2px}
+.filter-panel #clear-filters{align-self:end}
+.school-header{padding:9px 12px;gap:10px}.school-header h2{font-size:clamp(19px,5vw,25px)}
+.school-logo{width:45px;height:45px;flex-basis:45px}.media-tabs{padding:0 12px;gap:15px}
+.media-tabs button{padding:6px 0;font-size:13px}
+.inner{padding:12px}.school-meta{margin-bottom:7px}
+.snapshot{margin:2px 0 10px}.snapshot>h3{font-size:18px;margin:0 0 3px}
+.fit-row{padding:3px 0}.fit-row summary{gap:6px}.fit-label small{margin-top:1px}
+.fit-hint{padding:6px;margin-top:6px}h3{margin:10px 0 3px}p{margin:4px 0;line-height:1.4}ul{margin:4px 0;line-height:1.4}li{margin:2px 0}
+.reasons{gap:4px}.reasons button{padding:5px 8px}
+.vote-dock{margin:10px -12px -12px;padding:4px 12px max(4px,env(safe-area-inset-bottom));box-shadow:0 -3px 10px #233b320a}
+.vote-dock .nav{align-items:center;margin:0;gap:8px}.vote-dock .nav button{flex:1;font-size:15px;font-weight:650;min-height:44px}.vote-dock .nav button:disabled{opacity:.4}
+.school-header,.media-tabs,#fit-section,#cost-section,#notes-section,#overview-section{scroll-margin-top:130px}
+footer{margin:10px 0;font-size:11px}
+@media(max-width:380px){.inner{padding:10px}.vote-dock{margin-inline:-10px;margin-bottom:-10px;padding-inline:10px}}
