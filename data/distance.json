@@ -1,1 +1,58 @@
-{}
+{
+  "school-001": {
+    "score": 5,
+    "confidence": "moderate",
+    "minutes": 95,
+    "miles": 82,
+    "summary": "About 1 hr 35 min to the campus city from Bixby (82 mi).",
+    "asOf": "2026-12-08"
+  },
+  "school-002": {
+    "score": 4,
+    "confidence": "moderate",
+    "minutes": 125,
+    "miles": 122,
+    "summary": "About 2 hr 5 min to the campus city from Bixby (122 mi).",
+    "asOf": "2026-12-08"
+  },
+  "school-004": {
+    "score": 4,
+    "confidence": "moderate",
+    "minutes": 122,
+    "miles": 129,
+    "summary": "About 2 hr 2 min to the campus city from Bixby (129 mi).",
+    "asOf": "2026-12-08"
+  },
+  "school-006": {
+    "score": 1,
+    "confidence": "moderate",
+    "minutes": 425,
+    "miles": 404,
+    "summary": "About 7 hr 5 min to the campus city from Bixby (404 mi).",
+    "asOf": "2026-12-08"
+  },
+  "school-008": {
+    "score": 2,
+    "confidence": "moderate",
+    "minutes": 400,
+    "miles": 459,
+    "summary": "About 6 hr 40 min to the campus city from Bixby (459 mi).",
+    "asOf": "2026-12-08"
+  },
+  "school-014": {
+    "score": 4,
+    "confidence": "moderate",
+    "minutes": 181,
+    "miles": 198,
+    "summary": "About 3 hr 1 min to the campus city from Bixby (198 mi).",
+    "asOf": "2026-12-08"
+  },
+  "school-015": {
+    "score": 5,
+    "confidence": "moderate",
+    "minutes": 29,
+    "miles": 23,
+    "summary": "About 29 min to the campus city from Bixby (23 mi).",
+    "asOf": "2026-12-08"
+  }
+}
