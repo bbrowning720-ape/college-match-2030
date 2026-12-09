@@ -1,5 +1,5 @@
 async function start(){const response=await fetch("data/schools.json?v=1.7.4");if(!response.ok)throw Error("School data unavailable");const schools=await response.json();
-const media=await fetch('data/media.json?v=1.7.4').then(r=>r.ok?r.json():{}).catch(()=>({}));
+const media=await fetch('data/media.json?v=1.7.8').then(r=>r.ok?r.json():{}).catch(()=>({}));
 
 const metrics=[['distance','Close to Home','car'],['academics','Becoming a Vet','paw'],['softball','Softball Program','ball'],['development','Room to Grow','growth'],['campus','Campus Life','school'],['cost','College Cost','cost']];
 const names=[...metrics.map(m=>m[0]),'profiles'];
